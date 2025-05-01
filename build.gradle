@@ -22,9 +22,6 @@ repositories {
     mavenLocal()
 
     maven {
-        url = "https://maven.minecraftforge.net/"
-    }
-    maven {
         name = "Jared's maven"
         url = "https://maven.blamejared.com/"
     }
