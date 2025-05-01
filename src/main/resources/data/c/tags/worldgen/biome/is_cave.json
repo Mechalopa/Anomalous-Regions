@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:subterranean_den"
+    "#strangebiomez:is_overworld/cave"
   ]
 }
