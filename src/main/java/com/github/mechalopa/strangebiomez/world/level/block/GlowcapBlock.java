@@ -1,5 +1,6 @@
 package com.github.mechalopa.strangebiomez.world.level.block;
 
+import com.github.mechalopa.strangebiomez.ModConfigs;
 import com.github.mechalopa.strangebiomez.registry.ModBlocks;
 
 import net.minecraft.core.BlockPos;
@@ -46,11 +47,14 @@ public class GlowcapBlock extends ModMushroomBlock implements BonemealableBlock,
 	@Override
 	public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state)
 	{
-		TallMushroomBlock tallglowcapblock = (TallMushroomBlock)(state.is(ModBlocks.MAGICAL_GLOWCAP.get()) ? ModBlocks.TALL_MAGICAL_GLOWCAP.get() : ModBlocks.TALL_GLOWCAP.get());
-
-		if (tallglowcapblock.defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above()))
+		if (random.nextDouble() < ModConfigs.cachedServer.GLOWCAP_GROW_CHANCE)
 		{
-			TallMushroomBlock.placeAt(level, tallglowcapblock.defaultBlockState(), pos, 2);
+			TallMushroomBlock tallglowcapblock = (TallMushroomBlock)(state.is(ModBlocks.MAGICAL_GLOWCAP.get()) ? ModBlocks.TALL_MAGICAL_GLOWCAP.get() : ModBlocks.TALL_GLOWCAP.get());
+
+			if (tallglowcapblock.defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above()))
+			{
+				TallMushroomBlock.placeAt(level, tallglowcapblock.defaultBlockState(), pos, 2);
+			}
 		}
 	}
 

@@ -40,6 +40,7 @@ public class ModEventBusSubscriber
 		BiomePlacement.replaceOverworld(Biomes.BADLANDS, ModBiomes.ELDRITCH_VALLEY, 0.2D);
 		BiomePlacement.replaceOverworld(Biomes.FROZEN_PEAKS, ModBiomes.INSANE_PEAKS, 0.3D);
 		BiomePlacement.replaceOverworld(Biomes.DARK_FOREST, ModBiomes.MAGICAL_FOREST, 0.2D);
+		BiomePlacement.replaceOverworld(Biomes.PLAINS, ModBiomes.MEGABLOOM_GARDEN, 0.1D);
 		BiomePlacement.addOverworld(ModBiomes.SUBTERRANEAN_DEN, new Climate.ParameterPoint(Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(0.03F, 0.55F), Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(0.7F, 1.0F), Climate.Parameter.point(0.7F), 0L));
 	}
 

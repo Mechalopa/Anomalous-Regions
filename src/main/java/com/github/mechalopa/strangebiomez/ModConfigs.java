@@ -13,6 +13,8 @@ public class ModConfigs
 //	public static ModConfigSpec.IntValue MAGICAL_FOREST_WEIGHT;
 //	public static ModConfigSpec.IntValue SUBTERRANEAN_DEN_WEIGHT;
 
+	public static ModConfigSpec.DoubleValue GLOWCAP_GROW_CHANCE;
+	public static ModConfigSpec.DoubleValue SILVER_SPROUTS_INFESTED_EFFECT_CHANCE;
 	public static ModConfigSpec.DoubleValue TWISTING_DEAD_BUSH_CONVERT_CHANCE;
 	public static ModConfigSpec.BooleanValue ADDITIONAL_WANDERER_TRADES;
 
@@ -28,6 +30,8 @@ public class ModConfigs
 
 		SERVER_BUILDER.push("general");
 
+		GLOWCAP_GROW_CHANCE = SERVER_BUILDER.defineInRange("glowcapGrowChance", 1.0D, 0.0D, 1.0D);
+		SILVER_SPROUTS_INFESTED_EFFECT_CHANCE = SERVER_BUILDER.defineInRange("silverSproutsInfestedEffectChance", 0.3D, 0.0D, 1.0D);
 		TWISTING_DEAD_BUSH_CONVERT_CHANCE = SERVER_BUILDER.defineInRange("twistingDeadBushConvertChance", 1.0D, 0.0D, 1.0D);
 		ADDITIONAL_WANDERER_TRADES = SERVER_BUILDER.define("additionalWandererTrades", true);
 
@@ -42,6 +46,8 @@ public class ModConfigs
 //		public static int MAGICAL_FOREST_WEIGHT;
 //		public static int SUBTERRANEAN_DEN_WEIGHT;
 
+		public static double GLOWCAP_GROW_CHANCE;
+		public static double SILVER_SPROUTS_INFESTED_EFFECT_CHANCE;
 		public static double TWISTING_DEAD_BUSH_CONVERT_CHANCE;
 		public static boolean ADDITIONAL_WANDERER_TRADES;
 
@@ -51,6 +57,8 @@ public class ModConfigs
 //			MAGICAL_FOREST_WEIGHT = ModConfigs.MAGICAL_FOREST_WEIGHT.get();
 //			SUBTERRANEAN_DEN_WEIGHT = ModConfigs.SUBTERRANEAN_DEN_WEIGHT.get();
 
+			GLOWCAP_GROW_CHANCE = ModConfigs.GLOWCAP_GROW_CHANCE.get();
+			SILVER_SPROUTS_INFESTED_EFFECT_CHANCE = ModConfigs.SILVER_SPROUTS_INFESTED_EFFECT_CHANCE.get();
 			TWISTING_DEAD_BUSH_CONVERT_CHANCE = ModConfigs.TWISTING_DEAD_BUSH_CONVERT_CHANCE.get();
 			ADDITIONAL_WANDERER_TRADES = ModConfigs.ADDITIONAL_WANDERER_TRADES.get();
 		}

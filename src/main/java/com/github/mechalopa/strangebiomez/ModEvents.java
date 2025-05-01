@@ -98,7 +98,7 @@ public class ModEvents
 		{
 			Player player = event.getPlayer();
 
-			if (!player.isSpectator() && player.isAlive() && player.getRandom().nextDouble() < 0.3D)
+			if (!player.isSpectator() && player.isAlive() && player.getRandom().nextDouble() < ModConfigs.cachedServer.SILVER_SPROUTS_INFESTED_EFFECT_CHANCE)
 			{
 				ItemStack stack = player.getMainHandItem();
 
