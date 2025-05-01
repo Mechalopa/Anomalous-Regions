@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "#c:is_end",
+    "minecraft:warped_forest",
+    "strangebiomez:eldritch_valley",
+    "strangebiomez:insane_peaks",
+    {
+      "id": "incendium:inverted_forest",
+      "required": false
+    },
+    {
+      "id": "terralith:warped_mesa",
+      "required": false
+    }
+  ]
+}

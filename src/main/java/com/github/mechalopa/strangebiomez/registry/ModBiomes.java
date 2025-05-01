@@ -1,0 +1,21 @@
+package com.github.mechalopa.strangebiomez.registry;
+
+import com.github.mechalopa.strangebiomez.StrangeBiomez;
+
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceKey;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.level.biome.Biome;
+
+public class ModBiomes
+{
+	public static final ResourceKey<Biome> ELDRITCH_VALLEY = createKey("eldritch_valley");
+	public static final ResourceKey<Biome> INSANE_PEAKS = createKey("insane_peaks");
+	public static final ResourceKey<Biome> MAGICAL_FOREST = createKey("magical_forest");
+	public static final ResourceKey<Biome> SUBTERRANEAN_DEN = createKey("subterranean_den");
+
+	private static ResourceKey<Biome> createKey(String name)
+	{
+		return ResourceKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, name));
+	}
+}

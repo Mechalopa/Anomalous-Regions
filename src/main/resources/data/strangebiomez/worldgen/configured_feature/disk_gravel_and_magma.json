@@ -1,0 +1,64 @@
+{
+  "type": "minecraft:disk",
+  "config": {
+    "half_height": 1,
+    "radius": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 5,
+      "min_inclusive": 2
+    },
+    "state_provider": {
+      "fallback": {
+        "type": "minecraft:weighted_state_provider",
+        "entries": [
+          {
+            "data": {
+              "Name": "minecraft:gravel"
+            },
+            "weight": 11
+          },
+          {
+            "data": {
+              "Name": "minecraft:magma_block"
+            },
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "if_true": {
+            "type": "minecraft:matching_blocks",
+            "blocks": "minecraft:air",
+            "offset": [
+              0,
+              -1,
+              0
+            ]
+          },
+          "then": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "data": {
+                  "Name": "minecraft:cobblestone"
+                },
+                "weight": 11
+              },
+              {
+                "data": {
+                  "Name": "minecraft:magma_block"
+                },
+                "weight": 1
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "target": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "minecraft:base_stone_overworld"
+    }
+  }
+}

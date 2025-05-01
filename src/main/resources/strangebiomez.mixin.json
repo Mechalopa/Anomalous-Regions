@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "minVersion": "0.8.6",
+  "package": "com.github.mechalopa.strangebiomez.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ShearsItemMixin",
+    "SurfaceSystemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "strangebiomez.refmap.json"
+}

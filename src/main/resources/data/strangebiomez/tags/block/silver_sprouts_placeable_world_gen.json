@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#c:cobblestones",
+    "#minecraft:base_stone_overworld",
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:gravel",
+    "minecraft:rooted_dirt"
+  ]
+}

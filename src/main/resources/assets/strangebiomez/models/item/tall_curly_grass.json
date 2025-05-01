@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "strangebiomez:block/tall_curly_grass_top"
+  }
+}

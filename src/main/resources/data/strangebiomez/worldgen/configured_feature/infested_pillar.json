@@ -1,0 +1,40 @@
+{
+  "type": "strangebiomez:pillar",
+  "config": {
+    "to_place": {
+      "type": "minecraft:weighted_state_provider",
+      "entries": [
+        {
+          "data": {
+            "Name": "minecraft:cobblestone"
+          },
+          "weight": 20
+        },
+        {
+          "data": {
+            "Name": "minecraft:deepslate"
+          },
+          "weight": 8
+        },
+        {
+          "data": {
+            "Name": "minecraft:infested_cobblestone"
+          },
+          "weight": 8
+        },
+        {
+          "data": {
+            "Name": "minecraft:infested_deepslate"
+          },
+          "weight": 2
+        },
+        {
+          "data": {
+            "Name": "minecraft:tuff"
+          },
+          "weight": 7
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "values": {
+    "strangebiomez:eldritch_valley": {
+      "villager_type": "minecraft:desert"
+    },
+    "strangebiomez:insane_peaks": {
+      "villager_type": "minecraft:snow"
+    }
+  }
+}

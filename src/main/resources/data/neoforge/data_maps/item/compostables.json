@@ -1,0 +1,28 @@
+{
+  "values": {
+    "#strangebiomez:leaves": {
+      "chance": 0.3
+    },
+    "#strangebiomez:lichen": {
+      "chance": 0.5
+    },
+    "#strangebiomez:mushrooms": {
+      "chance": 0.65
+    },
+    "#strangebiomez:saplings": {
+      "chance": 0.3
+    },
+    "#strangebiomez:small_flowers": {
+      "chance": 0.65
+    },
+    "strangebiomez:curly_grass": {
+      "chance": 0.65
+    },
+    "strangebiomez:large_curly_grass": {
+      "chance": 0.65
+    },
+    "strangebiomez:silver_sprouts": {
+      "chance": 0.5
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "strangebiomez:subterranean_den_fossil",
+  "biomes": "#strangebiomez:has_structure/subterranean_den_fossil",
+  "height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": {
+      "absolute": 63
+    },
+    "min_inclusive": {
+      "above_bottom": 6
+    }
+  },
+  "spawn_overrides": {},
+  "step": "underground_decoration",
+  "terrain_adaptation": "beard_thin"
+}

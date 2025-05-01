@@ -1,0 +1,34 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#c:is_overworld",
+      "#c:is_mushroom",
+      {
+        "type": "neoforge:or",
+        "values": [
+          "#c:is_magical",
+          "#c:is_rare",
+          "#c:no_default_monsters"
+        ]
+      },
+      {
+        "type": "neoforge:not",
+        "value": {
+          "type": "neoforge:or",
+          "values": [
+            "#c:is_dead",
+            "#c:is_dry",
+            "#c:is_snowy",
+            "#c:is_spooky",
+            "#c:is_underground",
+            "#c:is_wasteland"
+          ]
+        }
+      }
+    ]
+  },
+  "features": "strangebiomez:patch_glowcap_mushroom_fields",
+  "step": "vegetal_decoration"
+}

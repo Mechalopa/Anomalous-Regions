@@ -1,0 +1,43 @@
+{
+  "type": "strangebiomez:spike",
+  "config": {
+    "allowed_placement": {
+      "type": "minecraft:any_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:packed_ice",
+            "minecraft:snow_block"
+          ]
+        },
+        {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:dirt"
+        }
+      ]
+    },
+    "chance_of_taller_spike": 0.18,
+    "state": {
+      "Name": "minecraft:packed_ice"
+    },
+    "target": {
+      "type": "minecraft:any_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:air",
+            "minecraft:ice",
+            "minecraft:packed_ice",
+            "minecraft:snow_block"
+          ]
+        },
+        {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:dirt"
+        }
+      ]
+    }
+  }
+}

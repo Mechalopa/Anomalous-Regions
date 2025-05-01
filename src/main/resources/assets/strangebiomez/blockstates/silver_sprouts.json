@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "strangebiomez:block/silver_sprouts"
+      },
+      {
+        "model": "strangebiomez:block/silver_sprouts_mirrored"
+      }
+    ]
+  }
+}
