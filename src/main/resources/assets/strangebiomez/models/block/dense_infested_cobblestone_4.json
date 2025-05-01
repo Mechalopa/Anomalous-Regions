@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/cube_all",
-  "textures": {
-    "all": "strangebiomez:block/dense_infested_cobblestone_4"
-  }
-}

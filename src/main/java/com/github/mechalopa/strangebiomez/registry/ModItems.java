@@ -28,7 +28,6 @@ public class ModItems
 	public static final Supplier<Item> MAGICAL_GLOWCAP = REGISTRY.register("magical_glowcap", () -> new BlockItem(ModBlocks.MAGICAL_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_MAGICAL_GLOWCAP = REGISTRY.register("tall_magical_glowcap", () -> new DoubleHighBlockItem(ModBlocks.TALL_MAGICAL_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> STARING_LICHEN = REGISTRY.register("staring_lichen", () -> new BlockItem(ModBlocks.STARING_LICHEN.get(), new Item.Properties()));
-	public static final Supplier<Item> DENSE_INFESTED_COBBLESTONE = REGISTRY.register("dense_infested_cobblestone", () -> new BlockItem(ModBlocks.DENSE_INFESTED_COBBLESTONE.get(), new Item.Properties()));
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)
