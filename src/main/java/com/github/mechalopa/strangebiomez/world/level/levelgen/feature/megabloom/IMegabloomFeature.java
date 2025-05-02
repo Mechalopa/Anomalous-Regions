@@ -80,6 +80,8 @@ public interface IMegabloomFeature
 		return y < baseStemHeight ? 0 : petalRadius;
 	}
 
+	public boolean isPetalPlaceable(int petalRadius, int stemHeight, int x, int y, int z);
+
 	public int getPetalHeight();
 
 	public int getPetalRadius();

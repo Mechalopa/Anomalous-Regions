@@ -3,12 +3,6 @@ package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloo
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.BicolorMegabloomConfiguration;
 import com.mojang.serialization.Codec;
 
-import net.minecraft.core.BlockPos;
-import net.minecraft.core.BlockPos.MutableBlockPos;
-import net.minecraft.util.RandomSource;
-import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.block.state.BlockState;
-
 public class DaisyMegabloomFeature extends AbstractBicolorMegabloomFeature
 {
 	public DaisyMegabloomFeature(Codec<BicolorMegabloomConfiguration> codec)
@@ -17,32 +11,17 @@ public class DaisyMegabloomFeature extends AbstractBicolorMegabloomFeature
 	}
 
 	@Override
-	protected void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, BicolorMegabloomConfiguration config)
+	public boolean isPetalPlaceable(int petalRadius, int stemHeight, int x, int y, int z)
 	{
-		int i = this.getPetalRadius();
+		final boolean flag = y == stemHeight && Math.abs(x) + Math.abs(z) <= 4;
+		final boolean flag1 = this.isSecondPetalColor(petalRadius, stemHeight, x, y, z);
+		return flag || flag1;
+	}
 
-		for (int j = stemHeight; j < stemHeight + this.getPetalHeight(); j++)
-		{
-			for (int k = -i; k <= i; k++)
-			{
-				for (int l = -i; l <= i; l++)
-				{
-					boolean flag = j == stemHeight && Math.abs(k) + Math.abs(l) <= 4;
-					boolean flag1 = j == stemHeight + 1 && k >= -1 && k <= 1 && l >= -1 && l <= 1;
-
-					if (flag || flag1)
-					{
-						mutablePos.setWithOffset(pos, k, j, l);
-
-						if (!level.getBlockState(mutablePos).isSolidRender(level, mutablePos))
-						{
-							BlockState blockstate = flag1 ? config.petalProviderB().getState(random, pos) : config.petalProviderA().getState(random, pos);
-							this.setBlock(level, mutablePos, blockstate);
-						}
-					}
-				}
-			}
-		}
+	@Override
+	protected boolean isSecondPetalColor(int petalRadius, int stemHeight, int x, int y, int z)
+	{
+		return y == stemHeight + 1 && x >= -1 && x <= 1 && z >= -1 && z <= 1;
 	}
 
 	@Override

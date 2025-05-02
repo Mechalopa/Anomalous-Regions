@@ -3,12 +3,6 @@ package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloo
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.UnicolorMegabloomConfiguration;
 import com.mojang.serialization.Codec;
 
-import net.minecraft.core.BlockPos;
-import net.minecraft.core.BlockPos.MutableBlockPos;
-import net.minecraft.util.RandomSource;
-import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.block.state.BlockState;
-
 public class AlliumMegabloomFeature extends AbstractUnicolorMegabloomFeature
 {
 	public AlliumMegabloomFeature(Codec<UnicolorMegabloomConfiguration> codec)
@@ -17,32 +11,11 @@ public class AlliumMegabloomFeature extends AbstractUnicolorMegabloomFeature
 	}
 
 	@Override
-	protected void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, UnicolorMegabloomConfiguration config)
+	public boolean isPetalPlaceable(int petalRadius, int stemHeight, int x, int y, int z)
 	{
-		int i = this.getPetalRadius();
-
-		for (int j = stemHeight; j < stemHeight + this.getPetalHeight(); j++)
-		{
-			for (int k = -i; k <= i; k++)
-			{
-				for (int l = -i; l <= i; l++)
-				{
-					boolean flag = (j == stemHeight || j == stemHeight + 3) && k >= -1 && k <= 1 && l >= -1 && l <= 1;
-					boolean flag1 = (j == stemHeight + 1 || j == stemHeight + 2) && Math.abs(k) + Math.abs(l) <= 3;
-
-					if (flag || flag1)
-					{
-						mutablePos.setWithOffset(pos, k, j, l);
-
-						if (!level.getBlockState(mutablePos).isSolidRender(level, mutablePos))
-						{
-							BlockState blockstate = config.petalProvider().getState(random, pos);
-							this.setBlock(level, mutablePos, blockstate);
-						}
-					}
-				}
-			}
-		}
+		final boolean flag = (y == stemHeight || y == stemHeight + 3) && x >= -1 && x <= 1 && z >= -1 && z <= 1;
+		final boolean flag1 = (y == stemHeight + 1 || y == stemHeight + 2) && Math.abs(x) + Math.abs(z) <= 3;
+		return flag || flag1;
 	}
 
 	@Override

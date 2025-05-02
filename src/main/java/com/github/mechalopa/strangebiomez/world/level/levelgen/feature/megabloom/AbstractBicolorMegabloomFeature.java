@@ -4,6 +4,7 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configura
 import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.BlockPos.MutableBlockPos;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelWriter;
@@ -41,11 +42,36 @@ public abstract class AbstractBicolorMegabloomFeature extends Feature<BicolorMeg
 		}
 	}
 
+	public void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, BicolorMegabloomConfiguration config)
+	{
+		int i = this.getPetalRadius();
+
+		for (int j = stemHeight; j < stemHeight + this.getPetalHeight(); j++)
+		{
+			for (int k = -i; k <= i; k++)
+			{
+				for (int l = -i; l <= i; l++)
+				{
+					if (this.isPetalPlaceable(i, stemHeight, k, j, l))
+					{
+						mutablePos.setWithOffset(pos, k, j, l);
+
+						if (!level.getBlockState(mutablePos).isSolidRender(level, mutablePos))
+						{
+							BlockState blockstate = (this.isSecondPetalColor(i, stemHeight, k, j, l) ? config.petalProviderB() : config.petalProviderA()).getState(random, pos);
+							this.setBlock(level, mutablePos, blockstate);
+						}
+					}
+				}
+			}
+		}
+	}
+
 	@Override
 	public void setStemBlock(LevelWriter level, BlockPos pos, BlockState state)
 	{
 		this.setBlock(level, pos, state);
 	}
 
-	protected abstract void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, BlockPos.MutableBlockPos mutablePos, BicolorMegabloomConfiguration config);
+	protected abstract boolean isSecondPetalColor(int petalRadius, int stemHeight, int x, int y, int z);
 }
