@@ -1,6 +1,6 @@
 package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom;
 
-import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.MegabloomConfiguration;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.UnicolorMegabloomConfiguration;
 import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
@@ -9,15 +9,15 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class DandelionMegabloomFeature extends AbstractMegabloomFeature
+public class DandelionMegabloomFeature extends AbstractUnicolorMegabloomFeature
 {
-	public DandelionMegabloomFeature(Codec<MegabloomConfiguration> codec)
+	public DandelionMegabloomFeature(Codec<UnicolorMegabloomConfiguration> codec)
 	{
 		super(codec);
 	}
 
 	@Override
-	protected void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, MegabloomConfiguration config)
+	protected void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, UnicolorMegabloomConfiguration config)
 	{
 		int i = this.getPetalRadius();
 
@@ -47,13 +47,13 @@ public class DandelionMegabloomFeature extends AbstractMegabloomFeature
 	}
 
 	@Override
-	protected int getPetalHeight()
+	public int getPetalHeight()
 	{
 		return 3;
 	}
 
 	@Override
-	protected int getPetalRadius()
+	public int getPetalRadius()
 	{
 		return 2;
 	}

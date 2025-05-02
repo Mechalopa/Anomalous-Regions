@@ -1,24 +1,23 @@
 package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom;
 
-import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.MegabloomConfiguration;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.BicolorMegabloomConfiguration;
 import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.BlockPos.MutableBlockPos;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 
-public class DaisyMegabloomFeature extends AbstractMegabloomFeature
+public class DaisyMegabloomFeature extends AbstractBicolorMegabloomFeature
 {
-	public DaisyMegabloomFeature(Codec<MegabloomConfiguration> codec)
+	public DaisyMegabloomFeature(Codec<BicolorMegabloomConfiguration> codec)
 	{
 		super(codec);
 	}
 
 	@Override
-	protected void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, MegabloomConfiguration config)
+	protected void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, BicolorMegabloomConfiguration config)
 	{
 		int i = this.getPetalRadius();
 
@@ -37,7 +36,7 @@ public class DaisyMegabloomFeature extends AbstractMegabloomFeature
 
 						if (!level.getBlockState(mutablePos).isSolidRender(level, mutablePos))
 						{
-							BlockState blockstate = flag1 ? Blocks.YELLOW_CONCRETE.defaultBlockState() : config.petalProvider().getState(random, pos);
+							BlockState blockstate = flag1 ? config.petalProviderB().getState(random, pos) : config.petalProviderA().getState(random, pos);
 							this.setBlock(level, mutablePos, blockstate);
 						}
 					}
@@ -47,13 +46,13 @@ public class DaisyMegabloomFeature extends AbstractMegabloomFeature
 	}
 
 	@Override
-	protected int getPetalHeight()
+	public int getPetalHeight()
 	{
 		return 2;
 	}
 
 	@Override
-	protected int getPetalRadius()
+	public int getPetalRadius()
 	{
 		return 3;
 	}
