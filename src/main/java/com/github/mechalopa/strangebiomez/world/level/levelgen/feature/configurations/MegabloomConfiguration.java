@@ -9,30 +9,38 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 public class MegabloomConfiguration implements FeatureConfiguration
 {
 	public static final Codec<MegabloomConfiguration> CODEC = RecordCodecBuilder.create(p -> p.group(
-			Codec.INT.fieldOf("foliage_radius").orElse(2).forGetter(p1 -> p1.foliageRadius),
 			BlockStateProvider.CODEC.fieldOf("petal_provider").forGetter(p1 -> p1.petalProvider),
+            Codec.intRange(0, 32).fieldOf("stem_base_height").forGetter(p1 -> p1.stemBaseHeight),
+            Codec.intRange(0, 24).fieldOf("stem_height_rand").forGetter(p1 -> p1.stemHeightRand),
 			BlockStateProvider.CODEC.fieldOf("stem_provider").forGetter(p1 -> p1.stemProvider)
 			).apply(p, MegabloomConfiguration::new));
 
-	private final int foliageRadius;
 	private final BlockStateProvider petalProvider;
+	private final int stemBaseHeight;
+	private final int stemHeightRand;
 	private final BlockStateProvider stemProvider;
 
-	public MegabloomConfiguration(int foliageRadius, BlockStateProvider petalProvider, BlockStateProvider stemProvider)
+	public MegabloomConfiguration(BlockStateProvider petalProvider, int stemBaseHeight, int stemHeightRand, BlockStateProvider stemProvider)
 	{
-		this.foliageRadius = foliageRadius;
 		this.petalProvider = petalProvider;
+		this.stemBaseHeight = stemBaseHeight;
+		this.stemHeightRand = stemHeightRand;
 		this.stemProvider = stemProvider;
-	}
-
-	public int foliageRadius()
-	{
-		return this.foliageRadius;
 	}
 
 	public BlockStateProvider petalProvider()
 	{
 		return this.petalProvider;
+	}
+
+	public int stemBaseHeight()
+	{
+		return this.stemBaseHeight;
+	}
+
+	public int stemHeightRand()
+	{
+		return this.stemHeightRand;
 	}
 
 	public BlockStateProvider stemProvider()

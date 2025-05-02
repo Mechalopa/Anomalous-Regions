@@ -15,9 +15,36 @@ import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 
 public abstract class AbstractMegabloomFeature extends Feature<MegabloomConfiguration>
 {
-	protected void placeTrunk(LevelAccessor level, RandomSource random, BlockPos pos, MegabloomConfiguration config, int maxHeight, BlockPos.MutableBlockPos mutablePos)
+	public AbstractMegabloomFeature(Codec<MegabloomConfiguration> codec)
 	{
-		for (int i = 0; i < maxHeight; i++)
+		super(codec);
+	}
+
+	@Override
+	public boolean place(FeaturePlaceContext<MegabloomConfiguration> context)
+	{
+		MegabloomConfiguration config = context.config();
+		BlockPos blockpos = context.origin();
+		WorldGenLevel worldgenlevel = context.level();
+		RandomSource random = context.random();
+		int stemHeight = this.getStemHeight(random, config);
+		BlockPos.MutableBlockPos mutableblockpos = new BlockPos.MutableBlockPos();
+
+		if (!this.isValidPosition(worldgenlevel, blockpos, stemHeight, mutableblockpos, config))
+		{
+			return false;
+		}
+		else
+		{
+			this.makePetals(worldgenlevel, random, blockpos, stemHeight, mutableblockpos, config);
+			this.placeTrunk(worldgenlevel, random, blockpos, config, stemHeight, mutableblockpos);
+			return true;
+		}
+	}
+
+	protected void placeTrunk(LevelAccessor level, RandomSource random, BlockPos pos, MegabloomConfiguration config, int stemHeight, BlockPos.MutableBlockPos mutablePos)
+	{
+		for (int i = 0; i < stemHeight; i++)
 		{
 			mutablePos.set(pos).move(Direction.UP, i);
 
@@ -28,17 +55,17 @@ public abstract class AbstractMegabloomFeature extends Feature<MegabloomConfigur
 		}
 	}
 
-	protected int getTreeHeight(RandomSource random)
+	protected int getStemHeight(RandomSource random, MegabloomConfiguration config)
 	{
-		int i = random.nextInt(3) + 4;
-		return i;
+		return random.nextInt(config.stemHeightRand()) + config.stemBaseHeight();
 	}
 
-	protected boolean isValidPosition(LevelAccessor level, BlockPos pos, int maxHeight, BlockPos.MutableBlockPos mutablePos, MegabloomConfiguration config)
+	protected boolean isValidPosition(LevelAccessor level, BlockPos pos, int stemHeight, BlockPos.MutableBlockPos mutablePos, MegabloomConfiguration config)
 	{
 		int i = pos.getY();
+		final int maxTotalHeight = stemHeight + this.getPetalHeight();
 
-		if (i >= level.getMinBuildHeight() + 1 && i + maxHeight + 1 < level.getMaxBuildHeight())
+		if (i >= level.getMinBuildHeight() + 1 && i + maxTotalHeight < level.getMaxBuildHeight())
 		{
 			BlockState blockstate = level.getBlockState(pos.below());
 
@@ -48,9 +75,9 @@ public abstract class AbstractMegabloomFeature extends Feature<MegabloomConfigur
 			}
 			else
 			{
-				for (int j = 0; j <= maxHeight; j++)
+				for (int j = 0; j <= maxTotalHeight; j++)
 				{
-					int k = this.getTreeRadiusForHeight(-1, -1, config.foliageRadius(), j);
+					int k = this.getTreeRadiusForHeight(config.stemBaseHeight(), this.getPetalRadius(), j);
 
 					for (int l = -k; l <= k; l++)
 					{
@@ -75,34 +102,14 @@ public abstract class AbstractMegabloomFeature extends Feature<MegabloomConfigur
 		}
 	}
 
-	public AbstractMegabloomFeature(Codec<MegabloomConfiguration> codec)
+	protected int getTreeRadiusForHeight(int baseStemHeight, int petalRadius, int y)
 	{
-		super(codec);
+		return y < baseStemHeight ? 0 : petalRadius;
 	}
 
-	@Override
-	public boolean place(FeaturePlaceContext<MegabloomConfiguration> context)
-	{
-		MegabloomConfiguration config = context.config();
-		BlockPos blockpos = context.origin();
-		WorldGenLevel worldgenlevel = context.level();
-		RandomSource random = context.random();
-		int i = this.getTreeHeight(random);
-		BlockPos.MutableBlockPos mutableblockpos = new BlockPos.MutableBlockPos();
+	protected abstract int getPetalHeight();
 
-		if (!this.isValidPosition(worldgenlevel, blockpos, i, mutableblockpos, config))
-		{
-			return false;
-		}
-		else
-		{
-			this.makePetals(worldgenlevel, random, blockpos, i, mutableblockpos, config);
-			this.placeTrunk(worldgenlevel, random, blockpos, config, i, mutableblockpos);
-			return true;
-		}
-	}
+	protected abstract int getPetalRadius();
 
-	protected abstract int getTreeRadiusForHeight(int p_65094_, int height, int foliageRadius, int y);
-
-	protected abstract void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int treeHeight, BlockPos.MutableBlockPos mutablePos, MegabloomConfiguration config);
+	protected abstract void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, BlockPos.MutableBlockPos mutablePos, MegabloomConfiguration config);
 }

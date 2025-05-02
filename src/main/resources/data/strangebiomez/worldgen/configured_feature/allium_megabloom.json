@@ -1,17 +1,18 @@
 {
-  "type": "strangebiomez:red_megabloom",
+  "type": "strangebiomez:allium_megabloom",
   "config": {
-    "foliage_radius": 3,
     "petal_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:red_stained_glass"
+        "Name": "minecraft:magenta_concrete"
       }
     },
+    "stem_base_height": 4,
+    "stem_height_rand": 4,
     "stem_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "minecraft:green_terracotta"
+        "Name": "minecraft:lime_concrete"
       }
     }
   }

@@ -1,5 +1,5 @@
 {
-  "feature": "strangebiomez:red_megabloom",
+  "feature": "strangebiomez:megabloom_garden_megablooms",
   "placement": [
     {
       "type": "minecraft:count",
@@ -8,7 +8,7 @@
         "distribution": [
           {
             "data": 0,
-            "weight": 10
+            "weight": 4
           },
           {
             "data": 1,

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": "strangebiomez:common_megablooms",
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.075,
+        "feature": {
+          "feature": "strangebiomez:allium_megabloom",
+          "placement": []
+        }
+      }
+    ]
+  }
+}
