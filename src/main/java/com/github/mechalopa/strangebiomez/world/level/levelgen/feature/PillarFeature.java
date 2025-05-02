@@ -27,7 +27,7 @@ public class PillarFeature extends Feature<SimpleBlockConfiguration>
 		SimpleBlockConfiguration config = context.config();
 		BlockPos blockpos = context.origin();
 		WorldGenLevel worldgenlevel = context.level();
-		RandomSource randomsource = context.random();
+		RandomSource random = context.random();
 
 		if (ModUtils.isEmptyOrWaterOrLava(worldgenlevel, blockpos) && !ModUtils.isEmptyOrWaterOrLava(worldgenlevel, blockpos.above()))
 		{
@@ -45,19 +45,19 @@ public class PillarFeature extends Feature<SimpleBlockConfiguration>
 					return true;
 				}
 
-				worldgenlevel.setBlock(mutableblockpos, getState(randomsource, mutableblockpos, config), 2);
-				flag = flag && this.placeHangOff(worldgenlevel, randomsource, mutableblockpos1.setWithOffset(mutableblockpos, Direction.NORTH), config);
-				flag1 = flag1 && this.placeHangOff(worldgenlevel, randomsource, mutableblockpos1.setWithOffset(mutableblockpos, Direction.SOUTH), config);
-				flag2 = flag2 && this.placeHangOff(worldgenlevel, randomsource, mutableblockpos1.setWithOffset(mutableblockpos, Direction.WEST), config);
-				flag3 = flag3 && this.placeHangOff(worldgenlevel, randomsource, mutableblockpos1.setWithOffset(mutableblockpos, Direction.EAST), config);
+				worldgenlevel.setBlock(mutableblockpos, getState(random, mutableblockpos, config), 2);
+				flag = flag && this.placeHangOff(worldgenlevel, random, mutableblockpos1.setWithOffset(mutableblockpos, Direction.NORTH), config);
+				flag1 = flag1 && this.placeHangOff(worldgenlevel, random, mutableblockpos1.setWithOffset(mutableblockpos, Direction.SOUTH), config);
+				flag2 = flag2 && this.placeHangOff(worldgenlevel, random, mutableblockpos1.setWithOffset(mutableblockpos, Direction.WEST), config);
+				flag3 = flag3 && this.placeHangOff(worldgenlevel, random, mutableblockpos1.setWithOffset(mutableblockpos, Direction.EAST), config);
 				mutableblockpos.move(Direction.DOWN);
 			}
 
 			mutableblockpos.move(Direction.UP);
-			this.placeBaseHangOff(worldgenlevel, randomsource, mutableblockpos1.setWithOffset(mutableblockpos, Direction.NORTH), config);
-			this.placeBaseHangOff(worldgenlevel, randomsource, mutableblockpos1.setWithOffset(mutableblockpos, Direction.SOUTH), config);
-			this.placeBaseHangOff(worldgenlevel, randomsource, mutableblockpos1.setWithOffset(mutableblockpos, Direction.WEST), config);
-			this.placeBaseHangOff(worldgenlevel, randomsource, mutableblockpos1.setWithOffset(mutableblockpos, Direction.EAST), config);
+			this.placeBaseHangOff(worldgenlevel, random, mutableblockpos1.setWithOffset(mutableblockpos, Direction.NORTH), config);
+			this.placeBaseHangOff(worldgenlevel, random, mutableblockpos1.setWithOffset(mutableblockpos, Direction.SOUTH), config);
+			this.placeBaseHangOff(worldgenlevel, random, mutableblockpos1.setWithOffset(mutableblockpos, Direction.WEST), config);
+			this.placeBaseHangOff(worldgenlevel, random, mutableblockpos1.setWithOffset(mutableblockpos, Direction.EAST), config);
 			mutableblockpos.move(Direction.DOWN);
 			BlockPos.MutableBlockPos mutableblockpos2 = new BlockPos.MutableBlockPos();
 
@@ -67,7 +67,7 @@ public class PillarFeature extends Feature<SimpleBlockConfiguration>
 				{
 					int k = Mth.abs(i) * Mth.abs(j);
 
-					if (randomsource.nextInt(10) < 10 - k)
+					if (random.nextInt(10) < 10 - k)
 					{
 						mutableblockpos2.set(mutableblockpos.offset(i, 0, j));
 						int l = 3;
@@ -84,7 +84,7 @@ public class PillarFeature extends Feature<SimpleBlockConfiguration>
 
 						if (!ModUtils.isEmptyOrWaterOrLava(worldgenlevel, mutableblockpos1.setWithOffset(mutableblockpos2, Direction.DOWN)))
 						{
-							worldgenlevel.setBlock(mutableblockpos2, getState(randomsource, mutableblockpos2, config), 2);
+							worldgenlevel.setBlock(mutableblockpos2, getState(random, mutableblockpos2, config), 2);
 						}
 					}
 				}

@@ -45,14 +45,14 @@ public class ExtraMonsterRoomFeature extends Feature<ExtraMonsterRoomConfigurati
 	public boolean place(FeaturePlaceContext<ExtraMonsterRoomConfiguration> context)
 	{
 		Predicate<BlockState> predicate = Feature.isReplaceable(BlockTags.FEATURES_CANNOT_REPLACE);
-		BlockPos blockpos = context.origin();
-		RandomSource randomsource = context.random();
-		WorldGenLevel worldgenlevel = context.level();
 		ExtraMonsterRoomConfiguration config = context.config();
-		final int j = randomsource.nextInt(2) + 2;
+		BlockPos blockpos = context.origin();
+		WorldGenLevel worldgenlevel = context.level();
+		RandomSource random = context.random();
+		final int j = random.nextInt(2) + 2;
 		final int k = -j - 1;
 		final int l = j + 1;
-		final int k1 = randomsource.nextInt(2) + 2;
+		final int k1 = random.nextInt(2) + 2;
 		final int l1 = -k1 - 1;
 		final int i2 = k1 + 1;
 		int j2 = 0;
@@ -105,11 +105,11 @@ public class ExtraMonsterRoomFeature extends Feature<ExtraMonsterRoomConfigurati
 							{
 								if (i4 == -1)
 								{
-									this.safeSetBlock(worldgenlevel, blockpos3, config.floorProvider().getState(randomsource, blockpos3), predicate);
+									this.safeSetBlock(worldgenlevel, blockpos3, config.floorProvider().getState(random, blockpos3), predicate);
 								}
 								else
 								{
-									this.safeSetBlock(worldgenlevel, blockpos3, config.wallProvider().getState(randomsource, blockpos3), predicate);
+									this.safeSetBlock(worldgenlevel, blockpos3, config.wallProvider().getState(random, blockpos3), predicate);
 								}
 							}
 						}
@@ -125,9 +125,9 @@ public class ExtraMonsterRoomFeature extends Feature<ExtraMonsterRoomConfigurati
 			{
 				for (int j4 = 0; j4 < 3; j4++)
 				{
-					int l4 = blockpos.getX() + randomsource.nextInt(j * 2 + 1) - j;
+					int l4 = blockpos.getX() + random.nextInt(j * 2 + 1) - j;
 					int i5 = blockpos.getY();
-					int j5 = blockpos.getZ() + randomsource.nextInt(k1 * 2 + 1) - k1;
+					int j5 = blockpos.getZ() + random.nextInt(k1 * 2 + 1) - k1;
 					BlockPos blockpos2 = new BlockPos(l4, i5, j5);
 
 					if (worldgenlevel.isEmptyBlock(blockpos2))
@@ -145,24 +145,24 @@ public class ExtraMonsterRoomFeature extends Feature<ExtraMonsterRoomConfigurati
 						if (j3 == 1)
 						{
 							this.safeSetBlock(worldgenlevel, blockpos2, StructurePiece.reorient(worldgenlevel, blockpos2, Blocks.CHEST.defaultBlockState()), predicate);
-							RandomizableContainer.setBlockEntityLootTable(worldgenlevel, randomsource, blockpos2, ModLootTables.EXTRA_SIMPLE_DUNGEON);
+							RandomizableContainer.setBlockEntityLootTable(worldgenlevel, random, blockpos2, ModLootTables.EXTRA_SIMPLE_DUNGEON);
 							break;
 						}
 					}
 				}
 			}
 
-			this.setSpawner(worldgenlevel, blockpos, predicate, randomsource);
+			this.setSpawner(worldgenlevel, blockpos, predicate, random);
 
-			if (randomsource.nextFloat() < config.doubleSpawnerChance())
+			if (random.nextFloat() < config.doubleSpawnerChance())
 			{
-				this.setSpawner(worldgenlevel, blockpos.above(), predicate, randomsource);
+				this.setSpawner(worldgenlevel, blockpos.above(), predicate, random);
 			}
 
-			placeSusGravel(worldgenlevel, blockpos.east().below(), randomsource, config.suspiciousGravelChance());
-			placeSusGravel(worldgenlevel, blockpos.south().below(), randomsource, config.suspiciousGravelChance());
-			placeSusGravel(worldgenlevel, blockpos.west().below(), randomsource, config.suspiciousGravelChance());
-			placeSusGravel(worldgenlevel, blockpos.north().below(), randomsource, config.suspiciousGravelChance());
+			placeSusGravel(worldgenlevel, blockpos.east().below(), random, config.suspiciousGravelChance());
+			placeSusGravel(worldgenlevel, blockpos.south().below(), random, config.suspiciousGravelChance());
+			placeSusGravel(worldgenlevel, blockpos.west().below(), random, config.suspiciousGravelChance());
+			placeSusGravel(worldgenlevel, blockpos.north().below(), random, config.suspiciousGravelChance());
 
 			return true;
 		}

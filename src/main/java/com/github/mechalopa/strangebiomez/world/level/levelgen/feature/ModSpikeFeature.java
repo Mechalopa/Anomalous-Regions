@@ -22,8 +22,8 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 	{
 		ModSpikeConfiguration config = context.config();
 		BlockPos blockpos = context.origin();
-		RandomSource randomsource = context.random();
 		WorldGenLevel worldgenlevel = context.level();
+		RandomSource random = context.random();
 
 		while (worldgenlevel.isEmptyBlock(blockpos) && blockpos.getY() > worldgenlevel.getMinBuildHeight() + 2)
 		{
@@ -36,13 +36,13 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 		}
 		else
 		{
-			blockpos = blockpos.above(randomsource.nextInt(4));
-			int i = randomsource.nextInt(4) + 7;
-			int j = i / 4 + randomsource.nextInt(2);
+			blockpos = blockpos.above(random.nextInt(4));
+			int i = random.nextInt(4) + 7;
+			int j = i / 4 + random.nextInt(2);
 
-			if (j > 1 && randomsource.nextFloat() < config.chanceOfTallerSpike())
+			if (j > 1 && random.nextFloat() < config.chanceOfTallerSpike())
 			{
-				blockpos = blockpos.above(10 + randomsource.nextInt(30));
+				blockpos = blockpos.above(10 + random.nextInt(30));
 			}
 
 			for (int k = 0; k < i; k++)
@@ -58,7 +58,7 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 					{
 						float f2 = Mth.abs(j1) - 0.25F;
 
-						if ((i1 == 0 && j1 == 0 || !(f1 * f1 + f2 * f2 > f * f)) && (i1 != -l && i1 != l && j1 != -l && j1 != l || !(randomsource.nextFloat() > 0.75F)))
+						if ((i1 == 0 && j1 == 0 || !(f1 * f1 + f2 * f2 > f * f)) && (i1 != -l && i1 != l && j1 != -l && j1 != l || !(random.nextFloat() > 0.75F)))
 						{
 							if (canReplace(worldgenlevel, blockpos.offset(i1, k, j1), config))
 							{
@@ -97,7 +97,7 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 
 					if (Math.abs(l1) == 1 && Math.abs(i2) == 1)
 					{
-						j2 = randomsource.nextInt(5);
+						j2 = random.nextInt(5);
 					}
 
 					while (blockpos1.getY() > 50)
@@ -112,8 +112,8 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 
 						if (--j2 <= 0)
 						{
-							blockpos1 = blockpos1.below(randomsource.nextInt(5) + 1);
-							j2 = randomsource.nextInt(5);
+							blockpos1 = blockpos1.below(random.nextInt(5) + 1);
+							j2 = random.nextInt(5);
 						}
 					}
 				}
