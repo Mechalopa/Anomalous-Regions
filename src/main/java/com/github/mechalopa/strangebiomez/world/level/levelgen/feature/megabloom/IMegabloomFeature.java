@@ -3,16 +3,65 @@ package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloo
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.IMegabloomConfiguration;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.BlockPos.MutableBlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelWriter;
+import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.Feature;
 
 public interface IMegabloomFeature
 {
+	public default boolean place(BlockPos pos, WorldGenLevel level, RandomSource random, IMegabloomConfiguration config)
+	{
+		final int stemHeight = this.getStemHeight(random, config);
+		BlockPos.MutableBlockPos mutableblockpos = new BlockPos.MutableBlockPos();
+
+		if (!this.isValidPosition(level, pos, stemHeight, mutableblockpos, config))
+		{
+			return false;
+		}
+		else
+		{
+			this.makePetals(level, random, pos, stemHeight, mutableblockpos, config);
+			this.placeTrunk(level, random, pos, config, stemHeight, mutableblockpos);
+			return true;
+		}
+	}
+
+	public default void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, IMegabloomConfiguration config)
+	{
+		final int i = this.getPetalRadius();
+
+		for (int j = stemHeight; j < stemHeight + this.getPetalHeight(); j++)
+		{
+			for (int k = -i; k <= i; k++)
+			{
+				for (int l = -i; l <= i; l++)
+				{
+					if (this.isPetalPlaceable(i, stemHeight, k, j, l))
+					{
+						mutablePos.setWithOffset(pos, k, j, l);
+
+						if (!level.getBlockState(mutablePos).isSolidRender(level, mutablePos))
+						{
+							BlockState blockstate = config.petalProvider(this.isAnotherPetalColor(i, stemHeight, k, j, l)).getState(random, pos);
+							this.setBlock(level, mutablePos, blockstate);
+						}
+					}
+				}
+			}
+		}
+	}
+
+	public default boolean isAnotherPetalColor(int petalRadius, int stemHeight, int x, int y, int z)
+	{
+		return false;
+	}
+
 	public default void placeTrunk(LevelAccessor level, RandomSource random, BlockPos pos, IMegabloomConfiguration config, int stemHeight, BlockPos.MutableBlockPos mutablePos)
 	{
 		for (int i = 0; i < stemHeight; i++)
@@ -21,12 +70,12 @@ public interface IMegabloomFeature
 
 			if (!level.getBlockState(mutablePos).isSolidRender(level, mutablePos))
 			{
-				this.setStemBlock(level, mutablePos, config.stemProvider().getState(random, pos));
+				this.setBlock(level, mutablePos, config.stemProvider().getState(random, pos));
 			}
 		}
 	}
 
-	public void setStemBlock(LevelWriter level, BlockPos pos, BlockState state);
+	public void setBlock(LevelWriter level, BlockPos pos, BlockState state);
 
 	public default int getStemHeight(RandomSource random, IMegabloomConfiguration config)
 	{

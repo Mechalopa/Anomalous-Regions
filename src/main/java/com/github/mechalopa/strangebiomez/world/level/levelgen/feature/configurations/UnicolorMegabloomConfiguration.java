@@ -3,10 +3,9 @@ package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configur
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 
-import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 
-public class UnicolorMegabloomConfiguration implements FeatureConfiguration, IMegabloomConfiguration
+public class UnicolorMegabloomConfiguration implements IMegabloomConfiguration
 {
 	public static final Codec<UnicolorMegabloomConfiguration> CODEC = RecordCodecBuilder.create(p -> p.group(
 			BlockStateProvider.CODEC.fieldOf("petal_provider").forGetter(p1 -> p1.petalProvider),
@@ -26,6 +25,12 @@ public class UnicolorMegabloomConfiguration implements FeatureConfiguration, IMe
 		this.stemBaseHeight = stemBaseHeight;
 		this.stemHeightRand = stemHeightRand;
 		this.stemProvider = stemProvider;
+	}
+
+	@Override
+	public BlockStateProvider petalProvider(boolean flag)
+	{
+		return this.petalProvider();
 	}
 
 	public BlockStateProvider petalProvider()

@@ -1,9 +1,12 @@
 package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations;
 
+import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 
-public interface IMegabloomConfiguration
+public interface IMegabloomConfiguration extends FeatureConfiguration
 {
+	public BlockStateProvider petalProvider(boolean flag);
+
 	public int stemBaseHeight();
 
 	public int stemHeightRand();
