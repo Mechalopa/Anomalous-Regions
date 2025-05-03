@@ -1,5 +1,6 @@
 package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom;
 
+import com.github.mechalopa.strangebiomez.util.ModTags;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.IMegabloomConfiguration;
 
 import net.minecraft.core.BlockPos;
@@ -91,7 +92,7 @@ public interface IMegabloomFeature
 		{
 			BlockState blockstate = level.getBlockState(pos.below());
 
-			if (!Feature.isDirt(blockstate))
+			if (!Feature.isDirt(blockstate) && !blockstate.is(ModTags.BlockTags.MEGABLOOM_GROW_BLOCK))
 			{
 				return false;
 			}

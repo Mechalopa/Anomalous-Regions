@@ -1,0 +1,23 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:animals_spawnable_on",
+    "minecraft:moss_block",
+    {
+      "id": "#c:moss_blocks",
+      "required": false
+    },
+    {
+      "id": "#c:moss_block",
+      "required": false
+    },
+    {
+      "id": "farmersdelight:rich_soil",
+      "required": false
+    },
+    {
+      "id": "natures_spirit:red_moss_block",
+      "required": false
+    }
+  ]
+}
