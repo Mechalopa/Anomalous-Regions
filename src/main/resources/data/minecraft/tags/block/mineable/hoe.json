@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "#strangebiomez:leaves"
+    "#strangebiomez:leaves",
+    "#strangebiomez:megabloom_petals"
   ]
 }

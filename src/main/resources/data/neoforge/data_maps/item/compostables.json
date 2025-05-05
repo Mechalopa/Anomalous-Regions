@@ -6,6 +6,12 @@
     "#strangebiomez:lichen": {
       "chance": 0.5
     },
+    "#strangebiomez:megabloom_petals": {
+      "chance": 0.5
+    },
+    "#strangebiomez:megabloom_stems": {
+      "chance": 0.5
+    },
     "#strangebiomez:mushrooms": {
       "chance": 0.65
     },

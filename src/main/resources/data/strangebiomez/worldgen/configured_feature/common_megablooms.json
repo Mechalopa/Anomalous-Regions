@@ -9,7 +9,7 @@
             "petal_provider": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:yellow_concrete"
+                "Name": "strangebiomez:yellow_megabloom_petal"
               }
             },
             "stem_base_height": 2,
@@ -17,7 +17,10 @@
             "stem_provider": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:lime_concrete"
+                "Name": "strangebiomez:megabloom_stem",
+                "Properties": {
+                  "axis": "y"
+                }
               }
             }
           }
@@ -31,7 +34,7 @@
             "petal_provider": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:red_concrete"
+                "Name": "strangebiomez:red_megabloom_petal"
               }
             },
             "stem_base_height": 3,
@@ -39,7 +42,10 @@
             "stem_provider": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:lime_concrete"
+                "Name": "strangebiomez:megabloom_stem",
+                "Properties": {
+                  "axis": "y"
+                }
               }
             }
           }
@@ -53,13 +59,13 @@
             "petal_provider_a": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:white_concrete"
+                "Name": "strangebiomez:white_megabloom_petal"
               }
             },
             "petal_provider_b": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:yellow_concrete"
+                "Name": "strangebiomez:yellow_megabloom_petal"
               }
             },
             "stem_base_height": 4,
@@ -67,7 +73,10 @@
             "stem_provider": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:lime_concrete"
+                "Name": "strangebiomez:megabloom_stem",
+                "Properties": {
+                  "axis": "y"
+                }
               }
             }
           }
@@ -81,7 +90,7 @@
             "petal_provider": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:blue_concrete"
+                "Name": "strangebiomez:blue_megabloom_petal"
               }
             },
             "stem_base_height": 4,
@@ -89,7 +98,10 @@
             "stem_provider": {
               "type": "minecraft:simple_state_provider",
               "state": {
-                "Name": "minecraft:lime_concrete"
+                "Name": "strangebiomez:megabloom_stem",
+                "Properties": {
+                  "axis": "y"
+                }
               }
             }
           }

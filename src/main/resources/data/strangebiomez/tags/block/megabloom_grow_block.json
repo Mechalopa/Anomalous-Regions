@@ -4,6 +4,14 @@
     "#minecraft:animals_spawnable_on",
     "minecraft:moss_block",
     {
+      "id": "#c:grass_blocks",
+      "required": false
+    },
+    {
+      "id": "#c:grass_block",
+      "required": false
+    },
+    {
       "id": "#c:moss_blocks",
       "required": false
     },

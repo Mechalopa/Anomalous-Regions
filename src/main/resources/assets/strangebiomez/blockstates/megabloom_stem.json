@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "strangebiomez:block/megabloom_stem_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "strangebiomez:block/megabloom_stem"
+    },
+    "axis=z": {
+      "model": "strangebiomez:block/megabloom_stem_horizontal",
+      "x": 90
+    }
+  }
+}

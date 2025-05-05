@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 1.0,
+  "ingredient": {
+    "item": "strangebiomez:white_megabloom_petal"
+  },
+  "result": {
+    "id": "minecraft:light_gray_dye"
+  }
+}

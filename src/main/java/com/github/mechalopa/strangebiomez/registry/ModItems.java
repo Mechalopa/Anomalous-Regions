@@ -18,6 +18,12 @@ public class ModItems
 
 	public static final Supplier<Item> CYANIC_BIRCH_LEAVES = REGISTRY.register("cyanic_birch_leaves", () -> new BlockItem(ModBlocks.CYANIC_BIRCH_LEAVES.get(), new Item.Properties()));
 	public static final Supplier<Item> CYANIC_BIRCH_SAPLING = REGISTRY.register("cyanic_birch_sapling", () -> new BlockItem(ModBlocks.CYANIC_BIRCH_SAPLING.get(), new Item.Properties()));
+	public static final Supplier<Item> MEGABLOOM_STEM = REGISTRY.register("megabloom_stem", () -> new BlockItem(ModBlocks.MEGABLOOM_STEM.get(), new Item.Properties()));
+	public static final Supplier<Item> WHITE_MEGABLOOM_PETAL = REGISTRY.register("white_megabloom_petal", () -> new BlockItem(ModBlocks.WHITE_MEGABLOOM_PETAL.get(), new Item.Properties()));
+	public static final Supplier<Item> RED_MEGABLOOM_PETAL = REGISTRY.register("red_megabloom_petal", () -> new BlockItem(ModBlocks.RED_MEGABLOOM_PETAL.get(), new Item.Properties()));
+	public static final Supplier<Item> YELLOW_MEGABLOOM_PETAL = REGISTRY.register("yellow_megabloom_petal", () -> new BlockItem(ModBlocks.YELLOW_MEGABLOOM_PETAL.get(), new Item.Properties()));
+	public static final Supplier<Item> BLUE_MEGABLOOM_PETAL = REGISTRY.register("blue_megabloom_petal", () -> new BlockItem(ModBlocks.BLUE_MEGABLOOM_PETAL.get(), new Item.Properties()));
+	public static final Supplier<Item> MAGENTA_MEGABLOOM_PETAL = REGISTRY.register("magenta_megabloom_petal", () -> new BlockItem(ModBlocks.MAGENTA_MEGABLOOM_PETAL.get(), new Item.Properties()));
 	public static final Supplier<Item> CURLY_GRASS = REGISTRY.register("curly_grass", () -> new BlockItem(ModBlocks.CURLY_GRASS.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> new DoubleHighBlockItem(ModBlocks.TALL_CURLY_GRASS.get(), new Item.Properties()));
 	public static final Supplier<Item> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> new DoubleHighBlockItem(ModBlocks.TWISTING_DEAD_BUSH.get(), new Item.Properties()));
