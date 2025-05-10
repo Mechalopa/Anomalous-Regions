@@ -5,6 +5,9 @@
     },
     "strangebiomez:insane_peaks": {
       "villager_type": "minecraft:snow"
+    },
+    "strangebiomez:pumpkin_fields": {
+      "villager_type": "minecraft:taiga"
     }
   }
 }

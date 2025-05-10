@@ -1,6 +1,10 @@
+Eroded Haunted Woods 浸食された幽魂の森
 Flooded Forest 水浸しの森
 Haunted Woods 幽魂の森
 Jellyfish Lagoon クラゲの楽園
+Megalith Plains 巨石平原
 Potato Wastelands ジャガイモ荒野
+Silvergrass Fields ススキ草原
 Suger Sanctuary 砂糖まみれの聖域
+Toxic Marsh 毒の湿地
 Windswept Cherry Forest 吹きさらしのサクラの生えた森

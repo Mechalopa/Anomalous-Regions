@@ -66,6 +66,7 @@
       "minecraft:ore_redstone",
       "minecraft:ore_redstone_lower",
       "minecraft:ore_diamond",
+      "minecraft:ore_diamond_medium",
       "minecraft:ore_diamond_large",
       "minecraft:ore_diamond_buried",
       "minecraft:ore_lapis",
@@ -126,19 +127,19 @@
         "type": "minecraft:zombie",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 19
+        "weight": 38
       },
       {
         "type": "minecraft:zombie_villager",
         "maxCount": 1,
         "minCount": 1,
-        "weight": 1
+        "weight": 2
       },
       {
         "type": "minecraft:skeleton",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 20
+        "weight": 50
       },
       {
         "type": "minecraft:creeper",
@@ -168,13 +169,13 @@
         "type": "minecraft:husk",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 80
+        "weight": 60
       },
       {
         "type": "minecraft:stray",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 80
+        "weight": 60
       }
     ],
     "underground_water_creature": [

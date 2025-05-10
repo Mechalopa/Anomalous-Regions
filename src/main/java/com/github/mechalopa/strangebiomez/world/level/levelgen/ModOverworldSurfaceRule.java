@@ -20,6 +20,7 @@ public class ModOverworldSurfaceRule
 	private static final SurfaceRules.RuleSource SANDSTONE = makeStateRule(Blocks.SANDSTONE);
 	private static final SurfaceRules.RuleSource STONE = makeStateRule(Blocks.STONE);
 	private static final SurfaceRules.RuleSource GRAVEL = makeStateRule(Blocks.GRAVEL);
+	private static final SurfaceRules.RuleSource COARSE_DIRT = makeStateRule(Blocks.COARSE_DIRT);
 	private static final SurfaceRules.RuleSource PACKED_ICE = makeStateRule(Blocks.PACKED_ICE);
 	private static final SurfaceRules.RuleSource BLUE_ICE = makeStateRule(Blocks.BLUE_ICE);
 	private static final SurfaceRules.RuleSource POWDER_SNOW = makeStateRule(Blocks.POWDER_SNOW);
@@ -74,6 +75,10 @@ public class ModOverworldSurfaceRule
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, 0.0D, 0.025D), ICE),
 					SurfaceRules.ifTrue(conditionsource9, PACKED_ICE)
 				)
+			),
+			SurfaceRules.ifTrue(
+				SurfaceRules.isBiome(ModBiomes.PUMPKIN_FIELDS),
+				SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0125, 0.0025D), COARSE_DIRT))
 			)
 		);
 		SurfaceRules.RuleSource rulesource4 = SurfaceRules.sequence(
