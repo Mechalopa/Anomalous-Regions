@@ -6,7 +6,7 @@ import java.util.function.Predicate;
 
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
 import com.github.mechalopa.strangebiomez.registry.ModDataMaps;
-import com.github.mechalopa.strangebiomez.util.ModLootTables;
+import com.github.mechalopa.strangebiomez.registry.ModLootTables;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ExtraMonsterRoomConfiguration;
 import com.mojang.serialization.Codec;
 

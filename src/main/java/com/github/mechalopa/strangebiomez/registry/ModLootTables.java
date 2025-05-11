@@ -1,4 +1,4 @@
-package com.github.mechalopa.strangebiomez.util;
+package com.github.mechalopa.strangebiomez.registry;
 
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
 
@@ -9,10 +9,10 @@ import net.minecraft.world.level.storage.loot.LootTable;
 
 public class ModLootTables
 {
-	public static final ResourceKey<LootTable> EXTRA_MONSTER_ROOM_ARCHAEOLOGY = register("archaeology/extra_monster_room");
-	public static final ResourceKey<LootTable> EXTRA_SIMPLE_DUNGEON = register("chests/extra_simple_dungeon");
+	public static final ResourceKey<LootTable> EXTRA_MONSTER_ROOM_ARCHAEOLOGY = createKey("archaeology/extra_monster_room");
+	public static final ResourceKey<LootTable> EXTRA_SIMPLE_DUNGEON = createKey("chests/extra_simple_dungeon");
 
-	private static ResourceKey<LootTable> register(String name)
+	private static ResourceKey<LootTable> createKey(String name)
 	{
 		return ResourceKey.create(Registries.LOOT_TABLE, ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, name));
 	}

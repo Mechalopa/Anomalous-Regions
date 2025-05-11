@@ -1,0 +1,166 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:bogged",
+    "minecraft:drowned",
+    "minecraft:husk",
+    "minecraft:skeleton",
+    "minecraft:stray",
+    "minecraft:wither_skeleton",
+    "minecraft:zombie",
+    "minecraft:zombie_villager",
+    "minecraft:zombified_piglin",
+    {
+      "id": "specialmobs:drowned",
+      "required": false
+    },
+    {
+      "id": "specialmobs:huskzombie",
+      "required": false
+    },
+    {
+      "id": "specialmobs:skeleton",
+      "required": false
+    },
+    {
+      "id": "specialmobs:strayskeleton",
+      "required": false
+    },
+    {
+      "id": "specialmobs:witherskeleton",
+      "required": false
+    },
+    {
+      "id": "specialmobs:zombie",
+      "required": false
+    },
+    {
+      "id": "specialmobs:zombifiedpiglin",
+      "required": false
+    },
+    {
+      "id": "sullysmod:bouldering_zombie",
+      "required": false
+    },
+    {
+      "id": "enderzoology:fallen_knight",
+      "required": false
+    },
+    {
+      "id": "enderzoology:infested_zombie",
+      "required": false
+    },
+    {
+      "id": "tinyskeletons:baby_skeleton",
+      "required": false
+    },
+    {
+      "id": "tinyskeletons:baby_wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "tinyskeletons:baby_stray",
+      "required": false
+    },
+    {
+      "id": "tinyskeletons:baby_bogged",
+      "required": false
+    },
+    {
+      "id": "eternalnether:corpor",
+      "required": false
+    },
+    {
+      "id": "eternalnether:wither_skeleton_knight",
+      "required": false
+    },
+    {
+      "id": "eternalnether:wraither",
+      "required": false
+    },
+    {
+      "id": "variantsandventures:gelid",
+      "required": false
+    },
+    {
+      "id": "variantsandventures:murk",
+      "required": false
+    },
+    {
+      "id": "variantsandventures:thicket",
+      "required": false
+    },
+    {
+      "id": "variantsandventures:verdant",
+      "required": false
+    },
+    {
+      "id": "earthmobsmod:bouldering_drowned",
+      "required": false
+    },
+    {
+      "id": "earthmobsmod:bouldering_frozen_zombie",
+      "required": false
+    },
+    {
+      "id": "earthmobsmod:bouldering_zombie",
+      "required": false
+    },
+    {
+      "id": "earthmobsmod:lobber_drowned",
+      "required": false
+    },
+    {
+      "id": "earthmobsmod:lobber_husk",
+      "required": false
+    },
+    {
+      "id": "earthmobsmod:lobber_zombie",
+      "required": false
+    },
+    {
+      "id": "twilightforest:skeleton_druid",
+      "required": false
+    },
+    {
+      "id": "rottencreatures:burned",
+      "required": false
+    },
+    {
+      "id": "rottencreatures:frostbitten",
+      "required": false
+    },
+    {
+      "id": "rottencreatures:glacial_hunter",
+      "required": false
+    },
+    {
+      "id": "rottencreatures:swampy",
+      "required": false
+    },
+    {
+      "id": "more_babies:bogged",
+      "required": false
+    },
+    {
+      "id": "more_babies:skeleton",
+      "required": false
+    },
+    {
+      "id": "more_babies:stray",
+      "required": false
+    },
+    {
+      "id": "more_babies:wither_skeleton",
+      "required": false
+    },
+    {
+      "id": "eidolon:giant_skeleton",
+      "required": false
+    },
+    {
+      "id": "eidolon:zombie_brute",
+      "required": false
+    }
+  ]
+}

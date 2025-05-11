@@ -5,6 +5,7 @@ import com.github.mechalopa.strangebiomez.StrangeBiomez;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
@@ -27,12 +28,18 @@ public class ModTags
 	{
 		public static final TagKey<Biome> ALLOWS_UNDERGROUND_HUSK_SPAWNS = createBiomeTag("allows_underground_husk_spawns");
 		public static final TagKey<Biome> ALLOWS_UNDERGROUND_STRAY_SPAWNS = createBiomeTag("allows_underground_stray_spawns");
+		public static final TagKey<Biome> MOBS_SPAWN_EQUIPPED_WITH_CARVED_PUMPKIN = createBiomeTag("mobs_spawn_equipped_with_carved_pumpkin");
 		public static final TagKey<Biome> PRODUCES_TWISTING_DEAD_BUSH = createBiomeTag("produces_twisting_dead_bush");
 	}
 
 	public static final class EnchantmentTags
 	{
 		public static final TagKey<Enchantment> PREVENTS_SILVER_SPROUTS_INFESTED_EFFECTS = createEnchantmentTag("prevents_silver_sprouts_infested_effects");
+	}
+
+	public static final class EntityTypeTags
+	{
+		public static final TagKey<EntityType<?>> CAN_SPAWN_EQUIPPED_WITH_CARVED_PUMPKIN = createEntityTypeTag("can_spawn_equipped_with_carved_pumpkin");
 	}
 
 	private static TagKey<Block> createBlockTag(String name)
@@ -48,5 +55,10 @@ public class ModTags
 	private static TagKey<Enchantment> createEnchantmentTag(String name)
 	{
 		return TagKey.create(Registries.ENCHANTMENT, ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, name));
+	}
+
+	private static TagKey<EntityType<?>> createEntityTypeTag(String name)
+	{
+		return TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, name));
 	}
 }
