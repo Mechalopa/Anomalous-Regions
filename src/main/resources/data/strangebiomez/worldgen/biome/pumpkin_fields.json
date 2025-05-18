@@ -23,7 +23,7 @@
       "replace_current_music": false,
       "sound": "minecraft:music.overworld.old_growth_taiga"
     },
-    "sky_color": 11834298,
+    "sky_color": 11568009,
     "water_color": 4159204,
     "water_fog_color": 329011
   },
@@ -85,7 +85,7 @@
       "strangebiomez:trees_pumpkin_fields",
       "strangebiomez:pumpkin_fields_flowers",
       "strangebiomez:patch_grass_pumpkin_fields",
-      "strangebiomez:patch_twisting_dead_bush_pumpkin_fields",
+      "strangebiomez:patch_twisting_dead_bush",
       "strangebiomez:patch_dead_bush_pumpkin_fields",
       "minecraft:brown_mushroom_taiga",
       "minecraft:red_mushroom_taiga",
