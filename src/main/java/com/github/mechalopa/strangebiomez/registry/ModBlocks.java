@@ -36,6 +36,8 @@ public class ModBlocks
 
 	public static final Supplier<Block> CYANIC_BIRCH_LEAVES = REGISTRY.register("cyanic_birch_leaves", () -> new ModLeavesBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN).sound(SoundType.GRASS)));
 	public static final Supplier<Block> CYANIC_BIRCH_SAPLING = REGISTRY.register("cyanic_birch_sapling", () -> new ModSaplingBlock(ModTreeGrower.CYANIC_BIRCH));
+	public static final Supplier<Block> HAUNTED_SPRUCE_LEAVES = REGISTRY.register("haunted_spruce_leaves", () -> new ModLeavesBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN).sound(SoundType.GRASS)));
+	public static final Supplier<Block> HAUNTED_SPRUCE_SAPLING = REGISTRY.register("haunted_spruce_sapling", () -> new ModSaplingBlock(ModTreeGrower.HAUNTED_SPRUCE));
 	public static final Supplier<Block> MEGABLOOM_STEM = REGISTRY.register("megabloom_stem", () -> new MegabloomStemBlock(BlockBehaviour.Properties.of().mapColor(p -> p.getValue(RotatedPillarBlock.AXIS) == Direction.Axis.Y ? MapColor.COLOR_LIGHT_GREEN : MapColor.PLANT)));
 	public static final Supplier<Block> WHITE_MEGABLOOM_PETAL = REGISTRY.register("white_megabloom_petal", () -> new MegabloomPetalBlock(BlockBehaviour.Properties.of().mapColor(MapColor.QUARTZ)));
 	public static final Supplier<Block> RED_MEGABLOOM_PETAL = REGISTRY.register("red_megabloom_petal", () -> new MegabloomPetalBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_RED)));

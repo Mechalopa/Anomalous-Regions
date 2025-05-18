@@ -3,6 +3,9 @@
     "strangebiomez:eldritch_valley": {
       "villager_type": "minecraft:desert"
     },
+    "strangebiomez:haunted_woods": {
+      "villager_type": "minecraft:taiga"
+    },
     "strangebiomez:insane_peaks": {
       "villager_type": "minecraft:snow"
     },

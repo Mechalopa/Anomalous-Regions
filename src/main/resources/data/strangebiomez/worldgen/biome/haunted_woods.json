@@ -6,7 +6,7 @@
       "minecraft:canyon"
     ]
   },
-  "creature_spawn_probability": 0.03,
+  "creature_spawn_probability": 0.04,
   "downfall": 0.3,
   "effects": {
     "additions_sound": {
@@ -15,8 +15,8 @@
     },
     "ambient_sound": "minecraft:ambient.warped_forest.loop",
     "fog_color": 12638463,
-    "foliage_color": 8347484,
-    "grass_color": 8155999,
+    "foliage_color": 8027227,
+    "grass_color": 9210696,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
@@ -30,8 +30,8 @@
       "sound": "minecraft:music.nether.soul_sand_valley"
     },
     "sky_color": 9534845,
-    "water_color": 4159204,
-    "water_fog_color": 329011
+    "water_color": 3832426,
+    "water_fog_color": 5077600
   },
   "features": [
     [],
@@ -88,7 +88,7 @@
     [
       "minecraft:glow_lichen",
       "minecraft:patch_large_fern",
-      "minecraft:trees_old_growth_spruce_taiga",
+      "strangebiomez:trees_haunted_woods",
       "minecraft:patch_grass_taiga",
       "strangebiomez:patch_twisting_dead_bush",
       "minecraft:patch_dead_bush",

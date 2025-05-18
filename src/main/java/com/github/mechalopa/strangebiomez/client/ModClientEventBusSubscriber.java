@@ -23,12 +23,11 @@ public class ModClientEventBusSubscriber
 	@SubscribeEvent
 	public static void setupClient(final FMLClientSetupEvent event){}
 
-//	public static final ColorResolver BIRCH_LEAVES_COLOR_RESOLVER = (biome, x, y) -> biome != null && biome.getModifiedSpecialEffects().getGrassColorModifier() == ModGrassColorModifierEnumExtension.MAGICAL_FOREST ? 5420751 : FoliageColor.getBirchColor();
-
 	@SubscribeEvent
 	public static void registerBlockColor(final RegisterColorHandlersEvent.Block event)
 	{
 		event.register((blockstate, getter, pos, tintIndex) -> getCyanicBirchColor(), ModBlocks.CYANIC_BIRCH_LEAVES.get());
+		event.register((blockstate, getter, pos, tintIndex) -> getHauntedSpruceColor(), ModBlocks.HAUNTED_SPRUCE_LEAVES.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, pos) : GrassColor.getDefaultColor(), ModBlocks.CURLY_GRASS.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, blockstate.getValue(DoublePlantBlock.HALF) == DoubleBlockHalf.UPPER ? pos.below() : pos) : GrassColor.getDefaultColor(), ModBlocks.TALL_CURLY_GRASS.get());
 	}
@@ -39,18 +38,17 @@ public class ModClientEventBusSubscriber
 		event.register((stack, tintIndex) -> {
 			BlockState blockstate = ((BlockItem)stack.getItem()).getBlock().defaultBlockState();
 			return event.getBlockColors().getColor(blockstate, null, null, tintIndex);
-		}, ModBlocks.CYANIC_BIRCH_LEAVES.get(), ModBlocks.CURLY_GRASS.get());
+		}, ModBlocks.CYANIC_BIRCH_LEAVES.get(), ModBlocks.HAUNTED_SPRUCE_LEAVES.get(), ModBlocks.CURLY_GRASS.get());
 		event.register((stack, tintIndex) -> GrassColor.get(0.5D, 1.0D), ModBlocks.TALL_CURLY_GRASS.get());
 	}
-
-//	@SubscribeEvent
-//	public static void registerColorResolvers(final RegisterColorHandlersEvent.ColorResolvers event)
-//	{
-//		event.register(BIRCH_LEAVES_COLOR_RESOLVER);
-//	}
 
 	public static int getCyanicBirchColor()
 	{
 		return 5420751;
+	}
+
+	public static int getHauntedSpruceColor()
+	{
+		return 6383675;
 	}
 }

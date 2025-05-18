@@ -18,6 +18,8 @@ public class ModItems
 
 	public static final Supplier<Item> CYANIC_BIRCH_LEAVES = REGISTRY.register("cyanic_birch_leaves", () -> new BlockItem(ModBlocks.CYANIC_BIRCH_LEAVES.get(), new Item.Properties()));
 	public static final Supplier<Item> CYANIC_BIRCH_SAPLING = REGISTRY.register("cyanic_birch_sapling", () -> new BlockItem(ModBlocks.CYANIC_BIRCH_SAPLING.get(), new Item.Properties()));
+	public static final Supplier<Item> HAUNTED_SPRUCE_LEAVES = REGISTRY.register("haunted_spruce_leaves", () -> new BlockItem(ModBlocks.HAUNTED_SPRUCE_LEAVES.get(), new Item.Properties()));
+	public static final Supplier<Item> HAUNTED_SPRUCE_SAPLING = REGISTRY.register("haunted_spruce_sapling", () -> new BlockItem(ModBlocks.HAUNTED_SPRUCE_SAPLING.get(), new Item.Properties()));
 	public static final Supplier<Item> MEGABLOOM_STEM = REGISTRY.register("megabloom_stem", () -> new BlockItem(ModBlocks.MEGABLOOM_STEM.get(), new Item.Properties()));
 	public static final Supplier<Item> WHITE_MEGABLOOM_PETAL = REGISTRY.register("white_megabloom_petal", () -> new BlockItem(ModBlocks.WHITE_MEGABLOOM_PETAL.get(), new Item.Properties()));
 	public static final Supplier<Item> RED_MEGABLOOM_PETAL = REGISTRY.register("red_megabloom_petal", () -> new BlockItem(ModBlocks.RED_MEGABLOOM_PETAL.get(), new Item.Properties()));

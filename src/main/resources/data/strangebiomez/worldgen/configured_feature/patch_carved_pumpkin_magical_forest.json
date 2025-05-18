@@ -21,7 +21,7 @@
                     "facing": "east"
                   }
                 },
-                "weight": 2
+                "weight": 1
               },
               {
                 "data": {
@@ -30,7 +30,7 @@
                     "facing": "west"
                   }
                 },
-                "weight": 2
+                "weight": 1
               },
               {
                 "data": {
@@ -39,7 +39,7 @@
                     "facing": "north"
                   }
                 },
-                "weight": 2
+                "weight": 1
               },
               {
                 "data": {
@@ -48,7 +48,7 @@
                     "facing": "south"
                   }
                 },
-                "weight": 2
+                "weight": 1
               }
             ]
           }

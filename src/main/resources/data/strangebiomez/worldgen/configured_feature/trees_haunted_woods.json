@@ -1,11 +1,11 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": "minecraft:spruce_checked",
+    "default": "strangebiomez:haunted_spruce_cobwebs",
     "features": [
       {
-        "chance": 0.95,
-        "feature": "minecraft:mega_spruce_checked"
+        "chance": 0.75,
+        "feature": "strangebiomez:mega_haunted_spruce_cobwebs"
       }
     ]
   }
