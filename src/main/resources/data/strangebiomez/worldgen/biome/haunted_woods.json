@@ -14,9 +14,9 @@
       "tick_chance": 0.0111
     },
     "ambient_sound": "minecraft:ambient.warped_forest.loop",
-    "fog_color": 12638463,
+    "fog_color": 11253951,
     "foliage_color": 8027227,
-    "grass_color": 9210696,
+    "grass_color": 9671272,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
@@ -29,7 +29,13 @@
       "replace_current_music": false,
       "sound": "minecraft:music.nether.soul_sand_valley"
     },
-    "sky_color": 9534845,
+    "particle": {
+      "options": {
+        "type": "minecraft:white_ash"
+      },
+      "probability": 0.00375
+    },
+    "sky_color": 9533046,
     "water_color": 3832426,
     "water_fog_color": 5077600
   },
@@ -87,11 +93,11 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:patch_large_fern",
+      "strangebiomez:patch_tall_grass_haunted_woods",
       "strangebiomez:trees_haunted_woods",
-      "minecraft:patch_grass_taiga",
+      "strangebiomez:patch_grass_haunted_woods",
       "strangebiomez:patch_twisting_dead_bush",
-      "minecraft:patch_dead_bush",
+      "strangebiomez:patch_dead_bush_haunted_woods",
       "minecraft:brown_mushroom_old_growth",
       "minecraft:red_mushroom_old_growth",
       "minecraft:brown_mushroom_normal",
@@ -132,12 +138,6 @@
         "type": "minecraft:wolf",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 8
-      },
-      {
-        "type": "minecraft:fox",
-        "maxCount": 4,
-        "minCount": 2,
         "weight": 8
       }
     ],

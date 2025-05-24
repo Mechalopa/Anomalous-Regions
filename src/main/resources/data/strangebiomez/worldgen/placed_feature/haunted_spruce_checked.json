@@ -1,5 +1,5 @@
 {
-  "feature": "strangebiomez:mega_haunted_spruce_cobwebs",
+  "feature": "strangebiomez:haunted_spruce",
   "placement": [
     {
       "type": "minecraft:block_predicate_filter",

@@ -4,12 +4,20 @@
     "default": "strangebiomez:oak_cobwebs",
     "features": [
       {
-        "chance": 0.444,
+        "chance": 0.394,
         "feature": "strangebiomez:spruce_cobwebs"
       },
       {
-        "chance": 0.222,
+        "chance": 0.05,
+        "feature": "strangebiomez:haunted_spruce_cobwebs"
+      },
+      {
+        "chance": 0.197,
         "feature": "minecraft:spruce_checked"
+      },
+      {
+        "chance": 0.025,
+        "feature": "strangebiomez:haunted_spruce_checked"
       },
       {
         "chance": 0.05,

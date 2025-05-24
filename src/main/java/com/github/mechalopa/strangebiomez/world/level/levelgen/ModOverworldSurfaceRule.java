@@ -27,8 +27,8 @@ public class ModOverworldSurfaceRule
 	private static final SurfaceRules.RuleSource ICE = makeStateRule(Blocks.ICE);
 	private static final SurfaceRules.RuleSource SOUL_SAND = makeStateRule(Blocks.SOUL_SAND);
 	private static final SurfaceRules.RuleSource SOUL_SOIL = makeStateRule(Blocks.SOUL_SOIL);
-	private static final SurfaceRules.RuleSource GRASS_BLOCK = makeStateRule(Blocks.GRASS_BLOCK);
-	private static final SurfaceRules.RuleSource DIRT = makeStateRule(Blocks.DIRT);
+//	private static final SurfaceRules.RuleSource GRASS_BLOCK = makeStateRule(Blocks.GRASS_BLOCK);
+//	private static final SurfaceRules.RuleSource DIRT = makeStateRule(Blocks.DIRT);
 
 	private static SurfaceRules.RuleSource makeStateRule(Block block)
 	{
@@ -58,7 +58,7 @@ public class ModOverworldSurfaceRule
 		SurfaceRules.ConditionSource conditionsource8 = SurfaceRules.noiseCondition(Noises.SURFACE, 0.5454D, 0.909D);
 		SurfaceRules.ConditionSource conditionsource9 = SurfaceRules.waterBlockCheck(0, 0);
 		SurfaceRules.ConditionSource conditionsource10 = SurfaceRules.steep();
-        SurfaceRules.RuleSource rulesource = SurfaceRules.sequence(SurfaceRules.ifTrue(conditionsource9, GRASS_BLOCK), DIRT);
+		SurfaceRules.RuleSource rulesource = SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, GRAVEL);
 		SurfaceRules.RuleSource rulesource1 = SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, STONE), GRAVEL);
 		SurfaceRules.RuleSource rulesource2 = SurfaceRules.sequence(
 			SurfaceRules.ifTrue(
@@ -68,6 +68,13 @@ public class ModOverworldSurfaceRule
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.POWDER_SNOW, 0.48D, 0.52D), SurfaceRules.ifTrue(conditionsource9, POWDER_SNOW)),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0625D, 0.025D), ICE),
 					SurfaceRules.ifTrue(conditionsource9, PACKED_ICE)
+				)
+			),
+			SurfaceRules.ifTrue(
+				SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS),
+				SurfaceRules.sequence(
+					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.3125, -0.125), SurfaceRules.ifTrue(conditionsource9, rulesource1)),
+					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0625D, 0.0125D), SurfaceRules.ifTrue(conditionsource9, SOUL_SOIL))
 				)
 			)
 		);
@@ -84,7 +91,7 @@ public class ModOverworldSurfaceRule
 			SurfaceRules.ifTrue(
 				SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS),
 				SurfaceRules.sequence(
-					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.GRAVEL, -0.05, 0.05), rulesource),
+					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.325, -0.25), SurfaceRules.ifTrue(conditionsource9, rulesource)),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.1D, -0.0175D), SurfaceRules.ifTrue(conditionsource9, SOUL_SOIL)),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0175D, 0.0125D), SurfaceRules.ifTrue(conditionsource9, SOUL_SAND)),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, 0.0125D, 0.025D), SurfaceRules.ifTrue(conditionsource9, SOUL_SOIL)),
