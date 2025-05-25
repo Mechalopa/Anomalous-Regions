@@ -4,8 +4,12 @@
     "default": "strangebiomez:haunted_spruce_cobwebs_haunted_woods",
     "features": [
       {
-        "chance": 0.75,
+        "chance": 0.625,
         "feature": "strangebiomez:mega_haunted_spruce_cobwebs_haunted_woods"
+      },
+      {
+        "chance": 0.25,
+        "feature": "strangebiomez:tall_haunted_spruce_cobwebs_haunted_woods"
       }
     ]
   }

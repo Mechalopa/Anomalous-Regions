@@ -20,6 +20,7 @@ public class ModOverworldSurfaceRule
 	private static final SurfaceRules.RuleSource SANDSTONE = makeStateRule(Blocks.SANDSTONE);
 	private static final SurfaceRules.RuleSource STONE = makeStateRule(Blocks.STONE);
 	private static final SurfaceRules.RuleSource GRAVEL = makeStateRule(Blocks.GRAVEL);
+	private static final SurfaceRules.RuleSource PODZOL = makeStateRule(Blocks.PODZOL);
 	private static final SurfaceRules.RuleSource COARSE_DIRT = makeStateRule(Blocks.COARSE_DIRT);
 	private static final SurfaceRules.RuleSource PACKED_ICE = makeStateRule(Blocks.PACKED_ICE);
 	private static final SurfaceRules.RuleSource BLUE_ICE = makeStateRule(Blocks.BLUE_ICE);
@@ -95,6 +96,7 @@ public class ModOverworldSurfaceRule
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.1D, -0.0175D), SurfaceRules.ifTrue(conditionsource9, SOUL_SOIL)),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0175D, 0.0125D), SurfaceRules.ifTrue(conditionsource9, SOUL_SAND)),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, 0.0125D, 0.025D), SurfaceRules.ifTrue(conditionsource9, SOUL_SOIL)),
+					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, 0.25D, 0.375D), SurfaceRules.ifTrue(conditionsource9, PODZOL)),
 					COARSE_DIRT
 				)
 			),

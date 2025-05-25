@@ -103,7 +103,8 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
-      "strangebiomez:patch_carved_pumpkin_haunted_woods"
+      "strangebiomez:patch_carved_pumpkin_haunted_woods",
+      "strangebiomez:a_lichen"
     ],
     [
       "minecraft:freeze_top_layer"
@@ -125,20 +126,38 @@
       {
         "type": "minecraft:sheep",
         "maxCount": 4,
-        "minCount": 4,
+        "minCount": 1,
         "weight": 12
       },
       {
         "type": "minecraft:pig",
         "maxCount": 4,
-        "minCount": 4,
+        "minCount": 1,
         "weight": 10
+      },
+      {
+        "type": "minecraft:chicken",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:cow",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 8
       },
       {
         "type": "minecraft:wolf",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 8
+        "weight": 5
+      },
+      {
+        "type": "minecraft:fox",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 5
       }
     ],
     "misc": [],

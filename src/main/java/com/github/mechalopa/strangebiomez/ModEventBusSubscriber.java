@@ -38,7 +38,7 @@ public class ModEventBusSubscriber
 	public static void registerBiomePlacements()
 	{
 		BiomePlacement.replaceOverworld(Biomes.BADLANDS, ModBiomes.ELDRITCH_VALLEY, 0.2D);
-		BiomePlacement.replaceOverworld(Biomes.WINDSWEPT_FOREST, ModBiomes.HAUNTED_WOODS, 0.2D);
+		BiomePlacement.replaceOverworld(Biomes.OLD_GROWTH_SPRUCE_TAIGA, ModBiomes.HAUNTED_WOODS, 0.25D);
 		BiomePlacement.replaceOverworld(Biomes.FROZEN_PEAKS, ModBiomes.INSANE_PEAKS, 0.3D);
 		BiomePlacement.replaceOverworld(Biomes.FOREST, ModBiomes.MAGICAL_FOREST, 0.15D);
 		BiomePlacement.replaceOverworld(Biomes.PLAINS, ModBiomes.MEGABLOOM_GARDEN, 0.15D);
