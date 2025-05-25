@@ -3,7 +3,6 @@ package com.github.mechalopa.strangebiomez.registry;
 import java.util.Locale;
 
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
-import com.github.mechalopa.strangebiomez.world.level.levelgen.structure.structures.SDFossilPieces;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.structure.structures.SurfaceFossilPieces;
 
 import net.minecraft.core.registries.Registries;
@@ -17,7 +16,6 @@ public class ModStructurePieceTypes
 {
 	private static final DeferredRegister<StructurePieceType> REGISTRY = DeferredRegister.create(Registries.STRUCTURE_PIECE, StrangeBiomez.MODID);
 
-	public static final DeferredHolder<StructurePieceType, StructurePieceType> SUBTERRANEAN_DEN_FOSSIL = create("SDFossil", SDFossilPieces.SDFossilPiece::new);
 	public static final DeferredHolder<StructurePieceType, StructurePieceType> SURFACE_FOSSIL = create("SurfaceFossil", SurfaceFossilPieces.SurfaceFossilPiece::new);
 
 	private static DeferredHolder<StructurePieceType, StructurePieceType> create(String name, StructurePieceType type)

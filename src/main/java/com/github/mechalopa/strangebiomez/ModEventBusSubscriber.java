@@ -15,7 +15,6 @@ import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.level.ServerLevelAccessor;
 import net.minecraft.world.level.biome.Biomes;
-import net.minecraft.world.level.biome.Climate;
 import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -44,7 +43,7 @@ public class ModEventBusSubscriber
 		BiomePlacement.replaceOverworld(Biomes.PLAINS, ModBiomes.MEGABLOOM_GARDEN, 0.15D);
 //		BiomePlacement.addSubOverworld(Biomes.OCEAN, ModBiomes.ELDRITCH_VALLEY, CriterionBuilder.neighbor(Tags.Biomes.IS_STONY_SHORES));
 		BiomePlacement.replaceOverworld(Biomes.TAIGA, ModBiomes.PUMPKIN_FIELDS, 0.15D);
-		BiomePlacement.addOverworld(ModBiomes.SUBTERRANEAN_DEN, new Climate.ParameterPoint(Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(0.3F, 0.7F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.9F), Climate.Parameter.point(0.7F), 0L));
+//		BiomePlacement.addOverworld(ModBiomes.SUBTERRANEAN_DEN, new Climate.ParameterPoint(Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(0.3F, 0.7F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.9F), Climate.Parameter.point(0.7F), 0L));
 	}
 
 	public static void registerSurfaceRules()

@@ -5,7 +5,6 @@
   "biome.strangebiomez.magical_forest": "魔法の森",
   "biome.strangebiomez.megabloom_garden": "巨大花の庭園",
   "biome.strangebiomez.pumpkin_fields": "カボチャ平原",
-  "biome.strangebiomez.subterranean_den": "地底巣窟",
   "block.strangebiomez.cyanic_birch_leaves": "青緑色のシラカバの葉",
   "block.strangebiomez.cyanic_birch_sapling": "青緑色のシラカバの苗木",
   "block.strangebiomez.haunted_spruce_leaves": "幽魂のトウヒの葉",
@@ -29,5 +28,5 @@
   "block.strangebiomez.potted_miners_bane": "植えられた鉱夫の災い",
   "block.strangebiomez.potted_glowcap": "植えられた発光キノコ",
   "block.strangebiomez.potted_magical_glowcap": "植えられた魔法の発光キノコ",
-  "item_group.strangebiomez.tab": "BiomeTest"
+  "item_group.strangebiomez.tab": "\u2200nomalous B!omes"
 }

@@ -14,7 +14,6 @@ public class ModTags
 {
 	public static final class BlockTags
 	{
-		public static final TagKey<Block> CONVERTABLE_TO_TWISTING_DEAD_BUSH = createBlockTag("convertable_to_twisting_dead_bush");
 		public static final TagKey<Block> GENERATABLE_DEAD_CORAL_BLOCKS = createBlockTag("generatable_dead_coral_blocks");
 		public static final TagKey<Block> GENERATABLE_DEAD_CORALS = createBlockTag("generatable_dead_corals");
 		public static final TagKey<Block> GENERATABLE_DEAD_WALL_CORALS = createBlockTag("generatable_dead_wall_corals");
@@ -29,7 +28,6 @@ public class ModTags
 		public static final TagKey<Biome> ALLOWS_UNDERGROUND_HUSK_SPAWNS = createBiomeTag("allows_underground_husk_spawns");
 		public static final TagKey<Biome> ALLOWS_UNDERGROUND_STRAY_SPAWNS = createBiomeTag("allows_underground_stray_spawns");
 		public static final TagKey<Biome> MOBS_SPAWN_EQUIPPED_WITH_CARVED_PUMPKIN = createBiomeTag("mobs_spawn_equipped_with_carved_pumpkin");
-		public static final TagKey<Biome> PRODUCES_TWISTING_DEAD_BUSH = createBiomeTag("produces_twisting_dead_bush");
 	}
 
 	public static final class EnchantmentTags

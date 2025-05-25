@@ -5,10 +5,8 @@ import java.util.List;
 import com.github.mechalopa.strangebiomez.registry.ModBlocks;
 import com.github.mechalopa.strangebiomez.registry.ModItems;
 import com.github.mechalopa.strangebiomez.util.ModTags;
-import com.github.mechalopa.strangebiomez.util.ModUtils;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ExtraMonsterRoomFeature;
 
-import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.effect.MobEffectInstance;
@@ -21,15 +19,11 @@ import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.enchantment.EnchantmentHelper;
 import net.minecraft.world.level.block.Blocks;
-import net.minecraft.world.level.block.DoublePlantBlock;
-import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.BasicItemListing;
 import net.neoforged.neoforge.common.ItemAbilities;
 import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
-import net.neoforged.neoforge.event.entity.player.BonemealEvent;
 import net.neoforged.neoforge.event.level.BlockEvent;
 import net.neoforged.neoforge.event.village.WandererTradesEvent;
 import net.neoforged.neoforge.registries.datamaps.DataMapsUpdatedEvent;
@@ -37,40 +31,40 @@ import net.neoforged.neoforge.registries.datamaps.DataMapsUpdatedEvent;
 @EventBusSubscriber(modid = StrangeBiomez.MODID, bus = EventBusSubscriber.Bus.GAME)
 public class ModEvents
 {
-	@SubscribeEvent
-	public static void onBonemeal(BonemealEvent event)
-	{
-		if (!event.isCanceled() && !event.getLevel().isClientSide() && event.getLevel() instanceof ServerLevel && event.getState() != null)
-		{
-			ServerLevel serverLevel = (ServerLevel)event.getLevel();
-			BlockPos pos = event.getPos();
-
-			if (ModConfigs.cachedServer.TWISTING_DEAD_BUSH_CONVERT_CHANCE > 0.0D && event.getState().is(ModTags.BlockTags.CONVERTABLE_TO_TWISTING_DEAD_BUSH) && serverLevel.getBiome(pos).is(ModTags.BiomeTags.PRODUCES_TWISTING_DEAD_BUSH) && convertTwistingDeadBush(serverLevel, pos, serverLevel.getRandom(), ModConfigs.cachedServer.TWISTING_DEAD_BUSH_CONVERT_CHANCE, event))
-			{
-				ModUtils.shrink(event.getStack(), serverLevel, event.getPlayer());
-			}
-		}
-	}
-
-	private static boolean convertTwistingDeadBush(ServerLevel serverLevel, BlockPos blockpos, RandomSource random, double chance, BonemealEvent event)
-	{
-		BlockState blockState = ModBlocks.TWISTING_DEAD_BUSH.get().defaultBlockState();
-
-		if (blockState.canSurvive(serverLevel, blockpos) && serverLevel.isEmptyBlock(blockpos.above()))
-		{
-			if (random.nextDouble() < chance)
-			{
-				BlockPos blockpos1 = blockpos.above();
-				serverLevel.setBlockAndUpdate(blockpos, DoublePlantBlock.copyWaterloggedFrom(serverLevel, blockpos, blockState.setValue(DoublePlantBlock.HALF, DoubleBlockHalf.LOWER)));
-				serverLevel.setBlockAndUpdate(blockpos1, DoublePlantBlock.copyWaterloggedFrom(serverLevel, blockpos1, blockState.setValue(DoublePlantBlock.HALF, DoubleBlockHalf.UPPER)));
-			}
-
-			event.setSuccessful(true);
-			return true;
-		}
-
-		return false;
-	}
+//	@SubscribeEvent
+//	public static void onBonemeal(BonemealEvent event)
+//	{
+//		if (!event.isCanceled() && !event.getLevel().isClientSide() && event.getLevel() instanceof ServerLevel && event.getState() != null)
+//		{
+//			ServerLevel serverLevel = (ServerLevel)event.getLevel();
+//			BlockPos pos = event.getPos();
+//
+//			if (ModConfigs.cachedServer.TWISTING_DEAD_BUSH_CONVERT_CHANCE > 0.0D && event.getState().is(ModTags.BlockTags.CONVERTABLE_TO_TWISTING_DEAD_BUSH) && serverLevel.getBiome(pos).is(ModTags.BiomeTags.PRODUCES_TWISTING_DEAD_BUSH) && convertTwistingDeadBush(serverLevel, pos, serverLevel.getRandom(), ModConfigs.cachedServer.TWISTING_DEAD_BUSH_CONVERT_CHANCE))
+//			{
+//				event.setSuccessful(true);
+//				ModUtils.shrink(event.getStack(), serverLevel, event.getPlayer());
+//			}
+//		}
+//	}
+//
+//	private static boolean convertTwistingDeadBush(ServerLevel serverLevel, BlockPos blockpos, RandomSource random, double chance)
+//	{
+//		BlockState blockState = ModBlocks.TWISTING_DEAD_BUSH.get().defaultBlockState();
+//
+//		if (blockState.canSurvive(serverLevel, blockpos) && serverLevel.isEmptyBlock(blockpos.above()))
+//		{
+//			if (random.nextDouble() < chance)
+//			{
+//				BlockPos blockpos1 = blockpos.above();
+//				serverLevel.setBlockAndUpdate(blockpos, DoublePlantBlock.copyWaterloggedFrom(serverLevel, blockpos, blockState.setValue(DoublePlantBlock.HALF, DoubleBlockHalf.LOWER)));
+//				serverLevel.setBlockAndUpdate(blockpos1, DoublePlantBlock.copyWaterloggedFrom(serverLevel, blockpos1, blockState.setValue(DoublePlantBlock.HALF, DoubleBlockHalf.UPPER)));
+//			}
+//
+//			return true;
+//		}
+//
+//		return false;
+//	}
 
 	@SubscribeEvent
 	public static void onFinalizeSpawn(FinalizeSpawnEvent event)
