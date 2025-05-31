@@ -50,6 +50,8 @@
       "minecraft:forest_rock"
     ],
     [
+      "minecraft:fossil_upper",
+      "minecraft:fossil_lower",
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
@@ -104,8 +106,8 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
-      "strangebiomez:patch_skeleton_skull",
       "strangebiomez:patch_carved_pumpkin_haunted_woods",
+      "strangebiomez:skull_pole",
       "strangebiomez:ghost_lichen"
     ],
     [

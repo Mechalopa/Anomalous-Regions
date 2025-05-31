@@ -7,10 +7,12 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.DeadCoral
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ExtraMonsterRoomFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModSpikeFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.PillarFeature;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.SkullPoleFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.BicolorMegabloomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.DeadCoralConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ExtraMonsterRoomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModSpikeConfiguration;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.SkullPoleConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.UnicolorMegabloomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom.AlliumMegabloomFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom.CornflowerMegabloomFeature;
@@ -32,6 +34,7 @@ public class ModBiomeFeatures
 	public static final Supplier<Feature<DeadCoralConfiguration>> DEAD_CORAL = REGISTRY.register("dead_coral", () -> new DeadCoralFeature(DeadCoralConfiguration.CODEC));
 	public static final Supplier<Feature<ExtraMonsterRoomConfiguration>> EXTRA_MONSTER_ROOM = REGISTRY.register("extra_monster_room", () -> new ExtraMonsterRoomFeature(ExtraMonsterRoomConfiguration.CODEC));
 	public static final Supplier<Feature<SimpleBlockConfiguration>> PILLAR = REGISTRY.register("pillar", () -> new PillarFeature(SimpleBlockConfiguration.CODEC));
+	public static final Supplier<Feature<SkullPoleConfiguration>> SKULL_POLE = REGISTRY.register("skull_pole", () -> new SkullPoleFeature(SkullPoleConfiguration.CODEC));
 	public static final Supplier<Feature<ModSpikeConfiguration>> SPIKE = REGISTRY.register("spike", () -> new ModSpikeFeature(ModSpikeConfiguration.CODEC));
 	public static final Supplier<Feature<UnicolorMegabloomConfiguration>> ALLIUM_MEGABLOOM = REGISTRY.register("allium_megabloom", () -> new AlliumMegabloomFeature(UnicolorMegabloomConfiguration.CODEC));
 	public static final Supplier<Feature<UnicolorMegabloomConfiguration>> CORNFLOWER_MEGABLOOM = REGISTRY.register("cornflower_megabloom", () -> new CornflowerMegabloomFeature(UnicolorMegabloomConfiguration.CODEC));
