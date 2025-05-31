@@ -1,12 +1,12 @@
 {
-  "feature": "strangebiomez:a_lichen",
+  "feature": "strangebiomez:ghost_lichen",
   "placement": [
     {
       "type": "minecraft:count",
       "count": {
         "type": "minecraft:uniform",
-        "max_inclusive": 250,
-        "min_inclusive": 204
+        "max_inclusive": 127,
+        "min_inclusive": 104
       }
     },
     {

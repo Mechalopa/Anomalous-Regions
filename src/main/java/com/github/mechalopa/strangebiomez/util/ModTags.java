@@ -20,6 +20,7 @@ public class ModTags
 		public static final TagKey<Block> LICHEN = createBlockTag("lichen");
 		public static final TagKey<Block> MEGABLOOM_GROW_BLOCK = createBlockTag("megabloom_grow_block");
 		public static final TagKey<Block> MEGABLOOM_PETALS = createBlockTag("megabloom_petals");
+		public static final TagKey<Block> SOUL_LYCORIS_PLANTABLE_ON = createBlockTag("soul_lycoris_plantable_on");
 		public static final TagKey<Block> TWISTING_DEAD_BUSH_MAY_PLACE_ON = createBlockTag("twisting_dead_bush_may_place_on");
 	}
 

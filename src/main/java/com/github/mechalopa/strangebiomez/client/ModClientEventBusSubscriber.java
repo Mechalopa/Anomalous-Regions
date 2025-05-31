@@ -49,6 +49,6 @@ public class ModClientEventBusSubscriber
 
 	public static int getHauntedSpruceColor()
 	{
-		return 8423010;
+		return 8814946;
 	}
 }

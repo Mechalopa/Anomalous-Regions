@@ -15,7 +15,7 @@
         ],
         "exclusion_radius_xz": 1,
         "exclusion_radius_y": 0,
-        "probability": 0.11,
+        "probability": 0.05,
         "required_empty_blocks": 1
       }
     ],

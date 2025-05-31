@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "strangebiomez:block/cyanic_birch_sapling"
+    "layer0": "strangebiomez:block/mystical_birch_sapling"
   }
 }

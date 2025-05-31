@@ -30,11 +30,13 @@ public class ModItems
 	public static final Supplier<Item> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> new DoubleHighBlockItem(ModBlocks.TALL_CURLY_GRASS.get(), new Item.Properties()));
 	public static final Supplier<Item> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> new DoubleHighBlockItem(ModBlocks.TWISTING_DEAD_BUSH.get(), new Item.Properties()));
 	public static final Supplier<Item> SILVER_SPROUTS = REGISTRY.register("silver_sprouts", () -> new BlockItem(ModBlocks.SILVER_SPROUTS.get(), new Item.Properties()));
+	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new BlockItem(ModBlocks.SOUL_LYCORIS.get(), new Item.Properties()));
 	public static final Supplier<Item> MINERS_BANE = REGISTRY.register("miners_bane", () -> new BlockItem(ModBlocks.MINERS_BANE.get(), new Item.Properties()));
 	public static final Supplier<Item> GLOWCAP = REGISTRY.register("glowcap", () -> new BlockItem(ModBlocks.GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_GLOWCAP = REGISTRY.register("tall_glowcap", () -> new DoubleHighBlockItem(ModBlocks.TALL_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> MAGICAL_GLOWCAP = REGISTRY.register("magical_glowcap", () -> new BlockItem(ModBlocks.MAGICAL_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_MAGICAL_GLOWCAP = REGISTRY.register("tall_magical_glowcap", () -> new DoubleHighBlockItem(ModBlocks.TALL_MAGICAL_GLOWCAP.get(), new Item.Properties()));
+	public static final Supplier<Item> GHOST_LICHEN = REGISTRY.register("ghost_lichen", () -> new BlockItem(ModBlocks.GHOST_LICHEN.get(), new Item.Properties()));
 	public static final Supplier<Item> STARING_LICHEN = REGISTRY.register("staring_lichen", () -> new BlockItem(ModBlocks.STARING_LICHEN.get(), new Item.Properties()));
 
 	@SubscribeEvent

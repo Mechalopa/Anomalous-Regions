@@ -95,6 +95,7 @@
       "minecraft:glow_lichen",
       "strangebiomez:patch_tall_grass_haunted_woods",
       "strangebiomez:trees_haunted_woods",
+      "strangebiomez:patch_soul_lycoris",
       "strangebiomez:patch_grass_haunted_woods",
       "strangebiomez:patch_twisting_dead_bush",
       "strangebiomez:patch_dead_bush_haunted_woods",
@@ -103,8 +104,9 @@
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
+      "strangebiomez:patch_skeleton_skull",
       "strangebiomez:patch_carved_pumpkin_haunted_woods",
-      "strangebiomez:a_lichen"
+      "strangebiomez:ghost_lichen"
     ],
     [
       "minecraft:freeze_top_layer"

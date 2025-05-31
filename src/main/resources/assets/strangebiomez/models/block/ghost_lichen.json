@@ -2,8 +2,8 @@
   "ambientocclusion": false,
   "render_type": "minecraft:cutout",
   "textures": {
-    "particle": "strangebiomez:block/a_lichen",
-    "lichen": "strangebiomez:block/a_lichen"
+    "particle": "strangebiomez:block/ghost_lichen",
+    "lichen": "strangebiomez:block/ghost_lichen"
   },
   "elements": [
     {

@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "strangebiomez:block/haunted_spruce_sapling"
+    "cross": "strangebiomez:block/spooky_spruce_sapling"
   }
 }

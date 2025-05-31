@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "strangebiomez:block/cyanic_birch_sapling"
+    "cross": "strangebiomez:block/mystical_birch_sapling"
   }
 }
