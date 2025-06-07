@@ -18,8 +18,21 @@
       ]
     },
     "chance_of_taller_spike": 0.18,
-    "state": {
-      "Name": "minecraft:packed_ice"
+    "height": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 10,
+      "min_inclusive": 7
+    },
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:packed_ice"
+      }
+    },
+    "taller_spike_additional_height": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 39,
+      "min_inclusive": 10
     },
     "target": {
       "type": "minecraft:any_of",
@@ -38,6 +51,12 @@
           "tag": "minecraft:dirt"
         }
       ]
+    },
+    "width_element_a": 4,
+    "width_element_b": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 1,
+      "min_inclusive": 0
     }
   }
 }

@@ -1,11 +1,13 @@
 package com.github.mechalopa.strangebiomez.world.level.levelgen.feature;
 
+import com.github.mechalopa.strangebiomez.util.ModUtils;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModSpikeConfiguration;
 import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
@@ -25,24 +27,24 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 		WorldGenLevel worldgenlevel = context.level();
 		RandomSource random = context.random();
 
-		while (worldgenlevel.isEmptyBlock(blockpos) && blockpos.getY() > worldgenlevel.getMinBuildHeight() + 2)
+		while (config.allowedUnderwater() ? ModUtils.isEmptyOrWater(worldgenlevel, blockpos) : worldgenlevel.isEmptyBlock(blockpos) && blockpos.getY() > worldgenlevel.getMinBuildHeight() + 2)
 		{
 			blockpos = blockpos.below();
 		}
 
-		if (!config.allowedPlacement().test(worldgenlevel, blockpos))
+		if (!config.allowedPlacement().test(worldgenlevel, blockpos) || (config.checkSeaLevel() && blockpos.getY() >= ModUtils.getSeaLevel(worldgenlevel) - 2))
 		{
 			return false;
 		}
 		else
 		{
 			blockpos = blockpos.above(random.nextInt(4));
-			int i = random.nextInt(4) + 7;
-			int j = i / 4 + random.nextInt(2);
+			int i = config.height().sample(random);
+			int j = Math.min(i / config.widthElementA().sample(random) + config.widthElementB().sample(random), config.maxWidth());
 
 			if (j > 1 && random.nextFloat() < config.chanceOfTallerSpike())
 			{
-				blockpos = blockpos.above(10 + random.nextInt(30));
+				blockpos = blockpos.above(config.tallerSpikeAdditionalHeight().sample(random));
 			}
 
 			for (int k = 0; k < i; k++)
@@ -62,14 +64,14 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 						{
 							if (canReplace(worldgenlevel, blockpos.offset(i1, k, j1), config))
 							{
-								worldgenlevel.setBlock(blockpos.offset(i1, k, j1), config.state(), 2);
+								setBlock(worldgenlevel, random, blockpos.offset(i1, k, j1), config);
 							}
 
 							if (k != 0 && l > 1)
 							{
 								if (canReplace(worldgenlevel, blockpos.offset(i1, -k, j1), config))
 								{
-									worldgenlevel.setBlock(blockpos.offset(i1, -k, j1), config.state(), 2);
+									setBlock(worldgenlevel, random, blockpos.offset(i1, -k, j1), config);
 								}
 							}
 						}
@@ -77,43 +79,58 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 				}
 			}
 
-			int k1 = j - 1;
+			int k1 = j + config.widthElementC();
 
 			if (k1 < 0)
 			{
 				k1 = 0;
 			}
-			else if (k1 > 1)
+			else if (k1 > config.widthElementD())
 			{
-				k1 = 1;
+				k1 = config.widthElementD();
 			}
+
+			final int j2 = config.checkSeaLevel() ? Math.max(ModUtils.getSeaLevel(worldgenlevel) - 31, 2) : 50;
+			final int k2 = Math.max(1, k1);
+			final boolean flag = k2 < 2;
 
 			for (int l1 = -k1; l1 <= k1; l1++)
 			{
 				for (int i2 = -k1; i2 <= k1; i2++)
 				{
 					BlockPos blockpos1 = blockpos.offset(l1, -1, i2);
-					int j2 = 50;
+					int j3 = j2;
 
-					if (Math.abs(l1) == 1 && Math.abs(i2) == 1)
+					if (flag)
 					{
-						j2 = random.nextInt(5);
+						if (Math.abs(l1) == k2 && Math.abs(i2) == k2)
+						{
+							j3 = random.nextInt(5);
+						}
+					}
+					else if ((Math.abs(l1) == k2 && Math.abs(i2) >= k2 - 1) || (Math.abs(l1) >= k2 - 1 && Math.abs(i2) == k2))
+					{
+						j3 = random.nextInt(5);
 					}
 
-					while (blockpos1.getY() > 50)
+					while (blockpos1.getY() > j2)
 					{
 						if (!canReplace(worldgenlevel, blockpos1, config))
 						{
 							break;
 						}
 
-						worldgenlevel.setBlock(blockpos1, config.state(), 2);
+						if (flag || !(Math.abs(l1) == k2 && Math.abs(i2) == k2))
+						{
+							setBlock(worldgenlevel, random, blockpos1, config);
+						}
+
 						blockpos1 = blockpos1.below();
 
-						if (--j2 <= 0)
+						if (--j3 <= 0)
 						{
 							blockpos1 = blockpos1.below(random.nextInt(5) + 1);
-							j2 = random.nextInt(5);
+							j3 = random.nextInt(5);
 						}
 					}
 				}
@@ -126,5 +143,10 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 	private static boolean canReplace(WorldGenLevel worldgenlevel, BlockPos pos, ModSpikeConfiguration config)
 	{
 		return config.target().test(worldgenlevel, pos);
+	}
+
+	private static void setBlock(LevelAccessor level, RandomSource random, BlockPos pos, ModSpikeConfiguration config)
+	{
+		level.setBlock(pos, config.stateProvider().getState(random, pos), 2);
 	}
 }

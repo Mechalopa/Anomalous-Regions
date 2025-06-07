@@ -7,10 +7,10 @@
     },
     "iteration_count": {
       "type": "minecraft:biased_to_bottom",
-      "max_inclusive": 3,
+      "max_inclusive": 4,
       "min_inclusive": 1
     },
-    "max_horizontal_distance": 3,
+    "max_horizontal_distance": 4,
     "skull": {
       "Name": "minecraft:skeleton_skull",
       "Properties": {

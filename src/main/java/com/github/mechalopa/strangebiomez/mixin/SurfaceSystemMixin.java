@@ -53,13 +53,13 @@ public abstract class SurfaceSystemMixin
 
 	private void eldritchValleyExtension(BlockColumn blockColumn, int x, int z, int height, LevelHeightAccessor level)
 	{
-		double d0 = this.badlandsSurfaceNoise.getValue((double)x, 0.0D, (double)z) * 8.25D;
-		double d1 = Math.min(Math.abs(d0), this.badlandsPillarNoise.getValue((double)x * 0.2D, 0.0D, (double)z * 0.2D) * 15.0D);
+		double d0 = this.badlandsSurfaceNoise.getValue(x, 0.0D, z) * 8.25D;
+		double d1 = Math.min(Math.abs(d0), this.badlandsPillarNoise.getValue(x * 0.15D, 0.0D, z * 0.15D) * 15.0D);
 
 		if (d1 > 0.0D)
 		{
-			double d2 = Math.abs(this.badlandsPillarRoofNoise.getValue((double)x * 0.75D, 0.0D, (double)z * 0.75D) * 1.5D);
-			double d3 = 64.0D + (double)(d0 > 0.0D ? 8 : 0) + Math.min(d1 * d1 * 2.5D, Math.ceil(d2 * 50.0D) + 24.0D);
+			double d2 = Math.abs(this.badlandsPillarRoofNoise.getValue(x * 0.75D, 0.0D, z * 0.75D) * 1.5D);
+			double d3 = 64.0D + (d0 > 0.0D ? 8 : 0) + Math.min(d1 * d1 * 2.5D, Math.ceil(d2 * 50.0D) + 24.0D);
 			int i = Mth.floor(d3);
 
 			if (height >= this.seaLevel + 16)

@@ -8,6 +8,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.levelgen.feature.DripstoneUtils;
 
@@ -48,5 +49,11 @@ public class ModUtils
 	public static boolean isEmptyOrWaterOrLava(LevelAccessor level, BlockPos pos)
 	{
 		return level.isStateAtPosition(pos, DripstoneUtils::isEmptyOrWaterOrLava);
+	}
+
+	@SuppressWarnings("deprecation")
+	public static int getSeaLevel(LevelReader level)
+	{
+		return level.getSeaLevel();
 	}
 }

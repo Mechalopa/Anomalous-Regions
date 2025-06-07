@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "#strangebiomez:is_overworld/cave",
+    "#strangebiomez:is_overworld/ocean",
     "#strangebiomez:is_overworld/surface"
   ]
 }
