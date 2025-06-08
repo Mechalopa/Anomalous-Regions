@@ -44,7 +44,7 @@ public class ModEventBusSubscriber
 		BiomePlacement.replaceOverworld(Biomes.PLAINS, ModBiomes.MEGABLOOM_GARDEN, 0.15D);
 		BiomePlacement.replaceOverworld(Biomes.TAIGA, ModBiomes.PUMPKIN_FIELDS, 0.15D);
 
-		BiomePlacement.addOverworld(ModBiomes.SPIKY_REEFS, new Climate.ParameterPoint(Climate.Parameter.span(-0.45F, 0.55F), Climate.Parameter.span(-1.0F, 0.3F), Climate.Parameter.span(-0.39F, -0.19F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.0F), Climate.Parameter.span(0.2F, 0.7F), 0L));
+		BiomePlacement.addOverworld(ModBiomes.SPIKY_REEFS, new Climate.ParameterPoint(Climate.Parameter.span(-0.45F, 0.55F), Climate.Parameter.span(-1.0F, 0.3F), Climate.Parameter.span(-0.39F, -0.19F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.0F), Climate.Parameter.span(0.4F, 0.9F), 0L));
 
 //		BiomePlacement.addOverworld(ModBiomes.INSANE_PEAKS, new Climate.ParameterPoint(Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(-1.0F, -0.1F), Climate.Parameter.span(0.03F, 1.0F), Climate.Parameter.span(-1.0F, -0.78F), Climate.Parameter.point(0.0F), Climate.Parameter.span(0.2F, 1.0F), 0L));
 //		BiomePlacement.addOverworld(ModBiomes.SUBTERRANEAN_DEN, new Climate.ParameterPoint(Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(0.3F, 0.7F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.9F), Climate.Parameter.point(0.7F), 0L));

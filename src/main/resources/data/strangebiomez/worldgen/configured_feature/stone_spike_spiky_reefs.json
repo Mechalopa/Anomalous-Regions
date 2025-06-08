@@ -35,11 +35,35 @@
           "data": {
             "Name": "minecraft:stone"
           },
-          "weight": 3
+          "weight": 2980
         },
         {
           "data": {
             "Name": "minecraft:cobblestone"
+          },
+          "weight": 1000
+        },
+        {
+          "data": {
+            "Name": "minecraft:coal_ore"
+          },
+          "weight": 10
+        },
+        {
+          "data": {
+            "Name": "minecraft:iron_ore"
+          },
+          "weight": 4
+        },
+        {
+          "data": {
+            "Name": "minecraft:copper_ore"
+          },
+          "weight": 5
+        },
+        {
+          "data": {
+            "Name": "minecraft:emerald_ore"
           },
           "weight": 1
         }
@@ -61,7 +85,11 @@
             "minecraft:red_sand",
             "minecraft:gravel",
             "minecraft:stone",
-            "minecraft:cobblestone"
+            "minecraft:cobblestone",
+            "minecraft:coal_ore",
+            "minecraft:iron_ore",
+            "minecraft:copper_ore",
+            "minecraft:emerald_ore"
           ]
         },
         {

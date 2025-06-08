@@ -26,7 +26,8 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "strangebiomez:spiky_reefs_rock"
     ],
     [
       "minecraft:monster_room",
@@ -37,6 +38,7 @@
     ],
     [],
     [
+      "strangebiomez:patch_mossy_cobblestone_spiky_reefs",
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
       "minecraft:ore_granite_upper",
@@ -65,7 +67,8 @@
       "minecraft:underwater_magma",
       "strangebiomez:underwater_magma_spiky_reefs",
       "minecraft:disk_clay",
-      "minecraft:disk_gravel"
+      "minecraft:disk_gravel",
+      "strangebiomez:disk_gravel_spiky_reefs"
     ],
     [],
     [
@@ -81,6 +84,7 @@
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
+      "strangebiomez:vines_spiky_reefs",
       "minecraft:seagrass_cold",
       "minecraft:seagrass_simple",
       "minecraft:kelp_warm"
