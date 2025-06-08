@@ -116,6 +116,7 @@ public class ModEvents
 			genericTrades.add(new BasicItemListing(5, new ItemStack(ModItems.HAUNTED_SPRUCE_SAPLING.get()), 8, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.CURLY_GRASS.get()), 12, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.GLOWCAP.get()), 12, 1, 0.05F));
+			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.SPIRITUAL_GLOWCAP.get()), 12, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.MAGICAL_GLOWCAP.get()), 12, 1, 0.05F));
 		}
 	}

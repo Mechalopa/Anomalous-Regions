@@ -51,10 +51,12 @@ public class ModBlocks
 	public static final Supplier<Block> SILVER_SPROUTS = REGISTRY.register("silver_sprouts", () -> new SilverSproutsBlock());
 	public static final Supplier<Block> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new SoulLycorisBlock(MobEffects.INVISIBILITY, 8.0F));
 	public static final Supplier<Block> MINERS_BANE = REGISTRY.register("miners_bane", () -> new MinersBaneBlock(MobEffects.DIG_SLOWDOWN, 12.0F));
-	public static final Supplier<Block> GLOWCAP = REGISTRY.register("glowcap", () -> new GlowcapBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).lightLevel(p -> 7)));
-	public static final Supplier<Block> TALL_GLOWCAP = REGISTRY.register("tall_glowcap", () -> new TallMushroomBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).lightLevel(p -> 7)));
-	public static final Supplier<Block> MAGICAL_GLOWCAP = REGISTRY.register("magical_glowcap", () -> new GlowcapBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_MAGENTA).lightLevel(p -> 7)));
-	public static final Supplier<Block> TALL_MAGICAL_GLOWCAP = REGISTRY.register("tall_magical_glowcap", () -> new TallMushroomBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_MAGENTA).lightLevel(p -> 7)));
+	public static final Supplier<Block> GLOWCAP = REGISTRY.register("glowcap", () -> new GlowcapBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).lightLevel(p -> 10)));
+	public static final Supplier<Block> TALL_GLOWCAP = REGISTRY.register("tall_glowcap", () -> new TallMushroomBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_YELLOW).lightLevel(p -> 10)));
+	public static final Supplier<Block> SPIRITUAL_GLOWCAP = REGISTRY.register("spiritual_glowcap", () -> new GlowcapBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_BLUE).lightLevel(p -> 10)));
+	public static final Supplier<Block> TALL_SPIRITUAL_GLOWCAP = REGISTRY.register("tall_spiritual_glowcap", () -> new TallMushroomBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_BLUE).lightLevel(p -> 10)));
+	public static final Supplier<Block> MAGICAL_GLOWCAP = REGISTRY.register("magical_glowcap", () -> new GlowcapBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_MAGENTA).lightLevel(p -> 10)));
+	public static final Supplier<Block> TALL_MAGICAL_GLOWCAP = REGISTRY.register("tall_magical_glowcap", () -> new TallMushroomBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_MAGENTA).lightLevel(p -> 10)));
 	public static final Supplier<Block> GHOST_LICHEN = REGISTRY.register("ghost_lichen", () -> new ModLichenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.GLOW_LICHEN).sound(SoundType.ROOTS).lightLevel(ModLichenBlock.emission(7))));
 	public static final Supplier<Block> STARING_LICHEN = REGISTRY.register("staring_lichen", () -> new ModLichenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).sound(SoundType.ROOTS).lightLevel(ModLichenBlock.emission(7))));
 	public static final Supplier<Block> POTTED_MYSTICAL_BIRCH_SAPLING = REGISTRY.register("potted_mystical_birch_sapling", () -> new ModFlowerPotBlock(CYANIC_BIRCH_SAPLING.get()));
@@ -62,6 +64,7 @@ public class ModBlocks
 	public static final Supplier<Block> POTTED_SOUL_LYCORIS = REGISTRY.register("potted_soul_lycoris", () -> new ModFlowerPotBlock(SOUL_LYCORIS.get()));
 	public static final Supplier<Block> POTTED_MINERS_BANE = REGISTRY.register("potted_miners_bane", () -> new ModFlowerPotBlock(MINERS_BANE.get()));
 	public static final Supplier<Block> POTTED_GLOWCAP = REGISTRY.register("potted_glowcap", () -> new ModFlowerPotBlock(GLOWCAP.get()));
+	public static final Supplier<Block> POTTED_SPIRITUAL_GLOWCAP = REGISTRY.register("potted_spiritual_glowcap", () -> new ModFlowerPotBlock(SPIRITUAL_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_MAGICAL_GLOWCAP = REGISTRY.register("potted_magical_glowcap", () -> new ModFlowerPotBlock(MAGICAL_GLOWCAP.get()));
 
 	@SubscribeEvent

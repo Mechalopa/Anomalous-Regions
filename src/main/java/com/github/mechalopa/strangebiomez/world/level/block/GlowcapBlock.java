@@ -49,7 +49,7 @@ public class GlowcapBlock extends ModMushroomBlock implements BonemealableBlock,
 	{
 		if (random.nextDouble() < ModConfigs.cachedServer.GLOWCAP_GROW_CHANCE)
 		{
-			TallMushroomBlock tallglowcapblock = (TallMushroomBlock)(state.is(ModBlocks.MAGICAL_GLOWCAP.get()) ? ModBlocks.TALL_MAGICAL_GLOWCAP.get() : ModBlocks.TALL_GLOWCAP.get());
+			TallMushroomBlock tallglowcapblock = (TallMushroomBlock)(state.is(ModBlocks.MAGICAL_GLOWCAP.get()) ? ModBlocks.TALL_MAGICAL_GLOWCAP.get() : state.is(ModBlocks.SPIRITUAL_GLOWCAP.get()) ? ModBlocks.TALL_SPIRITUAL_GLOWCAP.get() : ModBlocks.TALL_GLOWCAP.get());
 
 			if (tallglowcapblock.defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above()))
 			{
@@ -57,21 +57,4 @@ public class GlowcapBlock extends ModMushroomBlock implements BonemealableBlock,
 			}
 		}
 	}
-
-//	@Override
-//	public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random)
-//	{
-//		VoxelShape voxelshape = this.getShape(state, level, pos, CollisionContext.empty());
-//		Vec3 vec3 = voxelshape.bounds().getCenter();
-//		double d0 = (double)pos.getX() + 0.5D;
-//		double d1 = (double)pos.getZ() + 0.5D;
-//
-//		for (int i = 0; i < 3; i++)
-//		{
-//			if (random.nextInt(6) == 0)
-//			{
-//				level.addParticle(ParticleTypes.HAPPY_VILLAGER, d0 + (2.0D * random.nextDouble() - 1.0D) / 4.0D, (double)pos.getY() + 0.25D + (random.nextDouble() * 0.5D), d1 + (2.0D * random.nextDouble() - 1.0D) / 4.0D, 0.0D, 0.0D, 0.0D);
-//			}
-//		}
-//	}
 }

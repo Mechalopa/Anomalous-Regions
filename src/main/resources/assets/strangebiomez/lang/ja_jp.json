@@ -2,6 +2,7 @@
   "biome.strangebiomez.eldritch_valley": "異邦の谷",
   "biome.strangebiomez.haunted_woods": "幽魂の森",
   "biome.strangebiomez.insane_peaks": "狂気の山頂",
+  "biome.strangebiomez.luminous_grotto": "輝く洞窟",
   "biome.strangebiomez.magical_forest": "魔法の森",
   "biome.strangebiomez.megabloom_garden": "巨大花の庭園",
   "biome.strangebiomez.pumpkin_fields": "カボチャ平原",
@@ -24,6 +25,8 @@
   "block.strangebiomez.miners_bane": "鉱夫の災い",
   "block.strangebiomez.glowcap": "発光キノコ",
   "block.strangebiomez.tall_glowcap": "背の高い発光キノコ",
+  "block.strangebiomez.spiritual_glowcap": "精神の発光キノコ",
+  "block.strangebiomez.tall_spiritual_glowcap": "背の高い精神の発光キノコ",
   "block.strangebiomez.magical_glowcap": "魔法の発光キノコ",
   "block.strangebiomez.tall_magical_glowcap": "背の高い魔法の発光キノコ",
   "block.strangebiomez.ghost_lichen": "幽霊ゴケ",
@@ -33,6 +36,7 @@
   "block.strangebiomez.potted_soul_lycoris": "魂の彼岸花入り植木鉢",
   "block.strangebiomez.potted_miners_bane": "鉱夫の災い入り植木鉢",
   "block.strangebiomez.potted_glowcap": "発光キノコ入り植木鉢",
+  "block.strangebiomez.potted_spiritual_glowcap": "精神の発光キノコ入り植木鉢",
   "block.strangebiomez.potted_magical_glowcap": "魔法の発光キノコ入り植木鉢",
   "item_group.strangebiomez.tab": "\u16a3no\u0271alous \ua696o\u1d1ald"
 }

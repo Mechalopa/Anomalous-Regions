@@ -2,6 +2,7 @@
   "biome.strangebiomez.eldritch_valley": "Eldritch Valley",
   "biome.strangebiomez.haunted_woods": "Haunted Woods",
   "biome.strangebiomez.insane_peaks": "Insane Peaks",
+  "biome.strangebiomez.luminous_grotto": "Luminous Grotto",
   "biome.strangebiomez.magical_forest": "Magical Forest",
   "biome.strangebiomez.megabloom_garden": "Megabloom Garden",
   "biome.strangebiomez.pumpkin_fields": "Pumpkin Fields",
@@ -24,6 +25,8 @@
   "block.strangebiomez.miners_bane": "Miner's Bane",
   "block.strangebiomez.glowcap": "Glowcap",
   "block.strangebiomez.tall_glowcap": "Tall Glowcap",
+  "block.strangebiomez.spiritual_glowcap": "Spiritual Glowcap",
+  "block.strangebiomez.tall_spiritual_glowcap": "Tall Spiritual Glowcap",
   "block.strangebiomez.magical_glowcap": "Magical Glowcap",
   "block.strangebiomez.tall_magical_glowcap": "Tall Magical Glowcap",
   "block.strangebiomez.ghost_lichen": "Ghost Lichen",
@@ -33,6 +36,7 @@
   "block.strangebiomez.potted_soul_lycoris": "Potted Soul Lycoris",
   "block.strangebiomez.potted_miners_bane": "Potted Miner's Bane",
   "block.strangebiomez.potted_glowcap": "Potted Glowcap",
+  "block.strangebiomez.potted_spiritual_glowcap": "Potted Spiritual Glowcap",
   "block.strangebiomez.potted_magical_glowcap": "Potted Magical Glowcap",
   "item_group.strangebiomez.tab": "\u16a3no\u0271alous \ua696o\u1d1ald"
 }

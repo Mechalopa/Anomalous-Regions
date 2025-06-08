@@ -6,11 +6,11 @@
       "minecraft:canyon"
     ]
   },
-  "downfall": 0.4,
+  "downfall": 0.5,
   "effects": {
     "fog_color": 12638463,
-    "foliage_color": 10387789,
-    "grass_color": 9470285,
+    "foliage_color": 5693537,
+    "grass_color": 5233023,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
@@ -23,7 +23,7 @@
       "replace_current_music": false,
       "sound": "minecraft:music.overworld.dripstone_caves"
     },
-    "sky_color": 7907327,
+    "sky_color": 7972607,
     "water_color": 4159204,
     "water_fog_color": 329011
   },
@@ -34,13 +34,9 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:amethyst_geode",
-      "strangebiomez:infested_pillar"
+      "minecraft:amethyst_geode"
     ],
     [
-      "minecraft:fossil_upper",
-      "minecraft:fossil_lower",
-      "strangebiomez:extra_monster_room",
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
@@ -49,12 +45,6 @@
     [
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
-      "minecraft:ore_granite_upper",
-      "minecraft:ore_granite_lower",
-      "minecraft:ore_diorite_upper",
-      "minecraft:ore_diorite_lower",
-      "minecraft:ore_andesite_upper",
-      "minecraft:ore_andesite_lower",
       "minecraft:ore_tuff",
       "minecraft:ore_coal_upper",
       "minecraft:ore_coal_lower",
@@ -72,31 +62,27 @@
       "minecraft:ore_lapis",
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper_large",
+      "strangebiomez:ore_calcite",
+      "strangebiomez:patch_mossy_cobblestone_luminous_grotto",
       "minecraft:underwater_magma",
       "minecraft:disk_sand",
       "minecraft:disk_clay",
-      "minecraft:disk_gravel",
-      "strangebiomez:disk_subterranean_den"
+      "minecraft:disk_gravel"
     ],
-    [
-      "minecraft:ore_infested"
-    ],
+    [],
     [
       "minecraft:spring_water",
       "minecraft:spring_lava"
     ],
     [
+      "strangebiomez:glow_lichen_patch",
       "minecraft:glow_lichen",
+      "minecraft:trees_plains",
       "minecraft:flower_default",
-      "strangebiomez:patch_miners_bane",
-      "strangebiomez:patch_miners_bane_deep",
       "minecraft:patch_grass_badlands",
-      "minecraft:patch_dead_bush",
+      "strangebiomez:patch_glowcap_luminous_grotto",
       "minecraft:brown_mushroom_normal",
-      "minecraft:red_mushroom_normal",
-      "strangebiomez:patch_silver_sprouts",
-      "minecraft:patch_sugar_cane_desert",
-      "strangebiomez:subterranean_den_cobwebs"
+      "minecraft:red_mushroom_normal"
     ],
     [
       "minecraft:freeze_top_layer"
@@ -127,19 +113,19 @@
         "type": "minecraft:zombie",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 38
+        "weight": 95
       },
       {
         "type": "minecraft:zombie_villager",
         "maxCount": 1,
         "minCount": 1,
-        "weight": 2
+        "weight": 5
       },
       {
         "type": "minecraft:skeleton",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 50
+        "weight": 100
       },
       {
         "type": "minecraft:creeper",
@@ -164,18 +150,6 @@
         "maxCount": 1,
         "minCount": 1,
         "weight": 5
-      },
-      {
-        "type": "minecraft:husk",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 60
-      },
-      {
-        "type": "minecraft:stray",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 60
       }
     ],
     "underground_water_creature": [
@@ -189,5 +163,5 @@
     "water_ambient": [],
     "water_creature": []
   },
-  "temperature": 0.5
+  "temperature": 0.7
 }

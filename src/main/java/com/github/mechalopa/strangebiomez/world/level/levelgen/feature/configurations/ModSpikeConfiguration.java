@@ -3,6 +3,7 @@ package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configur
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 
+import net.minecraft.util.ExtraCodecs;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
@@ -23,7 +24,7 @@ public class ModSpikeConfiguration implements FeatureConfiguration
 			IntProvider.codec(0, 32).fieldOf("width_element_a").forGetter(p1 -> p1.widthElementA),
 			IntProvider.codec(0, 32).fieldOf("width_element_b").forGetter(p1 -> p1.widthElementB),
 			Codec.intRange(-16, 16).fieldOf("width_element_c").orElse(-1).forGetter(p1 -> p1.widthElementC),
-			Codec.intRange(0, 32).fieldOf("width_element_d").orElse(1).forGetter(p1 -> p1.widthElementD)
+			ExtraCodecs.NON_NEGATIVE_INT.fieldOf("width_element_d").orElse(1).forGetter(p1 -> p1.widthElementD)
 			).apply(p, ModSpikeConfiguration::new));
 
 	private final BlockPredicate allowedPlacement;

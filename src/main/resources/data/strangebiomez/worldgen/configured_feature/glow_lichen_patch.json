@@ -1,0 +1,31 @@
+{
+  "type": "strangebiomez:lichen_patch",
+  "config": {
+    "can_be_placed_on": [
+      "minecraft:stone",
+      "minecraft:andesite",
+      "minecraft:diorite",
+      "minecraft:granite",
+      "minecraft:dripstone_block",
+      "minecraft:calcite",
+      "minecraft:tuff",
+      "minecraft:deepslate",
+      "minecraft:mossy_cobblestone"
+    ],
+    "probability": 0.75,
+    "probability_in_each_direction": 0.75,
+    "state": {
+      "Name": "minecraft:glow_lichen"
+    },
+    "xz_spread": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 4,
+      "min_inclusive": 1
+    },
+    "y_spread": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 4,
+      "min_inclusive": 1
+    }
+  }
+}
