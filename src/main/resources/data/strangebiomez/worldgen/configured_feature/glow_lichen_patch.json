@@ -19,12 +19,12 @@
     },
     "xz_spread": {
       "type": "minecraft:uniform",
-      "max_inclusive": 4,
+      "max_inclusive": 3,
       "min_inclusive": 1
     },
     "y_spread": {
       "type": "minecraft:uniform",
-      "max_inclusive": 4,
+      "max_inclusive": 3,
       "min_inclusive": 1
     }
   }

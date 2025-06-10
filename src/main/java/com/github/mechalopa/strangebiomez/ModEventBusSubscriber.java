@@ -46,7 +46,7 @@ public class ModEventBusSubscriber
 
 		BiomePlacement.addOverworld(ModBiomes.SPIKY_REEFS, new Climate.ParameterPoint(Climate.Parameter.span(-0.45F, 0.55F), Climate.Parameter.span(-1.0F, 0.3F), Climate.Parameter.span(-0.39F, -0.19F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.0F), Climate.Parameter.span(0.4F, 0.9F), 0L));
 
-		BiomePlacement.addOverworld(ModBiomes.LUMINOUS_GROTTO, new Climate.ParameterPoint(Climate.Parameter.span(-0.45F, 0.55F), Climate.Parameter.span(-0.1F, 0.6F), Climate.Parameter.span(0.65F, 0.95F), Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(0.2F, 0.9F), Climate.Parameter.span(0.3F, 0.9F), 0L));
+		BiomePlacement.addOverworld(ModBiomes.LUMINOUS_GROTTO, new Climate.ParameterPoint(Climate.Parameter.span(-0.45F, 0.55F), Climate.Parameter.span(0.0F, 0.6F), Climate.Parameter.span(0.45F, 1.0F), Climate.Parameter.span(-1.0F, 1.0F), Climate.Parameter.span(0.2F, 0.9F), Climate.Parameter.span(0.2F, 1.0F), 0L));
 	}
 
 	public static void registerSurfaceRules()
