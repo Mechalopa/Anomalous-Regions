@@ -62,9 +62,13 @@ public abstract class SurfaceSystemMixin
 			double d3 = 64.0D + (d0 > 0.0D ? 8 : 0) + Math.min(d1 * d1 * 2.5D, Math.ceil(d2 * 50.0D) + 24.0D);
 			int i = Mth.floor(d3);
 
-			if (height >= this.seaLevel + 16)
+			if (height >= this.seaLevel + 48)
 			{
-				i += Mth.clamp(height - (this.seaLevel + 16), 0, 24);
+				i += Mth.clamp(height - (this.seaLevel + 48), 0, 64);
+			}
+			else if (height >= this.seaLevel + 16)
+			{
+				i += Mth.clamp(height - (this.seaLevel + 16), 0, 32);
 			}
 
 			if (height <= i)

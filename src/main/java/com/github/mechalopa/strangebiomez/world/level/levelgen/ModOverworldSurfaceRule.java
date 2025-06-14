@@ -22,7 +22,6 @@ public class ModOverworldSurfaceRule
 	private static final SurfaceRules.RuleSource GRAVEL = makeStateRule(Blocks.GRAVEL);
 	private static final SurfaceRules.RuleSource PODZOL = makeStateRule(Blocks.PODZOL);
 	private static final SurfaceRules.RuleSource COARSE_DIRT = makeStateRule(Blocks.COARSE_DIRT);
-	private static final SurfaceRules.RuleSource CALCITE = makeStateRule(Blocks.CALCITE);
 	private static final SurfaceRules.RuleSource PACKED_ICE = makeStateRule(Blocks.PACKED_ICE);
 	private static final SurfaceRules.RuleSource BLUE_ICE = makeStateRule(Blocks.BLUE_ICE);
 	private static final SurfaceRules.RuleSource POWDER_SNOW = makeStateRule(Blocks.POWDER_SNOW);
@@ -158,17 +157,6 @@ public class ModOverworldSurfaceRule
 			),
 			SurfaceRules.ifTrue(
 				SurfaceRules.ON_FLOOR, SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS), STONE)
-			),
-			SurfaceRules.ifTrue(
-				SurfaceRules.isBiome(ModBiomes.LUMINOUS_GROTTO),
-				SurfaceRules.ifTrue(
-					SurfaceRules.not(SurfaceRules.DEEP_UNDER_FLOOR),
-					SurfaceRules.sequence(
-						SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.GRAVEL, -0.8D, -0.55D), CALCITE),
-						SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.GRAVEL, -0.125D, 0.125D), CALCITE),
-						SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.GRAVEL, 0.55D, 0.8D), CALCITE)
-					)
-				)
 			)
 		);
 		SurfaceRules.RuleSource rulesource5 = SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), rulesource4);

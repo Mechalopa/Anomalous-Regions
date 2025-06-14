@@ -176,7 +176,7 @@
         "type": "minecraft:cod",
         "maxCount": 6,
         "minCount": 3,
-        "weight": 30
+        "weight": 25
       },
       {
         "type": "minecraft:pufferfish",

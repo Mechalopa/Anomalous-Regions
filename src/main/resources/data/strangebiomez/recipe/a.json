@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:bone_meal"
+    },
+    [
+      {
+        "tag": "strangebiomez:megabloom_petals"
+      },
+      {
+        "item": "strangebiomez:cyanic_birch_leaves"
+      }
+    ],
+    {
+      "tag": "strangebiomez:mushrooms"
+    },
+    {
+      "tag": "c:seeds"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "minecraft:stone"
+  }
+}
