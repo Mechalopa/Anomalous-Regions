@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "strangebiomez:block/grim_iris_bottom"
+    },
+    "half=upper": {
+      "model": "strangebiomez:block/grim_iris_top"
+    }
+  }
+}

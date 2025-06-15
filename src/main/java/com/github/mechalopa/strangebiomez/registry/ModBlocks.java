@@ -5,6 +5,7 @@ import java.util.function.Supplier;
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
 import com.github.mechalopa.strangebiomez.world.level.block.CurlyGrassBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.GlowcapBlock;
+import com.github.mechalopa.strangebiomez.world.level.block.GrimIrisBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.MegabloomPetalBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.MegabloomStemBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.ModDoublePlantBlock;
@@ -47,6 +48,7 @@ public class ModBlocks
 	public static final Supplier<Block> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> new ModDoublePlantBlock());
 	public static final Supplier<Block> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> new TwistingDeadBushBlock());
 	public static final Supplier<Block> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new SoulLycorisBlock(MobEffects.INVISIBILITY, 8.0F));
+	public static final Supplier<Block> GRIM_IRIS = REGISTRY.register("grim_iris", () -> new GrimIrisBlock());
 	public static final Supplier<Block> LIME_GLOWCAP = REGISTRY.register("lime_glowcap", () -> new GlowcapBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GREEN).lightLevel(p -> 7)));
 	public static final Supplier<Block> TALL_LIME_GLOWCAP = REGISTRY.register("tall_lime_glowcap", () -> new TallGlowcapBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_GREEN).lightLevel(p -> 7)));
 	public static final Supplier<Block> SKYBLUE_GLOWCAP = REGISTRY.register("skyblue_glowcap", () -> new GlowcapBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_LIGHT_BLUE).lightLevel(p -> 7)));

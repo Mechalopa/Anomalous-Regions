@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "strangebiomez:block/grim_iris_top"
+  }
+}

@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "#c:flowers/small",
+    "#c:flowers/tall",
     "#strangebiomez:megabloom_petals"
   ]
 }
