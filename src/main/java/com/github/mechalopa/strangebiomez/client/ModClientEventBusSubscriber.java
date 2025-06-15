@@ -32,8 +32,8 @@ public class ModClientEventBusSubscriber
 	@SubscribeEvent
 	public static void registerBlockColor(final RegisterColorHandlersEvent.Block event)
 	{
-		event.register((blockstate, getter, pos, tintIndex) -> getCyanicBirchColor(getter, pos), ModBlocks.CYANIC_BIRCH_LEAVES.get());
-		event.register((blockstate, getter, pos, tintIndex) -> getHauntedSpruceColor(getter, pos), ModBlocks.HAUNTED_SPRUCE_LEAVES.get());
+		event.register((blockstate, getter, pos, tintIndex) -> getMysticalBirchColor(getter, pos), ModBlocks.MYSTICAL_BIRCH_LEAVES.get());
+		event.register((blockstate, getter, pos, tintIndex) -> getSpookySpruceColor(getter, pos), ModBlocks.SPOOKY_SPRUCE_LEAVES.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, pos) : GrassColor.getDefaultColor(), ModBlocks.CURLY_GRASS.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, blockstate.getValue(DoublePlantBlock.HALF) == DoubleBlockHalf.UPPER ? pos.below() : pos) : GrassColor.getDefaultColor(), ModBlocks.TALL_CURLY_GRASS.get());
 	}
@@ -44,16 +44,16 @@ public class ModClientEventBusSubscriber
 		event.register((stack, tintIndex) -> {
 			BlockState blockstate = ((BlockItem)stack.getItem()).getBlock().defaultBlockState();
 			return event.getBlockColors().getColor(blockstate, null, null, tintIndex);
-		}, ModBlocks.CYANIC_BIRCH_LEAVES.get(), ModBlocks.HAUNTED_SPRUCE_LEAVES.get(), ModBlocks.CURLY_GRASS.get());
+		}, ModBlocks.MYSTICAL_BIRCH_LEAVES.get(), ModBlocks.SPOOKY_SPRUCE_LEAVES.get(), ModBlocks.CURLY_GRASS.get());
 		event.register((stack, tintIndex) -> GrassColor.get(0.5D, 1.0D), ModBlocks.TALL_CURLY_GRASS.get());
 	}
 
-	public static int getCyanicBirchColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
+	public static int getMysticalBirchColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
 		return calculateColor(getter, pos, 0.15D, 0.15D, 5420751, 5353417);
 	}
 
-	public static int getHauntedSpruceColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
+	public static int getSpookySpruceColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
 		return calculateColor(getter, pos, 0.09D, 0.09D, 8814946, 7237710);
 	}

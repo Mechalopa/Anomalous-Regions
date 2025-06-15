@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:spiky_reefs"
+    "#strangebiomez:is_overworld/ocean/temperate"
   ]
 }

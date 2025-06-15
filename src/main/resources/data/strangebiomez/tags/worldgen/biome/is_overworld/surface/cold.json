@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#strangebiomez:is_overworld/surface/snowy",
+    "strangebiomez:haunted_woods",
+    "strangebiomez:pumpkin_fields"
+  ]
+}

@@ -9,10 +9,10 @@ import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 
 public class ModConfiguredFeatures
 {
-	public static final ResourceKey<ConfiguredFeature<?, ?>> CYANIC_BIRCH = createKey("cyanic_birch");
-	public static final ResourceKey<ConfiguredFeature<?, ?>> CYANIC_BIRCH_BEES_005 = createKey("cyanic_birch_bees_005");
-	public static final ResourceKey<ConfiguredFeature<?, ?>> HAUNTED_SPRUCE = createKey("haunted_spruce");
-	public static final ResourceKey<ConfiguredFeature<?, ?>> MEGA_HAUNTED_SPRUCE = createKey("mega_haunted_spruce");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> MYSTICAL_BIRCH = createKey("cyanic_birch");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> MYSTICAL_BIRCH_BEES_005 = createKey("cyanic_birch_bees_005");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> SPOOKY_SPRUCE = createKey("haunted_spruce");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> MEGA_SPOOKY_SPRUCE = createKey("mega_haunted_spruce");
 
 	private static ResourceKey<ConfiguredFeature<?, ?>> createKey(String name)
 	{

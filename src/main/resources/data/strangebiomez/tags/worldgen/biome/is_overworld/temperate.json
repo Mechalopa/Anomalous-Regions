@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#strangebiomez:is_overworld/cave/temperate",
+    "#strangebiomez:is_overworld/ocean/temperate",
+    "#strangebiomez:is_overworld/surface/temperate"
+  ]
+}

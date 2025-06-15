@@ -10,17 +10,15 @@ public class ModConfigs
 	public static ModConfigSpec SERVER_CONFIG;
 
 	public static ModConfigSpec.DoubleValue GLOWCAP_GROW_CHANCE;
-	public static ModConfigSpec.DoubleValue SILVER_SPROUTS_INFESTED_EFFECT_CHANCE;
-//	public static ModConfigSpec.DoubleValue TWISTING_DEAD_BUSH_CONVERT_CHANCE;
+	public static ModConfigSpec.DoubleValue TALL_GLOWCAP_SPREAD_CHANCE;
 	public static ModConfigSpec.BooleanValue ADDITIONAL_WANDERER_TRADES;
 
 	static
 	{
 		SERVER_BUILDER.push("general");
 
-		GLOWCAP_GROW_CHANCE = SERVER_BUILDER.defineInRange("glowcapGrowChance", 1.0D, 0.0D, 1.0D);
-		SILVER_SPROUTS_INFESTED_EFFECT_CHANCE = SERVER_BUILDER.defineInRange("silverSproutsInfestedEffectChance", 0.3D, 0.0D, 1.0D);
-//		TWISTING_DEAD_BUSH_CONVERT_CHANCE = SERVER_BUILDER.defineInRange("twistingDeadBushConvertChance", 1.0D, 0.0D, 1.0D);
+		GLOWCAP_GROW_CHANCE = SERVER_BUILDER.defineInRange("glowcapGrowChance", 0.45D, 0.0D, 1.0D);
+		TALL_GLOWCAP_SPREAD_CHANCE = SERVER_BUILDER.defineInRange("tallGlowcapSpreadChance", 0.3D, 0.0D, 1.0D);
 		ADDITIONAL_WANDERER_TRADES = SERVER_BUILDER.define("additionalWandererTrades", true);
 
 		SERVER_BUILDER.pop();
@@ -31,15 +29,13 @@ public class ModConfigs
 	public static class cachedServer
 	{
 		public static double GLOWCAP_GROW_CHANCE;
-		public static double SILVER_SPROUTS_INFESTED_EFFECT_CHANCE;
-//		public static double TWISTING_DEAD_BUSH_CONVERT_CHANCE;
+		public static double TALL_GLOWCAP_SPREAD_CHANCE;
 		public static boolean ADDITIONAL_WANDERER_TRADES;
 
 		public static void refresh()
 		{
 			GLOWCAP_GROW_CHANCE = ModConfigs.GLOWCAP_GROW_CHANCE.get();
-			SILVER_SPROUTS_INFESTED_EFFECT_CHANCE = ModConfigs.SILVER_SPROUTS_INFESTED_EFFECT_CHANCE.get();
-//			TWISTING_DEAD_BUSH_CONVERT_CHANCE = ModConfigs.TWISTING_DEAD_BUSH_CONVERT_CHANCE.get();
+			TALL_GLOWCAP_SPREAD_CHANCE = ModConfigs.TALL_GLOWCAP_SPREAD_CHANCE.get();
 			ADDITIONAL_WANDERER_TRADES = ModConfigs.ADDITIONAL_WANDERER_TRADES.get();
 		}
 	}

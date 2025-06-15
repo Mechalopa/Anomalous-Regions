@@ -35,26 +35,28 @@ public class GlowcapBlock extends ModMushroomBlock implements BonemealableBlock,
 	@Override
 	public boolean isValidBonemealTarget(LevelReader level, BlockPos pos, BlockState state)
 	{
-		return true;
+		return ModConfigs.cachedServer.GLOWCAP_GROW_CHANCE > 0.0D && this.getTallGlowcap(state).defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above());
 	}
 
 	@Override
 	public boolean isBonemealSuccess(Level level, RandomSource random, BlockPos pos, BlockState state)
 	{
-		return true;
+		return level.getRandom().nextFloat() < ModConfigs.cachedServer.GLOWCAP_GROW_CHANCE;
 	}
 
 	@Override
 	public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state)
 	{
-		if (random.nextDouble() < ModConfigs.cachedServer.GLOWCAP_GROW_CHANCE)
-		{
-			TallMushroomBlock tallglowcapblock = (TallMushroomBlock)(state.is(ModBlocks.MAGICAL_GLOWCAP.get()) ? ModBlocks.TALL_MAGICAL_GLOWCAP.get() : state.is(ModBlocks.SPIRITUAL_GLOWCAP.get()) ? ModBlocks.TALL_SPIRITUAL_GLOWCAP.get() : ModBlocks.TALL_GLOWCAP.get());
+		TallMushroomBlock tallglowcapblock = this.getTallGlowcap(state);
 
-			if (tallglowcapblock.defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above()))
-			{
-				TallMushroomBlock.placeAt(level, tallglowcapblock.defaultBlockState(), pos, 2);
-			}
+		if (tallglowcapblock.defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above()))
+		{
+			TallMushroomBlock.placeAt(level, tallglowcapblock.defaultBlockState(), pos, 2);
 		}
+	}
+
+	protected TallMushroomBlock getTallGlowcap(BlockState state)
+	{
+		return (TallMushroomBlock)(state.is(ModBlocks.PINK_GLOWCAP.get()) ? ModBlocks.TALL_PINK_GLOWCAP.get() : state.is(ModBlocks.SKYBLUE_GLOWCAP.get()) ? ModBlocks.TALL_SKYBLUE_GLOWCAP.get() : ModBlocks.TALL_LIME_GLOWCAP.get());
 	}
 }

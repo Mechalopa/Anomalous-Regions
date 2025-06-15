@@ -28,8 +28,6 @@ public class ModOverworldSurfaceRule
 	private static final SurfaceRules.RuleSource ICE = makeStateRule(Blocks.ICE);
 	private static final SurfaceRules.RuleSource SOUL_SAND = makeStateRule(Blocks.SOUL_SAND);
 	private static final SurfaceRules.RuleSource SOUL_SOIL = makeStateRule(Blocks.SOUL_SOIL);
-//	private static final SurfaceRules.RuleSource GRASS_BLOCK = makeStateRule(Blocks.GRASS_BLOCK);
-//	private static final SurfaceRules.RuleSource DIRT = makeStateRule(Blocks.DIRT);
 
 	private static SurfaceRules.RuleSource makeStateRule(Block block)
 	{

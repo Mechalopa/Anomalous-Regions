@@ -1,8 +1,6 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:insane_peaks",
-    "strangebiomez:haunted_woods",
-    "strangebiomez:pumpkin_fields"
+    "#strangebiomez:is_overworld/cold"
   ]
 }
