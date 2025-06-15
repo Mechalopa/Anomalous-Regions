@@ -4,13 +4,13 @@
   "ingredients": [
     [
       {
-        "item": "strangebiomez:glowcap"
+        "item": "strangebiomez:lime_glowcap"
       },
       {
-        "item": "strangebiomez:spiritual_glowcap"
+        "item": "strangebiomez:skyblue_glowcap"
       },
       {
-        "item": "strangebiomez:magical_glowcap"
+        "item": "strangebiomez:pink_glowcap"
       }
     ]
   ],

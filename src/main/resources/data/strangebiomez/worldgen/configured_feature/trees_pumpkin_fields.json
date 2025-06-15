@@ -9,7 +9,7 @@
       },
       {
         "chance": 0.111,
-        "feature": "strangebiomez:haunted_spruce_cobwebs"
+        "feature": "strangebiomez:spooky_spruce_cobwebs"
       },
       {
         "chance": 0.1665,
@@ -17,7 +17,7 @@
       },
       {
         "chance": 0.0555,
-        "feature": "strangebiomez:haunted_spruce_checked"
+        "feature": "strangebiomez:spooky_spruce_checked"
       },
       {
         "chance": 0.05,

@@ -15,13 +15,13 @@
                     "entries": [
                       {
                         "data": {
-                          "Name": "strangebiomez:glowcap"
+                          "Name": "strangebiomez:lime_glowcap"
                         },
                         "weight": 4
                       },
                       {
                         "data": {
-                          "Name": "strangebiomez:tall_glowcap",
+                          "Name": "strangebiomez:tall_lime_glowcap",
                           "Properties": {
                             "half": "lower"
                           }
@@ -76,13 +76,13 @@
                     "entries": [
                       {
                         "data": {
-                          "Name": "strangebiomez:spiritual_glowcap"
+                          "Name": "strangebiomez:skyblue_glowcap"
                         },
                         "weight": 4
                       },
                       {
                         "data": {
-                          "Name": "strangebiomez:tall_spiritual_glowcap",
+                          "Name": "strangebiomez:tall_skyblue_glowcap",
                           "Properties": {
                             "half": "lower"
                           }
@@ -137,13 +137,13 @@
                     "entries": [
                       {
                         "data": {
-                          "Name": "strangebiomez:magical_glowcap"
+                          "Name": "strangebiomez:pink_glowcap"
                         },
                         "weight": 4
                       },
                       {
                         "data": {
-                          "Name": "strangebiomez:tall_magical_glowcap",
+                          "Name": "strangebiomez:tall_pink_glowcap",
                           "Properties": {
                             "half": "lower"
                           }
