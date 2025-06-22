@@ -1,0 +1,22 @@
+{
+  "type": "strangebiomez:dandelion_megabloom",
+  "config": {
+    "petal_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "strangebiomez:yellow_megabloom_petal"
+      }
+    },
+    "stem_base_height": 2,
+    "stem_height_rand": 3,
+    "stem_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "strangebiomez:megabloom_stem",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    }
+  }
+}

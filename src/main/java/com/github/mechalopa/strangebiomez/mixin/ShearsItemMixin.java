@@ -24,7 +24,7 @@ import net.minecraft.world.level.block.state.BlockState;
 @Mixin(ShearsItem.class)
 public abstract class ShearsItemMixin
 {
-	@ModifyArg(method = "createToolProperties", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/item/component/Tool;<init>(Ljava/util/List;FI)V"), index = 0)
+	@ModifyArg(method = "Lnet/minecraft/world/item/ShearsItem;createToolProperties()Lnet/minecraft/world/item/component/Tool;", at = @At(value = "INVOKE", target = "Lnet/minecraft/world/item/component/Tool;<init>(Ljava/util/List;FI)V"), index = 0)
 	private static List<Tool.Rule> modifyRule(List<Tool.Rule> list)
 	{
 		ArrayList<Tool.Rule> list1 = Lists.newArrayList(list);

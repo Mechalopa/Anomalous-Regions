@@ -13,6 +13,11 @@ public class ModConfiguredFeatures
 	public static final ResourceKey<ConfiguredFeature<?, ?>> MYSTICAL_BIRCH_BEES_005 = createKey("mystical_birch_bees_005");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> SPOOKY_SPRUCE = createKey("spooky_spruce");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> MEGA_SPOOKY_SPRUCE = createKey("mega_spooky_spruce");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> ALLIUM_MEGABLOOM = createKey("allium_megabloom");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> CORNFLOWER_MEGABLOOM = createKey("cornflower_megabloom");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> DAISY_MEGABLOOM = createKey("daisy_megabloom");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> DANDELION_MEGABLOOM = createKey("dandelion_megabloom");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> POPPY_MEGABLOOM = createKey("poppy_megabloom");
 
 	private static ResourceKey<ConfiguredFeature<?, ?>> createKey(String name)
 	{
