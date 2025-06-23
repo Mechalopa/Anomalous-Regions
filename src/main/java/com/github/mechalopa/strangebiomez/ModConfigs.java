@@ -9,17 +9,19 @@ public class ModConfigs
 	private static final ModConfigSpec.Builder SERVER_BUILDER = new ModConfigSpec.Builder();
 	public static ModConfigSpec SERVER_CONFIG;
 
-	public static ModConfigSpec.DoubleValue GLOWCAP_GROW_CHANCE;
-	public static ModConfigSpec.DoubleValue TALL_GLOWCAP_SPREAD_CHANCE;
 	public static ModConfigSpec.BooleanValue ADDITIONAL_WANDERER_TRADES;
+	public static ModConfigSpec.DoubleValue GLOWCAP_GROW_CHANCE;
+	public static ModConfigSpec.DoubleValue MEGABLOOM_GROW_CHANCE;
+	public static ModConfigSpec.DoubleValue TALL_GLOWCAP_SPREAD_CHANCE;
 
 	static
 	{
 		SERVER_BUILDER.push("general");
 
-		GLOWCAP_GROW_CHANCE = SERVER_BUILDER.defineInRange("glowcapGrowChance", 0.45D, 0.0D, 1.0D);
-		TALL_GLOWCAP_SPREAD_CHANCE = SERVER_BUILDER.defineInRange("tallGlowcapSpreadChance", 0.3D, 0.0D, 1.0D);
 		ADDITIONAL_WANDERER_TRADES = SERVER_BUILDER.define("additionalWandererTrades", true);
+		GLOWCAP_GROW_CHANCE = SERVER_BUILDER.defineInRange("glowcapGrowChance", 0.6D, 0.0D, 1.0D);
+		MEGABLOOM_GROW_CHANCE = SERVER_BUILDER.defineInRange("megabloomGrowChance", 0.45D, 0.0D, 1.0D);
+		TALL_GLOWCAP_SPREAD_CHANCE = SERVER_BUILDER.defineInRange("tallGlowcapSpreadChance", 0.45D, 0.0D, 1.0D);
 
 		SERVER_BUILDER.pop();
 
@@ -28,15 +30,17 @@ public class ModConfigs
 
 	public static class cachedServer
 	{
-		public static double GLOWCAP_GROW_CHANCE;
-		public static double TALL_GLOWCAP_SPREAD_CHANCE;
 		public static boolean ADDITIONAL_WANDERER_TRADES;
+		public static double GLOWCAP_GROW_CHANCE;
+		public static double MEGABLOOM_GROW_CHANCE;
+		public static double TALL_GLOWCAP_SPREAD_CHANCE;
 
 		public static void refresh()
 		{
-			GLOWCAP_GROW_CHANCE = ModConfigs.GLOWCAP_GROW_CHANCE.get();
-			TALL_GLOWCAP_SPREAD_CHANCE = ModConfigs.TALL_GLOWCAP_SPREAD_CHANCE.get();
 			ADDITIONAL_WANDERER_TRADES = ModConfigs.ADDITIONAL_WANDERER_TRADES.get();
+			GLOWCAP_GROW_CHANCE = ModConfigs.GLOWCAP_GROW_CHANCE.get();
+			MEGABLOOM_GROW_CHANCE = ModConfigs.MEGABLOOM_GROW_CHANCE.get();
+			TALL_GLOWCAP_SPREAD_CHANCE = ModConfigs.TALL_GLOWCAP_SPREAD_CHANCE.get();
 		}
 	}
 

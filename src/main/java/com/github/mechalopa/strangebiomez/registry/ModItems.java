@@ -3,7 +3,7 @@ package com.github.mechalopa.strangebiomez.registry;
 import java.util.function.Supplier;
 
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
-import com.github.mechalopa.strangebiomez.world.item.MagicalFertilizerItem;
+import com.github.mechalopa.strangebiomez.world.item.MegabloomingFertilizerItem;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.item.BlockItem;
@@ -41,7 +41,7 @@ public class ModItems
 	public static final Supplier<Item> GHOST_LICHEN = REGISTRY.register("ghost_lichen", () -> new BlockItem(ModBlocks.GHOST_LICHEN.get(), new Item.Properties()));
 	public static final Supplier<Item> STARING_LICHEN = REGISTRY.register("staring_lichen", () -> new BlockItem(ModBlocks.STARING_LICHEN.get(), new Item.Properties()));
 
-	public static final Supplier<Item> MAGICAL_FERTILIZER = REGISTRY.register("magical_fertilizer", () -> new MagicalFertilizerItem(new Item.Properties()));
+	public static final Supplier<Item> MEGABLOOMING_FERTILIZER = REGISTRY.register("megablooming_fertilizer", () -> new MegabloomingFertilizerItem(new Item.Properties()));
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)

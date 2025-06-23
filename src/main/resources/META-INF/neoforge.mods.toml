@@ -14,7 +14,7 @@ authors="${mod_authors}"
 description='''${mod_description}'''
 enumExtensions="META-INF/enumextensions.json"
 [[mixins]]
-config="strangebiomez.mixin.json"
+config="${mod_id}.mixin.json"
 [[accessTransformers]]
 file="META-INF/accesstransformer.cfg"
 [[dependencies.${mod_id}]]

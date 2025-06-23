@@ -4,6 +4,7 @@
   "package": "com.github.mechalopa.strangebiomez.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
+    "BoneMealItemMixin",
     "ShearsItemMixin",
     "SurfaceSystemMixin"
   ],

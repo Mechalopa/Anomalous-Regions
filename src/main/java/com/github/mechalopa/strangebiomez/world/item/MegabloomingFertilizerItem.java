@@ -4,6 +4,7 @@ import java.util.Optional;
 
 import javax.annotation.Nullable;
 
+import com.github.mechalopa.strangebiomez.ModConfigs;
 import com.github.mechalopa.strangebiomez.registry.ModConfiguredFeatures;
 import com.github.mechalopa.strangebiomez.util.ModTags;
 import com.google.common.collect.ImmutableList;
@@ -13,12 +14,10 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
 import net.minecraft.core.dispenser.BlockSource;
 import net.minecraft.core.dispenser.OptionalDispenseItemBehavior;
-import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.tags.TagKey;
-import net.minecraft.util.ParticleUtils;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -26,9 +25,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.context.UseOnContext;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.DispenserBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.gameevent.GameEvent;
@@ -36,7 +33,7 @@ import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 import net.neoforged.neoforge.event.EventHooks;
 import net.neoforged.neoforge.event.level.BlockGrowFeatureEvent;
 
-public class MagicalFertilizerItem extends Item
+public class MegabloomingFertilizerItem extends Item
 {
 	public static final ImmutableList<Pair<TagKey<Block>, ResourceKey<ConfiguredFeature<?, ?>>>> MEGABLOOM_FEATURE_KEY_FROM_BLOCK_TAGS = ImmutableList.of(
 			Pair.of(ModTags.BlockTags.GROWABLE_TO_DANDELION_MEGABLOOM, ModConfiguredFeatures.DANDELION_MEGABLOOM),
@@ -45,7 +42,7 @@ public class MagicalFertilizerItem extends Item
 			Pair.of(ModTags.BlockTags.GROWABLE_TO_DAISY_MEGABLOOM, ModConfiguredFeatures.DAISY_MEGABLOOM),
 			Pair.of(ModTags.BlockTags.GROWABLE_TO_CORNFLOWER_MEGABLOOM, ModConfiguredFeatures.CORNFLOWER_MEGABLOOM));
 
-	public MagicalFertilizerItem(Item.Properties properties)
+	public MegabloomingFertilizerItem(Item.Properties properties)
 	{
 		super(properties);
 		DispenserBlock.registerBehavior(this, new OptionalDispenseItemBehavior()
@@ -57,14 +54,12 @@ public class MagicalFertilizerItem extends Item
 				Level level = source.level();
 				BlockPos blockpos = source.pos().relative(source.state().getValue(DispenserBlock.FACING));
 
-				if (level instanceof ServerLevel && MagicalFertilizerItem.grow(stack, level, blockpos, null))
+				if (level instanceof ServerLevel && MegabloomingFertilizerItem.grow(stack, level, blockpos, null))
 				{
 					if (!level.isClientSide())
 					{
 						level.levelEvent(1505, blockpos, 15);
 					}
-
-					addGrowthParticles(level, blockpos, 15);
 				}
 				else
 				{
@@ -90,8 +85,6 @@ public class MagicalFertilizerItem extends Item
 				level.levelEvent(1505, blockpos, 15);
 			}
 
-			addGrowthParticles(level, blockpos, 15);
-
 			return InteractionResult.sidedSuccess(level.isClientSide());
 		}
 		else
@@ -113,7 +106,7 @@ public class MagicalFertilizerItem extends Item
 			{
 				if (level instanceof ServerLevel)
 				{
-					if (level.getRandom().nextDouble() < 0.45D)
+					if (level.getRandom().nextDouble() < ModConfigs.cachedServer.MEGABLOOM_GROW_CHANCE)
 					{
 						growFeature((ServerLevel)level, pos, blockstate, level.getRandom(), megabloomfeaturekey);
 					}
@@ -126,20 +119,6 @@ public class MagicalFertilizerItem extends Item
 		}
 
 		return false;
-	}
-
-	@Nullable
-	public static ResourceKey<ConfiguredFeature<?, ?>> getMegabloomFeatureKey(BlockState state)
-	{
-		for (Pair<TagKey<Block>, ResourceKey<ConfiguredFeature<?, ?>>> pair : MEGABLOOM_FEATURE_KEY_FROM_BLOCK_TAGS)
-		{
-			if (state.is(pair.getFirst()))
-			{
-				return pair.getSecond();
-			}
-		}
-
-		return null;
 	}
 
 	public static boolean growFeature(ServerLevel level, BlockPos pos, BlockState state, RandomSource random, ResourceKey<ConfiguredFeature<?, ?>> feature)
@@ -174,11 +153,30 @@ public class MagicalFertilizerItem extends Item
 		}
 	}
 
-    public static void addGrowthParticles(LevelAccessor level, BlockPos pos, int data)
-    {
-		if (!(level.getBlockState(pos).getBlock() instanceof BonemealableBlock))
+	@Nullable
+	public static ResourceKey<ConfiguredFeature<?, ?>> getMegabloomFeatureKey(BlockState state)
+	{
+		for (Pair<TagKey<Block>, ResourceKey<ConfiguredFeature<?, ?>>> pair : MEGABLOOM_FEATURE_KEY_FROM_BLOCK_TAGS)
 		{
-			ParticleUtils.spawnParticleInBlock(level, pos, data, ParticleTypes.HAPPY_VILLAGER);
-        }
-    }
+			if (state.is(pair.getFirst()))
+			{
+				return pair.getSecond();
+			}
+		}
+
+		return null;
+	}
+
+	public static boolean growableToMegabloom(BlockState state)
+	{
+		for (Pair<TagKey<Block>, ResourceKey<ConfiguredFeature<?, ?>>> pair : MEGABLOOM_FEATURE_KEY_FROM_BLOCK_TAGS)
+		{
+			if (state.is(pair.getFirst()))
+			{
+				return true;
+			}
+		}
+
+		return false;
+	}
 }
