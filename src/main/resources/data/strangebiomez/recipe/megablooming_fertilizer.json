@@ -13,9 +13,14 @@
         "item": "strangebiomez:mystical_birch_leaves"
       }
     ],
-    {
-      "tag": "strangebiomez:mushrooms"
-    },
+    [
+      {
+        "tag": "strangebiomez:mushrooms"
+      },
+      {
+        "item": "minecraft:sea_pickle"
+      }
+    ],
     {
       "tag": "c:seeds"
     }
