@@ -8,10 +8,11 @@ import com.github.mechalopa.strangebiomez.registry.ModBlocks;
 import net.minecraft.client.renderer.BiomeColors;
 import net.minecraft.core.BlockPos;
 import net.minecraft.util.FastColor;
+import net.minecraft.util.Mth;
+import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.BlockAndTintGetter;
 import net.minecraft.world.level.GrassColor;
-import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.DoublePlantBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
@@ -50,29 +51,24 @@ public class ModClientEventBusSubscriber
 
 	public static int getMysticalBirchColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
-		return calculateColor(getter, pos, 0.15D, 0.15D, 5420751, 5353417);
+		return calculateColor(getter, pos, 5420751, 5611464);
 	}
 
 	public static int getSpookySpruceColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
-		return calculateColor(getter, pos, 0.09D, 0.09D, 8814946, 7237710);
+		return calculateColor(getter, pos, 8814946, 7237710);
 	}
 
-	public static int calculateColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos, double scaleX, double scaleZ, int primaryColor, int secondaryColor)
+	@SuppressWarnings("deprecation")
+	public static int calculateColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos, int primaryColor, int secondaryColor)
 	{
 		if (getter != null && pos != null)
 		{
-			return calculateColor(pos.getX(), pos.getY(), pos.getZ(), scaleX, scaleZ, primaryColor, secondaryColor);
+			return FastColor.ARGB32.lerp(RandomSource.create(Mth.getSeed(pos)).nextFloat(), primaryColor, secondaryColor);
 		}
 		else
 		{
 			return FastColor.ARGB32.lerp(0.5F, primaryColor, secondaryColor);
 		}
-	}
-
-	@SuppressWarnings("removal")
-	public static int calculateColor(double x, double y, double z, double scaleX, double scaleZ, int primaryColor, int secondaryColor)
-	{
-		return FastColor.ARGB32.lerp((float)(0.5D * (Biome.BIOME_INFO_NOISE.getValue(x * scaleX + y * (scaleX / 2.0D), z * scaleZ + y * (scaleZ / 2.0D), false) + 1.0D)), primaryColor, secondaryColor);
 	}
 }
