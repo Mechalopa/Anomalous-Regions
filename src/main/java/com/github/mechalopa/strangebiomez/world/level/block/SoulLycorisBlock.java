@@ -40,9 +40,12 @@ public class SoulLycorisBlock extends ModFlowerBlock
 		double d0 = pos.getX() + vec3.x;
 		double d1 = pos.getZ() + vec3.z;
 
-		if (random.nextInt(5) == 0)
+		for (int i = 0; i < 3; i++)
 		{
-			level.addParticle(ParticleTypes.SOUL_FIRE_FLAME, d0 + (random.nextDouble() - 0.5D) * 0.7D, pos.getY() + 0.7D + (random.nextDouble() - 0.5D) * 0.5D, d1 + (random.nextDouble() - 0.5D) * 0.7D, 0.0D, 0.0D, 0.0D);
+			if (random.nextInt(10) == 0)
+			{
+				level.addParticle(ParticleTypes.SOUL, d0 + (random.nextDouble() - 0.5D) * 0.625D, pos.getY() + 0.75D + (random.nextDouble() - 0.5D) * 0.5D, d1 + (random.nextDouble() - 0.5D) * 0.625D, 0.0D, random.nextDouble() * 0.02D + 0.005D, 0.0D);
+			}
 		}
 	}
 
