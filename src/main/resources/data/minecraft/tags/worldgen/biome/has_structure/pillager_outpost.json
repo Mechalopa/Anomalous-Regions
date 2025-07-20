@@ -2,5 +2,10 @@
   "replace": false,
   "values": [
     "strangebiomez:pumpkin_fields"
+  ],
+  "remove": [
+    "strangebiomez:eldritch_valley",
+    "strangebiomez:insane_peaks",
+    "strangebiomez:volcanic_peaks"
   ]
 }
