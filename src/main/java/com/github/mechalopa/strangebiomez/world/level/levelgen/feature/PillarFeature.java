@@ -14,6 +14,7 @@ import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration;
 
+@Deprecated(forRemoval = true)
 public class PillarFeature extends Feature<SimpleBlockConfiguration>
 {
 	public PillarFeature(Codec<SimpleBlockConfiguration> codec)

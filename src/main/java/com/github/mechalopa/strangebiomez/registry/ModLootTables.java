@@ -9,7 +9,9 @@ import net.minecraft.world.level.storage.loot.LootTable;
 
 public class ModLootTables
 {
+	@Deprecated(forRemoval = true)
 	public static final ResourceKey<LootTable> EXTRA_MONSTER_ROOM_ARCHAEOLOGY = createKey("archaeology/extra_monster_room");
+	@Deprecated(forRemoval = true)
 	public static final ResourceKey<LootTable> EXTRA_SIMPLE_DUNGEON = createKey("chests/extra_simple_dungeon");
 
 	private static ResourceKey<LootTable> createKey(String name)

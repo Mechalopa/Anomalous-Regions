@@ -12,6 +12,7 @@ import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 
+@Deprecated(forRemoval = true)
 public class FloatingIslandFeature extends Feature<NoneFeatureConfiguration>
 {
 	public FloatingIslandFeature(Codec<NoneFeatureConfiguration> codec)

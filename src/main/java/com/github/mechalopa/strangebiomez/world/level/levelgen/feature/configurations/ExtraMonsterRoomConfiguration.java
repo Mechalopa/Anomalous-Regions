@@ -6,6 +6,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
 
+@Deprecated(forRemoval = true)
 public class ExtraMonsterRoomConfiguration implements FeatureConfiguration
 {
 	public static final Codec<ExtraMonsterRoomConfiguration> CODEC = RecordCodecBuilder.create(p -> p.group(

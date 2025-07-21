@@ -43,6 +43,7 @@ public class ModEventBusSubscriber
 		SurfaceGeneration.addOverworldSurfaceRules(ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, "surface_rules"), ModOverworldSurfaceRule.rules());
 	}
 
+	@Deprecated(forRemoval = true)
 	@SubscribeEvent
 	public static void registerDataMaps(final RegisterDataMapTypesEvent event)
 	{

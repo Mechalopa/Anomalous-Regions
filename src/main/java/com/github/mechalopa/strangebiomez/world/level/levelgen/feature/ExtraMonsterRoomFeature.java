@@ -30,6 +30,7 @@ import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.levelgen.structure.StructurePiece;
 import net.neoforged.neoforge.registries.datamaps.DataMapsUpdatedEvent;
 
+@Deprecated(forRemoval = true)
 public class ExtraMonsterRoomFeature extends Feature<ExtraMonsterRoomConfiguration>
 {
 	private static List<MobEntry> extraMonsterRoomMobs = List.of();
@@ -40,7 +41,6 @@ public class ExtraMonsterRoomFeature extends Feature<ExtraMonsterRoomConfigurati
 		super(codec);
 	}
 
-	@SuppressWarnings("deprecation")
 	@Override
 	public boolean place(FeaturePlaceContext<ExtraMonsterRoomConfiguration> context)
 	{
@@ -186,7 +186,6 @@ public class ExtraMonsterRoomFeature extends Feature<ExtraMonsterRoomConfigurati
 		}
 	}
 
-	@SuppressWarnings("deprecation")
 	private static void placeSusGravel(WorldGenLevel level, BlockPos pos, RandomSource random, float chance)
 	{
 		if (random.nextFloat() < chance && level.getBlockState(pos.below()).isSolid())

@@ -11,6 +11,7 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 
+@Deprecated(forRemoval = true)
 public class LichenPatchConfiguration implements FeatureConfiguration
 {
 	public static final Codec<LichenPatchConfiguration> CODEC = RecordCodecBuilder.create(p -> p.group(

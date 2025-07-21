@@ -15,6 +15,7 @@ import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 import net.minecraft.world.level.material.Fluids;
 
+@Deprecated(forRemoval = true)
 public class LichenPatchFeature extends Feature<LichenPatchConfiguration>
 {
 	public LichenPatchFeature(Codec<LichenPatchConfiguration> codec)

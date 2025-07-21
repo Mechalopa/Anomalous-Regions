@@ -21,6 +21,7 @@ import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
 import net.neoforged.neoforge.event.village.WandererTradesEvent;
 import net.neoforged.neoforge.registries.datamaps.DataMapsUpdatedEvent;
 
+@SuppressWarnings("removal")
 @EventBusSubscriber(modid = StrangeBiomez.MODID, bus = EventBusSubscriber.Bus.GAME)
 public class ModEvents
 {

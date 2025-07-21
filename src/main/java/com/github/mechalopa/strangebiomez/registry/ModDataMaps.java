@@ -10,5 +10,6 @@ import net.neoforged.neoforge.registries.datamaps.builtin.MonsterRoomMob;
 
 public class ModDataMaps
 {
+	@Deprecated(forRemoval = true)
 	public static final DataMapType<EntityType<?>, MonsterRoomMob> EXTRA_MONSTER_ROOM_MOBS = DataMapType.builder(ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, "extra_monster_room_mobs"), Registries.ENTITY_TYPE, MonsterRoomMob.CODEC).synced(MonsterRoomMob.WEIGHT_CODEC, false).build();
 }
