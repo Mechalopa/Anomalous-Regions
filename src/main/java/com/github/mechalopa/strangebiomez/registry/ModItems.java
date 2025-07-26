@@ -32,6 +32,7 @@ public class ModItems
 	public static final Supplier<Item> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> new DoubleHighBlockItem(ModBlocks.TWISTING_DEAD_BUSH.get(), new Item.Properties()));
 	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new BlockItem(ModBlocks.SOUL_LYCORIS.get(), new Item.Properties()));
 	public static final Supplier<Item> GRIM_IRIS = REGISTRY.register("grim_iris", () -> new DoubleHighBlockItem(ModBlocks.GRIM_IRIS.get(), new Item.Properties()));
+	public static final Supplier<Item> RAINBOW_PETALS = REGISTRY.register("rainbow_petals", () -> new BlockItem(ModBlocks.RAINBOW_PETALS.get(), new Item.Properties()));
 	public static final Supplier<Item> LIME_GLOWCAP = REGISTRY.register("lime_glowcap", () -> new BlockItem(ModBlocks.LIME_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_LIME_GLOWCAP = REGISTRY.register("tall_lime_glowcap", () -> new DoubleHighBlockItem(ModBlocks.TALL_LIME_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> SKYBLUE_GLOWCAP = REGISTRY.register("skyblue_glowcap", () -> new BlockItem(ModBlocks.SKYBLUE_GLOWCAP.get(), new Item.Properties()));

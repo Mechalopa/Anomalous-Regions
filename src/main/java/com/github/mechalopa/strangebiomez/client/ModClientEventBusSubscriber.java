@@ -1,5 +1,7 @@
 package com.github.mechalopa.strangebiomez.client;
 
+import java.awt.Color;
+
 import javax.annotation.Nullable;
 
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
@@ -14,6 +16,7 @@ import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.BlockAndTintGetter;
 import net.minecraft.world.level.GrassColor;
 import net.minecraft.world.level.block.DoublePlantBlock;
+import net.minecraft.world.level.block.PinkPetalsBlock;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.neoforged.api.distmarker.Dist;
@@ -37,6 +40,8 @@ public class ModClientEventBusSubscriber
 		event.register((blockstate, getter, pos, tintIndex) -> getSpookySpruceColor(getter, pos), ModBlocks.SPOOKY_SPRUCE_LEAVES.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, pos) : GrassColor.getDefaultColor(), ModBlocks.CURLY_GRASS.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, blockstate.getValue(DoublePlantBlock.HALF) == DoubleBlockHalf.UPPER ? pos.below() : pos) : GrassColor.getDefaultColor(), ModBlocks.TALL_CURLY_GRASS.get());
+
+		event.register((blockstate, getter, pos, tintIndex) -> getRainbowPetalsColor(blockstate, getter, pos, tintIndex), ModBlocks.RAINBOW_PETALS.get());
 	}
 
 	@SubscribeEvent
@@ -69,6 +74,79 @@ public class ModClientEventBusSubscriber
 		else
 		{
 			return FastColor.ARGB32.lerp(0.5F, primaryColor, secondaryColor);
+		}
+	}
+
+	public static int getRainbowPetalsColor(BlockState state, @Nullable BlockAndTintGetter getter, @Nullable BlockPos pos, int tintIndex)
+	{
+		if (tintIndex == 0)
+		{
+			return getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, pos) : GrassColor.getDefaultColor();
+		}
+		else if (tintIndex >= 1 && tintIndex <= 4)
+		{
+			if (getter != null && pos != null)
+			{
+				double d0 = 0.0D;
+
+				if (pos.getY() % 2 == 0)
+				{
+					d0 = pos.getX();
+
+					switch (state.getValue(PinkPetalsBlock.FACING))
+					{
+					case SOUTH:
+						d0 += tintIndex == 1 ? 1.0D : ((tintIndex == 2 || tintIndex == 4) ? 0.5D : 0.0D);
+						break;
+					case WEST:
+						d0 += tintIndex == 2 ? 1.0D : ((tintIndex == 1 || tintIndex == 3) ? 0.5D : 0.0D);
+						break;
+					case EAST:
+						d0 += tintIndex == 4 ? 1.0D : ((tintIndex == 1 || tintIndex == 3) ? 0.5D : 0.0D);
+						break;
+					default:
+						d0 += tintIndex == 3 ? 1.0D : ((tintIndex == 2 || tintIndex == 4) ? 0.5D : 0.0D);
+						break;
+					}
+				}
+				else
+				{
+					d0 = -pos.getX();
+
+					switch (state.getValue(PinkPetalsBlock.FACING))
+					{
+					case SOUTH:
+						d0 += tintIndex == 4 ? 1.0D : ((tintIndex == 1 || tintIndex == 2) ? 0.5D : 0.0D);
+						break;
+					case WEST:
+						d0 += tintIndex == 1 ? 1.0D : ((tintIndex == 2 || tintIndex == 4) ? 0.5D : 0.0D);
+						break;
+					case EAST:
+						d0 += tintIndex == 3 ? 1.0D : ((tintIndex == 2 || tintIndex == 4) ? 0.5D : 0.0D);
+						break;
+					default:
+						d0 += tintIndex == 2 ? 1.0D : ((tintIndex == 1 || tintIndex == 2) ? 0.5D : 0.0D);
+						break;
+					}
+				}
+
+				float hue = (float)((d0 / 8.0D + pos.getZ() / 7.0D) / 2.0D);
+
+				if (pos.getY() % 4 >= 2)
+				{
+					hue *= -1.0F;
+				}
+
+		        return Color.getHSBColor(hue, 0.45F, 0.99F).getRGB();
+			}
+			else
+			{
+				return Color.getHSBColor(0.0F, 0.45F, 0.99F).getRGB();
+			}
+		}
+		else
+		{
+			return -1;
 		}
 	}
 }
