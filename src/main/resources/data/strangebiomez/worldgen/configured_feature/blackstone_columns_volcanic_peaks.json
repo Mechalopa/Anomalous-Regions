@@ -1,0 +1,20 @@
+{
+  "type": "strangebiomez:columns",
+  "config": {
+    "cannot_place_on": [
+      "minecraft:bedrock",
+      "minecraft:chest",
+      "minecraft:spawner"
+    ],
+    "clustering_chance": 0.55,
+    "height": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 2,
+      "min_inclusive": 1
+    },
+    "reach": 1,
+    "state": {
+      "Name": "minecraft:blackstone"
+    }
+  }
+}

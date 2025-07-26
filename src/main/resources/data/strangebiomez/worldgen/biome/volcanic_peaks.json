@@ -46,7 +46,8 @@
     ],
     [
       "strangebiomez:delta_volcanic_peaks",
-      "strangebiomez:small_basalt_columns_volcanic_peaks"
+      "strangebiomez:blackstone_columns_volcanic_peaks",
+      "strangebiomez:basalt_columns_volcanic_peaks"
     ],
     [],
     [
@@ -94,7 +95,6 @@
     ],
     [
       "minecraft:glow_lichen",
-      "strangebiomez:blackstone_column_volcanic_peaks",
       "minecraft:patch_grass_badlands",
       "minecraft:patch_dead_bush_badlands",
       "minecraft:brown_mushroom_normal",

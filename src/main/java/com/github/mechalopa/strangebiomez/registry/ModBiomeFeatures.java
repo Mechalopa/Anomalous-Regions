@@ -7,6 +7,7 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.DeadCoral
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ExtraMonsterRoomFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.FloatingIslandFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.LichenPatchFeature;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModColumnsFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModSpikeFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.PillarFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.SkullPoleFeature;
@@ -14,6 +15,7 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configura
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.DeadCoralConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ExtraMonsterRoomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.LichenPatchConfiguration;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModColumnsConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModSpikeConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.SkullPoleConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.UnicolorMegabloomConfiguration;
@@ -36,6 +38,7 @@ public class ModBiomeFeatures
 {
 	private static final DeferredRegister<Feature<?>> REGISTRY = DeferredRegister.create(Registries.FEATURE, StrangeBiomez.MODID);
 
+	public static final Supplier<Feature<ModColumnsConfiguration>> columns = REGISTRY.register("columns", () -> new ModColumnsFeature(ModColumnsConfiguration.CODEC));
 	public static final Supplier<Feature<DeadCoralConfiguration>> DEAD_CORAL = REGISTRY.register("dead_coral", () -> new DeadCoralFeature(DeadCoralConfiguration.CODEC));
 	public static final Supplier<Feature<ExtraMonsterRoomConfiguration>> EXTRA_MONSTER_ROOM = REGISTRY.register("extra_monster_room", () -> new ExtraMonsterRoomFeature(ExtraMonsterRoomConfiguration.CODEC));
 	public static final Supplier<Feature<NoneFeatureConfiguration>> FLOATING_ISLAND = REGISTRY.register("floating_island", () -> new FloatingIslandFeature(NoneFeatureConfiguration.CODEC));

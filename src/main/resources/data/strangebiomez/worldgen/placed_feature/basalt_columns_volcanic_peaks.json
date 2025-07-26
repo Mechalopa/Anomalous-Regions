@@ -1,16 +1,12 @@
 {
-  "feature": "strangebiomez:blackstone_column",
+  "feature": "strangebiomez:basalt_columns_volcanic_peaks",
   "placement": [
-    {
-      "type": "minecraft:rarity_filter",
-      "chance": 2
-    },
     {
       "type": "minecraft:count",
       "count": {
         "type": "minecraft:uniform",
-        "max_inclusive": 16,
-        "min_inclusive": 9
+        "max_inclusive": 8,
+        "min_inclusive": 6
       }
     },
     {
@@ -24,7 +20,7 @@
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "type": "minecraft:matching_blocks",
-        "blocks": "minecraft:blackstone",
+        "blocks": "minecraft:basalt",
         "offset": [
           0,
           -1,
