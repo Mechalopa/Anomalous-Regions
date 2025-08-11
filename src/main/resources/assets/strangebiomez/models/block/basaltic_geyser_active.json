@@ -1,0 +1,9 @@
+{
+  "parent": "strangebiomez:block/geyser",
+  "textures": {
+    "bottom": "minecraft:block/basalt_top",
+    "lower_side": "minecraft:block/basalt_side",
+    "top": "strangebiomez:block/basaltic_geyser_top_active",
+    "upper_side": "strangebiomez:block/basaltic_geyser_side"
+  }
+}

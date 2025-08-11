@@ -38,7 +38,7 @@ public class ModBiomeFeatures
 {
 	private static final DeferredRegister<Feature<?>> REGISTRY = DeferredRegister.create(Registries.FEATURE, StrangeBiomez.MODID);
 
-	public static final Supplier<Feature<ModColumnsConfiguration>> columns = REGISTRY.register("columns", () -> new ModColumnsFeature(ModColumnsConfiguration.CODEC));
+	public static final Supplier<Feature<ModColumnsConfiguration>> COLUMNS = REGISTRY.register("columns", () -> new ModColumnsFeature(ModColumnsConfiguration.CODEC));
 	public static final Supplier<Feature<DeadCoralConfiguration>> DEAD_CORAL = REGISTRY.register("dead_coral", () -> new DeadCoralFeature(DeadCoralConfiguration.CODEC));
 	public static final Supplier<Feature<ExtraMonsterRoomConfiguration>> EXTRA_MONSTER_ROOM = REGISTRY.register("extra_monster_room", () -> new ExtraMonsterRoomFeature(ExtraMonsterRoomConfiguration.CODEC));
 	public static final Supplier<Feature<NoneFeatureConfiguration>> FLOATING_ISLAND = REGISTRY.register("floating_island", () -> new FloatingIslandFeature(NoneFeatureConfiguration.CODEC));

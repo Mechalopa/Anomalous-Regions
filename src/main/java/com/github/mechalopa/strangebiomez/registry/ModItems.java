@@ -41,6 +41,7 @@ public class ModItems
 	public static final Supplier<Item> TALL_PINK_GLOWCAP = REGISTRY.register("tall_pink_glowcap", () -> new DoubleHighBlockItem(ModBlocks.TALL_PINK_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> GHOST_LICHEN = REGISTRY.register("ghost_lichen", () -> new BlockItem(ModBlocks.GHOST_LICHEN.get(), new Item.Properties()));
 	public static final Supplier<Item> STARING_LICHEN = REGISTRY.register("staring_lichen", () -> new BlockItem(ModBlocks.STARING_LICHEN.get(), new Item.Properties()));
+	public static final Supplier<Item> BASALTIC_GEYSER = REGISTRY.register("basaltic_geyser", () -> new BlockItem(ModBlocks.BASALTIC_GEYSER.get(), new Item.Properties()));
 
 	public static final Supplier<Item> MEGABLOOMING_FERTILIZER = REGISTRY.register("megablooming_fertilizer", () -> new MegabloomingFertilizerItem(new Item.Properties()));
 

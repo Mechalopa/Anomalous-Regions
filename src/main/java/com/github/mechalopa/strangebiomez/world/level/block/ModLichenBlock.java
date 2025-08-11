@@ -33,16 +33,16 @@ public class ModLichenBlock extends MultifaceBlock implements BonemealableBlock,
 	private static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 	private final MultifaceSpreader spreader = new MultifaceSpreader(this);
 
-	@Override
-	public MapCodec<ModLichenBlock> codec()
-	{
-		return CODEC;
-	}
-
 	public ModLichenBlock(BlockBehaviour.Properties properties)
 	{
 		super(properties.replaceable().noCollission().strength(0.2F).ignitedByLava().pushReaction(PushReaction.DESTROY));
 		this.registerDefaultState(this.defaultBlockState().setValue(WATERLOGGED, Boolean.valueOf(false)));
+	}
+
+	@Override
+	public MapCodec<ModLichenBlock> codec()
+	{
+		return CODEC;
 	}
 
 	public static ToIntFunction<BlockState> emission(int light)

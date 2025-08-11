@@ -1,0 +1,199 @@
+package com.github.mechalopa.strangebiomez.world.level.block;
+
+import javax.annotation.Nullable;
+
+import com.mojang.serialization.MapCodec;
+
+import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
+import net.minecraft.core.particles.ParticleTypes;
+import net.minecraft.util.RandomSource;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.LivingEntity;
+import net.minecraft.world.entity.Mob;
+import net.minecraft.world.item.context.BlockPlaceContext;
+import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.Level;
+import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.SimpleWaterloggedBlock;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.StateDefinition;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
+import net.minecraft.world.level.block.state.properties.BooleanProperty;
+import net.minecraft.world.level.material.FluidState;
+import net.minecraft.world.level.material.Fluids;
+import net.minecraft.world.level.pathfinder.PathComputationType;
+import net.minecraft.world.level.pathfinder.PathType;
+import net.minecraft.world.phys.shapes.CollisionContext;
+import net.minecraft.world.phys.shapes.Shapes;
+import net.minecraft.world.phys.shapes.VoxelShape;
+
+public class GeyserBlock extends Block implements SimpleWaterloggedBlock
+{
+	public static final MapCodec<GeyserBlock> CODEC = simpleCodec(GeyserBlock::new);
+	private static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
+	private static final BooleanProperty POWERED = BlockStateProperties.POWERED;
+	private static final BooleanProperty BLOCKED = BooleanProperty.create("blocked");
+	private static final VoxelShape SHAPE = Shapes.or(Block.box(2.0D, 0.0D, 2.0D, 14.0D, 7.0D, 14.0D), Block.box(4.0D, 7.0D, 4.0D, 12.0D, 14.0D, 12.0D));
+
+	public GeyserBlock(BlockBehaviour.Properties properties)
+	{
+		super(properties);
+		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, Boolean.valueOf(false)).setValue(POWERED, Boolean.valueOf(false)).setValue(BLOCKED, Boolean.valueOf(false)));
+	}
+
+	@Override
+	public MapCodec<GeyserBlock> codec()
+	{
+		return CODEC;
+	}
+
+	@Override
+	protected void neighborChanged(BlockState state, Level level, BlockPos pos, Block block, BlockPos fromPos, boolean isMoving)
+	{
+		boolean flag = level.hasNeighborSignal(pos);
+
+		if (flag != state.getValue(POWERED))
+		{
+			level.setBlock(pos, state.setValue(POWERED, Boolean.valueOf(flag)), 3);
+		}
+	}
+
+	@Override
+	protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder)
+	{
+		builder.add(WATERLOGGED, POWERED, BLOCKED);
+	}
+
+	@Override
+	protected BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos)
+	{
+		if (direction == Direction.DOWN && !this.canSurvive(state, level, pos))
+		{
+			return Blocks.AIR.defaultBlockState();
+		}
+		else
+		{
+			if (state.getValue(WATERLOGGED))
+			{
+				level.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
+			}
+
+			if (direction == Direction.UP)
+			{
+				boolean flag = isBlocked(level, pos);
+
+				if (flag != state.getValue(BLOCKED))
+				{
+					level.setBlock(pos, state.setValue(BLOCKED, Boolean.valueOf(flag)), 3);
+				}
+			}
+
+			return super.updateShape(state, direction, neighborState, level, pos, neighborPos);
+		}
+	}
+
+	@Override
+	protected FluidState getFluidState(BlockState state)
+	{
+		return state.getValue(WATERLOGGED) ? Fluids.WATER.getSource(false) : super.getFluidState(state);
+	}
+
+	@Override
+	public BlockState getStateForPlacement(BlockPlaceContext context)
+	{
+		FluidState fluidstate = context.getLevel().getFluidState(context.getClickedPos());
+		return this.defaultBlockState().setValue(WATERLOGGED, Boolean.valueOf(fluidstate.is(Fluids.WATER))).setValue(POWERED, Boolean.valueOf(context.getLevel().hasNeighborSignal(context.getClickedPos()))).setValue(BLOCKED, Boolean.valueOf(isBlocked(context.getLevel(), context.getClickedPos())));
+	}
+
+	@Override
+	protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos)
+	{
+		return Block.canSupportCenter(level, pos.below(), Direction.UP);
+	}
+
+	@Override
+	protected boolean hasAnalogOutputSignal(BlockState state)
+	{
+		return true;
+	}
+
+	@Override
+	protected int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos)
+	{
+		return isActive(state) ? 15 : 0;
+	}
+
+	@Override
+	protected VoxelShape getShape(BlockState state, BlockGetter getter, BlockPos pos, CollisionContext context)
+	{
+		return SHAPE;
+	}
+
+	@Override
+	protected boolean isPathfindable(BlockState state, PathComputationType type)
+	{
+		return false;
+	}
+
+	@Nullable
+	@Override
+	public PathType getBlockPathType(BlockState state, BlockGetter level, BlockPos pos, @Nullable Mob mob)
+	{
+		return isActive(state) ? PathType.DAMAGE_FIRE : super.getBlockPathType(state, level, pos, mob);
+	}
+
+	@Nullable
+	@Override
+	public PathType getAdjacentBlockPathType(BlockState state, BlockGetter level, BlockPos pos, @Nullable Mob mob, PathType originalType)
+	{
+		return isActive(state) ? PathType.DANGER_FIRE : super.getAdjacentBlockPathType(state, level, pos, mob, originalType);
+	}
+
+	@Override
+	public void stepOn(Level level, BlockPos pos, BlockState state, Entity entity)
+	{
+		if (isActive(state) && !entity.isSteppingCarefully() && entity instanceof LivingEntity && entity.getY() > pos.getY() + 0.8125D)
+		{
+			entity.hurt(level.damageSources().hotFloor(), 1.0F);
+		}
+
+		super.stepOn(level, pos, state, entity);
+	}
+
+	@Override
+	public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random)
+	{
+		if (isActive(state))
+		{
+			for (int j = 0; j < random.nextInt(2) + 2; j++)
+			{
+				if (random.nextFloat() < 0.45F)
+				{
+					level.addAlwaysVisibleParticle(ParticleTypes.CAMPFIRE_COSY_SMOKE, true, pos.getX() + 0.5D + random.nextDouble() / 8.0D * (random.nextBoolean() ? 1 : -1), pos.getY() + 0.875D + random.nextDouble() * 0.05D, pos.getZ() + 0.5D + random.nextDouble() / 8.0D * (random.nextBoolean() ? 1 : -1), 0.0D, 0.07D, 0.0D);
+				}
+			}
+
+			if (random.nextInt(6) == 0)
+			{
+				level.addParticle(ParticleTypes.LAVA, pos.getX() + 0.5D, pos.getY() + 0.925D, pos.getZ() + 0.5D, random.nextFloat() / 2.0F, 5.0E-5D, random.nextFloat() / 2.0F);
+			}
+		}
+	}
+
+	private static boolean isBlocked(LevelAccessor level, BlockPos pos)
+	{
+		BlockPos blockpos = pos.above();
+		BlockState blockstate = level.getBlockState(blockpos);
+		return Block.isFaceFull(blockstate.getCollisionShape(level, blockpos), Direction.DOWN);
+	}
+
+	public static boolean isActive(BlockState state)
+	{
+		return !state.getValue(WATERLOGGED) && !state.getValue(POWERED) && !state.getValue(BLOCKED);
+	}
+}
