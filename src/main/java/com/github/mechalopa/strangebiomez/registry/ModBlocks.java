@@ -67,7 +67,7 @@ public class ModBlocks
 	public static final Supplier<Block> POTTED_LIME_GLOWCAP = REGISTRY.register("potted_lime_glowcap", () -> new ModFlowerPotBlock(LIME_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_SKYBLUE_GLOWCAP = REGISTRY.register("potted_skyblue_glowcap", () -> new ModFlowerPotBlock(SKYBLUE_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_PINK_GLOWCAP = REGISTRY.register("potted_pink_glowcap", () -> new ModFlowerPotBlock(PINK_GLOWCAP.get()));
-	public static final Supplier<Block> BASALTIC_GEYSER = REGISTRY.register("basaltic_geyser", () -> new GeyserBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).strength(1.25F, 4.2F).lightLevel(p -> GeyserBlock.isActive(p) ? 1 : 0).sound(SoundType.BASALT).hasPostProcess((state, getter, pos) -> true)));
+	public static final Supplier<Block> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> new GeyserBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).forceSolidOn().strength(1.25F, 4.2F).lightLevel(p -> GeyserBlock.isActive(p) ? 1 : 0).sound(SoundType.BASALT).hasPostProcess((state, getter, pos) -> true)));
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)

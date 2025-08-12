@@ -5,7 +5,6 @@ import java.util.function.Supplier;
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.DeadCoralFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ExtraMonsterRoomFeature;
-import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.FloatingIslandFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.LichenPatchFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModColumnsFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModSpikeFeature;
@@ -27,7 +26,6 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
-import net.minecraft.world.level.levelgen.feature.configurations.NoneFeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
@@ -41,7 +39,6 @@ public class ModBiomeFeatures
 	public static final Supplier<Feature<ModColumnsConfiguration>> COLUMNS = REGISTRY.register("columns", () -> new ModColumnsFeature(ModColumnsConfiguration.CODEC));
 	public static final Supplier<Feature<DeadCoralConfiguration>> DEAD_CORAL = REGISTRY.register("dead_coral", () -> new DeadCoralFeature(DeadCoralConfiguration.CODEC));
 	public static final Supplier<Feature<ExtraMonsterRoomConfiguration>> EXTRA_MONSTER_ROOM = REGISTRY.register("extra_monster_room", () -> new ExtraMonsterRoomFeature(ExtraMonsterRoomConfiguration.CODEC));
-	public static final Supplier<Feature<NoneFeatureConfiguration>> FLOATING_ISLAND = REGISTRY.register("floating_island", () -> new FloatingIslandFeature(NoneFeatureConfiguration.CODEC));
 	public static final Supplier<Feature<LichenPatchConfiguration>> LICHEN_PATCH = REGISTRY.register("lichen_patch", () -> new LichenPatchFeature(LichenPatchConfiguration.CODEC));
 	public static final Supplier<Feature<SimpleBlockConfiguration>> PILLAR = REGISTRY.register("pillar", () -> new PillarFeature(SimpleBlockConfiguration.CODEC));
 	public static final Supplier<Feature<SkullPoleConfiguration>> SKULL_POLE = REGISTRY.register("skull_pole", () -> new SkullPoleFeature(SkullPoleConfiguration.CODEC));

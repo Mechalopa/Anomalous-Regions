@@ -8,7 +8,7 @@
           "to_place": {
             "type": "minecraft:simple_state_provider",
             "state": {
-              "Name": "strangebiomez:basaltic_geyser",
+              "Name": "strangebiomez:basaltic_fumarole",
               "Properties": {
                 "waterlogged": "false",
                 "powered": "false",

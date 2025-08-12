@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:basaltic_geyser"
+          "name": "strangebiomez:basaltic_fumarole"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/basaltic_geyser"
+  "random_sequence": "strangebiomez:blocks/basaltic_fumarole"
 }

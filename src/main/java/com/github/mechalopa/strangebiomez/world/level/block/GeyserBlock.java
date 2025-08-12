@@ -37,13 +37,12 @@ public class GeyserBlock extends Block implements SimpleWaterloggedBlock
 	public static final MapCodec<GeyserBlock> CODEC = simpleCodec(GeyserBlock::new);
 	private static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 	private static final BooleanProperty POWERED = BlockStateProperties.POWERED;
-	private static final BooleanProperty BLOCKED = BooleanProperty.create("blocked");
 	private static final VoxelShape SHAPE = Shapes.or(Block.box(2.0D, 0.0D, 2.0D, 14.0D, 7.0D, 14.0D), Block.box(4.0D, 7.0D, 4.0D, 12.0D, 14.0D, 12.0D));
 
 	public GeyserBlock(BlockBehaviour.Properties properties)
 	{
 		super(properties);
-		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, Boolean.valueOf(false)).setValue(POWERED, Boolean.valueOf(false)).setValue(BLOCKED, Boolean.valueOf(false)));
+		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, Boolean.valueOf(false)).setValue(POWERED, Boolean.valueOf(false)));
 	}
 
 	@Override
@@ -66,13 +65,13 @@ public class GeyserBlock extends Block implements SimpleWaterloggedBlock
 	@Override
 	protected void createBlockStateDefinition(StateDefinition.Builder<Block, BlockState> builder)
 	{
-		builder.add(WATERLOGGED, POWERED, BLOCKED);
+		builder.add(WATERLOGGED, POWERED);
 	}
 
 	@Override
-	protected BlockState updateShape(BlockState state, Direction direction, BlockState neighborState, LevelAccessor level, BlockPos pos, BlockPos neighborPos)
+	protected BlockState updateShape(BlockState state, Direction facing, BlockState facingState, LevelAccessor level, BlockPos currentPos, BlockPos facingPos)
 	{
-		if (direction == Direction.DOWN && !this.canSurvive(state, level, pos))
+		if (!this.canSurvive(state, level, currentPos))
 		{
 			return Blocks.AIR.defaultBlockState();
 		}
@@ -80,20 +79,10 @@ public class GeyserBlock extends Block implements SimpleWaterloggedBlock
 		{
 			if (state.getValue(WATERLOGGED))
 			{
-				level.scheduleTick(pos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
+				level.scheduleTick(currentPos, Fluids.WATER, Fluids.WATER.getTickDelay(level));
 			}
 
-			if (direction == Direction.UP)
-			{
-				boolean flag = isBlocked(level, pos);
-
-				if (flag != state.getValue(BLOCKED))
-				{
-					level.setBlock(pos, state.setValue(BLOCKED, Boolean.valueOf(flag)), 3);
-				}
-			}
-
-			return super.updateShape(state, direction, neighborState, level, pos, neighborPos);
+			return super.updateShape(state, facing, facingState, level, currentPos, facingPos);
 		}
 	}
 
@@ -107,7 +96,7 @@ public class GeyserBlock extends Block implements SimpleWaterloggedBlock
 	public BlockState getStateForPlacement(BlockPlaceContext context)
 	{
 		FluidState fluidstate = context.getLevel().getFluidState(context.getClickedPos());
-		return this.defaultBlockState().setValue(WATERLOGGED, Boolean.valueOf(fluidstate.is(Fluids.WATER))).setValue(POWERED, Boolean.valueOf(context.getLevel().hasNeighborSignal(context.getClickedPos()))).setValue(BLOCKED, Boolean.valueOf(isBlocked(context.getLevel(), context.getClickedPos())));
+		return this.defaultBlockState().setValue(WATERLOGGED, Boolean.valueOf(fluidstate.is(Fluids.WATER))).setValue(POWERED, Boolean.valueOf(context.getLevel().hasNeighborSignal(context.getClickedPos())));
 	}
 
 	@Override
@@ -125,11 +114,11 @@ public class GeyserBlock extends Block implements SimpleWaterloggedBlock
 	@Override
 	protected int getAnalogOutputSignal(BlockState state, Level level, BlockPos pos)
 	{
-		return isActive(state) ? 15 : 0;
+		return isActive(state) ? (state.getValue(WATERLOGGED) ? 3 : 15) : 0;
 	}
 
 	@Override
-	protected VoxelShape getShape(BlockState state, BlockGetter getter, BlockPos pos, CollisionContext context)
+	protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context)
 	{
 		return SHAPE;
 	}
@@ -168,19 +157,37 @@ public class GeyserBlock extends Block implements SimpleWaterloggedBlock
 	@Override
 	public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random)
 	{
-		if (isActive(state))
+		if (isActive(state) && !isBlocked(level, pos))
 		{
-			for (int j = 0; j < random.nextInt(2) + 2; j++)
+			if (state.getValue(WATERLOGGED))
 			{
-				if (random.nextFloat() < 0.45F)
+				if (random.nextFloat() < 0.95F)
 				{
-					level.addAlwaysVisibleParticle(ParticleTypes.CAMPFIRE_COSY_SMOKE, true, pos.getX() + 0.5D + random.nextDouble() / 8.0D * (random.nextBoolean() ? 1 : -1), pos.getY() + 0.875D + random.nextDouble() * 0.05D, pos.getZ() + 0.5D + random.nextDouble() / 8.0D * (random.nextBoolean() ? 1 : -1), 0.0D, 0.07D, 0.0D);
+					level.addAlwaysVisibleParticle(ParticleTypes.BUBBLE_COLUMN_UP, pos.getX() + 0.5D + (random.nextDouble() - 0.5D) * 0.25D, pos.getY() + 0.925D + random.nextGaussian() * 0.01D, pos.getZ() + 0.5D + (random.nextDouble() - 0.5D) * 0.25D, 0.0D, 0.04D, 0.0D);
+				}
+
+				for (int i = 0; i < random.nextInt(2) + 2; i++)
+				{
+					if (random.nextFloat() < 0.11F)
+					{
+						level.addParticle(ParticleTypes.WHITE_SMOKE, true, pos.getX() + 0.5D + (random.nextDouble() - 0.5D) * 0.375D, pos.getY() + 0.875D + random.nextDouble() * 0.05D, pos.getZ() + 0.5D + (random.nextDouble() - 0.5D) * 0.375D, 0.0D, 0.0D, 0.0D);
+					}
 				}
 			}
-
-			if (random.nextInt(6) == 0)
+			else
 			{
-				level.addParticle(ParticleTypes.LAVA, pos.getX() + 0.5D, pos.getY() + 0.925D, pos.getZ() + 0.5D, random.nextFloat() / 2.0F, 5.0E-5D, random.nextFloat() / 2.0F);
+				for (int i = 0; i < random.nextInt(2) + 2; i++)
+				{
+					if (random.nextFloat() < 0.45F)
+					{
+						level.addAlwaysVisibleParticle(ParticleTypes.CAMPFIRE_COSY_SMOKE, true, pos.getX() + 0.5D + (random.nextDouble() - 0.5D) * 0.25D, pos.getY() + 0.875D + random.nextDouble() * 0.05D, pos.getZ() + 0.5D + (random.nextDouble() - 0.5D) * 0.25D, 0.0D, 0.07D, 0.0D);
+					}
+				}
+
+				if (random.nextInt(6) == 0)
+				{
+					level.addParticle(ParticleTypes.LAVA, pos.getX() + 0.5D, pos.getY() + 0.925D, pos.getZ() + 0.5D, random.nextFloat() / 2.0F, 5.0E-5D, random.nextFloat() / 2.0F);
+				}
 			}
 		}
 	}
@@ -194,6 +201,6 @@ public class GeyserBlock extends Block implements SimpleWaterloggedBlock
 
 	public static boolean isActive(BlockState state)
 	{
-		return !state.getValue(WATERLOGGED) && !state.getValue(POWERED) && !state.getValue(BLOCKED);
+		return !state.getValue(POWERED);
 	}
 }
