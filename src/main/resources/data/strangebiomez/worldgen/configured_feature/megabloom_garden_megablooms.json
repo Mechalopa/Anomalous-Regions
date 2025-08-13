@@ -2,14 +2,14 @@
   "type": "minecraft:random_selector",
   "config": {
     "default": {
-      "feature": "strangebiomez:common_megablooms",
+      "feature": "strangebiomez:common_megablooms_bees_005",
       "placement": []
     },
     "features": [
       {
         "chance": 0.075,
         "feature": {
-          "feature": "strangebiomez:allium_megabloom",
+          "feature": "strangebiomez:allium_megabloom_bees_005",
           "placement": []
         }
       }

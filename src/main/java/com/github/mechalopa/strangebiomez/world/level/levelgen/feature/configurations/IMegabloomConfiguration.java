@@ -5,6 +5,8 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 
 public interface IMegabloomConfiguration extends FeatureConfiguration
 {
+	public float beehiveProbability();
+
 	public BlockStateProvider petalProvider(boolean flag);
 
 	public int stemBaseHeight();

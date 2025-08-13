@@ -1,5 +1,8 @@
 package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom;
 
+import java.util.List;
+import java.util.Optional;
+
 import com.github.mechalopa.strangebiomez.util.ModTags;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.IMegabloomConfiguration;
 
@@ -9,8 +12,13 @@ import net.minecraft.core.Direction;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
+import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.LevelWriter;
 import net.minecraft.world.level.WorldGenLevel;
+import net.minecraft.world.level.block.BeehiveBlock;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.entity.BeehiveBlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.Feature;
 
@@ -27,13 +35,14 @@ public interface IMegabloomFeature
 		}
 		else
 		{
-			this.makePetals(level, random, pos, stemHeight, mutableblockpos, config);
+			this.makePetals(level, random, pos, config, stemHeight, mutableblockpos);
 			this.placeTrunk(level, random, pos, config, stemHeight, mutableblockpos);
+
 			return true;
 		}
 	}
 
-	public default void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, int stemHeight, MutableBlockPos mutablePos, IMegabloomConfiguration config)
+	public default void makePetals(LevelAccessor level, RandomSource random, BlockPos pos, IMegabloomConfiguration config, int stemHeight, MutableBlockPos mutablePos)
 	{
 		final int i = this.getPetalRadius();
 
@@ -65,6 +74,8 @@ public interface IMegabloomFeature
 
 	public default void placeTrunk(LevelAccessor level, RandomSource random, BlockPos pos, IMegabloomConfiguration config, int stemHeight, BlockPos.MutableBlockPos mutablePos)
 	{
+		boolean flag = random.nextFloat() < config.beehiveProbability();
+
 		for (int i = 0; i < stemHeight; i++)
 		{
 			mutablePos.set(pos).move(Direction.UP, i);
@@ -73,7 +84,49 @@ public interface IMegabloomFeature
 			{
 				this.setBlock(level, mutablePos, config.stemProvider().getState(random, pos));
 			}
+
+			if (flag && ((i == stemHeight - 2 && random.nextFloat() < 0.5F) || i >= stemHeight - 1))
+			{
+				for (Direction direction : Direction.Plane.HORIZONTAL.shuffledCopy(random))
+				{
+					BlockPos pos1 = mutablePos.immutable().relative(direction);
+
+					if (!level.getBlockState(pos1).isSolidRender(level, pos1))
+					{
+						this.setBlock(level, pos1, Blocks.BEE_NEST.defaultBlockState().setValue(BeehiveBlock.FACING, direction));
+						level.getBlockEntity(pos1, BlockEntityType.BEEHIVE).ifPresent(p -> {
+							for (int k = 0; k < 2 + random.nextInt(2); k++)
+							{
+								p.storeBee(BeehiveBlockEntity.Occupant.create(random.nextInt(599)));
+							}
+						});
+
+						flag = false;
+						break;
+					}
+				}
+			}
 		}
+	}
+
+	public static Optional<BlockPos> findSpreadableNeighbourPos(LevelReader level, RandomSource random, BlockPos pos, BlockState state)
+	{
+		return getSpreadableNeighbourPos(Direction.Plane.HORIZONTAL.shuffledCopy(random), level, pos, state);
+	}
+
+	private static Optional<BlockPos> getSpreadableNeighbourPos(List<Direction> list, LevelReader level, BlockPos pos, BlockState state)
+	{
+		for (Direction direction : list)
+		{
+			BlockPos pos1 = pos.relative(direction);
+
+			if (level.isEmptyBlock(pos1) && state.canSurvive(level, pos1))
+			{
+				return Optional.of(pos1);
+			}
+		}
+
+		return Optional.empty();
 	}
 
 	public void setBlock(LevelWriter level, BlockPos pos, BlockState state);
