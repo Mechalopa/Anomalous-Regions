@@ -1,8 +1,5 @@
 package com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom;
 
-import java.util.List;
-import java.util.Optional;
-
 import com.github.mechalopa.strangebiomez.util.ModTags;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.IMegabloomConfiguration;
 
@@ -12,7 +9,6 @@ import net.minecraft.core.Direction;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
-import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.LevelWriter;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.BeehiveBlock;
@@ -107,26 +103,6 @@ public interface IMegabloomFeature
 				}
 			}
 		}
-	}
-
-	public static Optional<BlockPos> findSpreadableNeighbourPos(LevelReader level, RandomSource random, BlockPos pos, BlockState state)
-	{
-		return getSpreadableNeighbourPos(Direction.Plane.HORIZONTAL.shuffledCopy(random), level, pos, state);
-	}
-
-	private static Optional<BlockPos> getSpreadableNeighbourPos(List<Direction> list, LevelReader level, BlockPos pos, BlockState state)
-	{
-		for (Direction direction : list)
-		{
-			BlockPos pos1 = pos.relative(direction);
-
-			if (level.isEmptyBlock(pos1) && state.canSurvive(level, pos1))
-			{
-				return Optional.of(pos1);
-			}
-		}
-
-		return Optional.empty();
 	}
 
 	public void setBlock(LevelWriter level, BlockPos pos, BlockState state);
