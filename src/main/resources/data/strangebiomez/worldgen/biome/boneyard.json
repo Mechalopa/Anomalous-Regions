@@ -22,7 +22,7 @@
       "replace_current_music": false,
       "sound": "minecraft:music.overworld.desert"
     },
-    "sky_color": 7254527,
+    "sky_color": 11568009,
     "water_color": 4159204,
     "water_fog_color": 329011
   },
@@ -41,7 +41,9 @@
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
-    [],
+    [
+      "strangebiomez:sandstone_columns_boneyard"
+    ],
     [],
     [
       "minecraft:ore_dirt",
@@ -72,7 +74,8 @@
       "minecraft:underwater_magma",
       "minecraft:disk_sand",
       "minecraft:disk_clay",
-      "minecraft:disk_gravel"
+      "minecraft:disk_gravel",
+      "strangebiomez:ore_gravel_boneyard"
     ],
     [],
     [
@@ -83,16 +86,17 @@
       "minecraft:glow_lichen",
       "minecraft:flower_default",
       "minecraft:patch_grass_badlands",
-      "minecraft:patch_dead_bush",
+      "strangebiomez:patch_twisting_dead_bush_boneyard",
+      "strangebiomez:patch_dead_bush_boneyard",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_badlands",
-      "minecraft:patch_pumpkin"
+      "minecraft:patch_pumpkin",
+      "strangebiomez:skull_pole_boneyard"
     ],
     [
       "minecraft:freeze_top_layer"
     ]
-  ],
   ],
   "has_precipitation": false,
   "spawn_costs": {},

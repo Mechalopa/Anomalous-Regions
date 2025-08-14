@@ -5,6 +5,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 
 import net.minecraft.util.ExtraCodecs;
 import net.minecraft.util.valueproviders.IntProvider;
+import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
@@ -14,12 +15,12 @@ public class ModSpikeConfiguration implements FeatureConfiguration
 	public static final Codec<ModSpikeConfiguration> CODEC = RecordCodecBuilder.create(p -> p.group(
 			BlockPredicate.CODEC.fieldOf("allowed_placement").forGetter(p1 -> p1.allowedPlacement),
             Codec.BOOL.fieldOf("allowed_underwater").orElse(false).forGetter(p1 -> p1.allowedUnderwater),
-			Codec.floatRange(0.0F, 1.0F).fieldOf("chance_of_taller_spike").forGetter(p1 -> p1.chanceOfTallerSpike),
+			Codec.floatRange(0.0F, 1.0F).fieldOf("chance_of_taller_spike").orElse(0.0F).forGetter(p1 -> p1.chanceOfTallerSpike),
             Codec.BOOL.fieldOf("check_sea_level").orElse(false).forGetter(p1 -> p1.checkSeaLevel),
 			IntProvider.codec(0, 32).fieldOf("height").forGetter(p1 -> p1.height),
 			Codec.intRange(0, 32).fieldOf("max_width").orElse(32).forGetter(p1 -> p1.maxWidth),
 			BlockStateProvider.CODEC.fieldOf("state_provider").forGetter(p1 -> p1.stateProvider),
-			IntProvider.codec(0, 64).fieldOf("taller_spike_additional_height").forGetter(p1 -> p1.tallerSpikeAdditionalHeight),
+			IntProvider.codec(1, 64).fieldOf("taller_spike_additional_height").orElse(UniformInt.of(1, 1)).forGetter(p1 -> p1.tallerSpikeAdditionalHeight),
 			BlockPredicate.CODEC.fieldOf("target").forGetter(p1 -> p1.target),
 			IntProvider.codec(0, 32).fieldOf("width_element_a").forGetter(p1 -> p1.widthElementA),
 			IntProvider.codec(0, 32).fieldOf("width_element_b").forGetter(p1 -> p1.widthElementB),
