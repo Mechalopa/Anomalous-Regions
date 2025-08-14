@@ -1,5 +1,8 @@
 {
   "values": {
+    "strangebiomez:boneyard": {
+      "villager_type": "minecraft:desert"
+    },
     "strangebiomez:eldritch_valley": {
       "villager_type": "minecraft:desert"
     },
@@ -13,7 +16,7 @@
       "villager_type": "minecraft:taiga"
     },
     "strangebiomez:volcanic_peaks": {
-      "villager_type": "minecraft:desert"
+      "villager_type": "minecraft:savanna"
     }
   }
 }

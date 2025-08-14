@@ -81,7 +81,7 @@ public interface IMegabloomFeature
 				this.setBlock(level, mutablePos, config.stemProvider().getState(random, pos));
 			}
 
-			if (flag && ((i == stemHeight - 2 && random.nextFloat() < 0.5F) || i >= stemHeight - 1))
+			if (flag && ((i == stemHeight - 2 && random.nextBoolean()) || i >= stemHeight - 1))
 			{
 				for (Direction direction : Direction.Plane.HORIZONTAL.shuffledCopy(random))
 				{

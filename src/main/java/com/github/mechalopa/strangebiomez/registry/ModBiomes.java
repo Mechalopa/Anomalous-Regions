@@ -9,6 +9,7 @@ import net.minecraft.world.level.biome.Biome;
 
 public class ModBiomes
 {
+	public static final ResourceKey<Biome> BONEYARD = createKey("boneyard");
 	public static final ResourceKey<Biome> ELDRITCH_VALLEY = createKey("eldritch_valley");
 	public static final ResourceKey<Biome> HAUNTED_WOODS = createKey("haunted_woods");
 	public static final ResourceKey<Biome> INSANE_PEAKS = createKey("insane_peaks");

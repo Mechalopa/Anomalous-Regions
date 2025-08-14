@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "strangebiomez:mystical_birch_sapling",
+    "strangebiomez:spooky_spruce_sapling",
+    "#strangebiomez:small_mushrooms",
+    "#strangebiomez:tall_mushrooms"
+  ]
+}
