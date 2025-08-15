@@ -16,6 +16,7 @@ import com.github.mechalopa.strangebiomez.world.level.block.ModLeavesBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.ModLichenBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.ModSaplingBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.SoulLycorisBlock;
+import com.github.mechalopa.strangebiomez.world.level.block.SpellflowerBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.TallGlowcapBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.TwistingDeadBushBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.grower.ModTreeGrower;
@@ -50,6 +51,7 @@ public class ModBlocks
 	public static final Supplier<Block> CURLY_GRASS = REGISTRY.register("curly_grass", () -> new CurlyGrassBlock());
 	public static final Supplier<Block> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> new ModDoublePlantBlock());
 	public static final Supplier<Block> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> new TwistingDeadBushBlock());
+	public static final Supplier<Block> SPELLFLOWER = REGISTRY.register("spellflower", () -> new SpellflowerBlock(MobEffects.REGENERATION, 8.0F));
 	public static final Supplier<Block> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new SoulLycorisBlock(MobEffects.INVISIBILITY, 8.0F));
 	public static final Supplier<Block> GRIM_IRIS = REGISTRY.register("grim_iris", () -> new GrimIrisBlock());
 	public static final Supplier<Block> RAINBOW_PETALS = REGISTRY.register("rainbow_petals", () -> new ModFlowerBedBlock());
@@ -63,6 +65,7 @@ public class ModBlocks
 	public static final Supplier<Block> STARING_LICHEN = REGISTRY.register("staring_lichen", () -> new ModLichenBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_PURPLE).sound(SoundType.ROOTS).lightLevel(ModLichenBlock.emission(7))));
 	public static final Supplier<Block> POTTED_MYSTICAL_BIRCH_SAPLING = REGISTRY.register("potted_mystical_birch_sapling", () -> new ModFlowerPotBlock(MYSTICAL_BIRCH_SAPLING.get()));
 	public static final Supplier<Block> POTTED_SPOOKY_SPRUCE_SAPLING = REGISTRY.register("potted_spooky_spruce_sapling", () -> new ModFlowerPotBlock(SPOOKY_SPRUCE_SAPLING.get()));
+	public static final Supplier<Block> POTTED_SPELLFLOWER = REGISTRY.register("potted_spellflower", () -> new ModFlowerPotBlock(SPELLFLOWER.get()));
 	public static final Supplier<Block> POTTED_SOUL_LYCORIS = REGISTRY.register("potted_soul_lycoris", () -> new ModFlowerPotBlock(SOUL_LYCORIS.get()));
 	public static final Supplier<Block> POTTED_LIME_GLOWCAP = REGISTRY.register("potted_lime_glowcap", () -> new ModFlowerPotBlock(LIME_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_SKYBLUE_GLOWCAP = REGISTRY.register("potted_skyblue_glowcap", () -> new ModFlowerPotBlock(SKYBLUE_GLOWCAP.get()));

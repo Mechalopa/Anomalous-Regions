@@ -30,6 +30,7 @@ public class ModItems
 	public static final Supplier<Item> CURLY_GRASS = REGISTRY.register("curly_grass", () -> new BlockItem(ModBlocks.CURLY_GRASS.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> new DoubleHighBlockItem(ModBlocks.TALL_CURLY_GRASS.get(), new Item.Properties()));
 	public static final Supplier<Item> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> new DoubleHighBlockItem(ModBlocks.TWISTING_DEAD_BUSH.get(), new Item.Properties()));
+	public static final Supplier<Item> SPELLFLOWER = REGISTRY.register("spellflower", () -> new BlockItem(ModBlocks.SPELLFLOWER.get(), new Item.Properties()));
 	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new BlockItem(ModBlocks.SOUL_LYCORIS.get(), new Item.Properties()));
 	public static final Supplier<Item> GRIM_IRIS = REGISTRY.register("grim_iris", () -> new DoubleHighBlockItem(ModBlocks.GRIM_IRIS.get(), new Item.Properties()));
 	public static final Supplier<Item> RAINBOW_PETALS = REGISTRY.register("rainbow_petals", () -> new BlockItem(ModBlocks.RAINBOW_PETALS.get(), new Item.Properties()));

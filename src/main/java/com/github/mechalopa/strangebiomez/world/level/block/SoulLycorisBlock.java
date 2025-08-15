@@ -37,8 +37,8 @@ public class SoulLycorisBlock extends ModFlowerBlock
 	{
 		VoxelShape voxelshape = this.getShape(state, level, pos, CollisionContext.empty());
 		Vec3 vec3 = voxelshape.bounds().getCenter();
-		double d0 = pos.getX() + vec3.x;
-		double d1 = pos.getZ() + vec3.z;
+		double d0 = pos.getX() + vec3.x();
+		double d1 = pos.getZ() + vec3.z();
 
 		for (int i = 0; i < 3; i++)
 		{

@@ -14,12 +14,12 @@ public class DaisyMegabloomFeature extends AbstractBicolorMegabloomFeature
 	public boolean isPetalPlaceable(int petalRadius, int stemHeight, int x, int y, int z)
 	{
 		final boolean flag = y == stemHeight && Math.abs(x) + Math.abs(z) <= 4;
-		final boolean flag1 = this.isAnotherPetalColor(petalRadius, stemHeight, x, y, z);
+		final boolean flag1 = this.isSecondaryPetalColor(petalRadius, stemHeight, x, y, z);
 		return flag || flag1;
 	}
 
 	@Override
-	public boolean isAnotherPetalColor(int petalRadius, int stemHeight, int x, int y, int z)
+	public boolean isSecondaryPetalColor(int petalRadius, int stemHeight, int x, int y, int z)
 	{
 		return y == stemHeight + 1 && x >= -1 && x <= 1 && z >= -1 && z <= 1;
 	}

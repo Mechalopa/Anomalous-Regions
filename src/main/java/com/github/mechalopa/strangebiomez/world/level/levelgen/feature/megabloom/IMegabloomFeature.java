@@ -54,7 +54,7 @@ public interface IMegabloomFeature
 
 						if (!level.getBlockState(mutablePos).isSolidRender(level, mutablePos))
 						{
-							BlockState blockstate = config.petalProvider(this.isAnotherPetalColor(i, stemHeight, k, j, l)).getState(random, pos);
+							BlockState blockstate = config.petalProvider(this.isSecondaryPetalColor(i, stemHeight, k, j, l)).getState(random, pos);
 							this.setBlock(level, mutablePos, blockstate);
 						}
 					}
@@ -63,7 +63,7 @@ public interface IMegabloomFeature
 		}
 	}
 
-	public default boolean isAnotherPetalColor(int petalRadius, int stemHeight, int x, int y, int z)
+	public default boolean isSecondaryPetalColor(int petalRadius, int stemHeight, int x, int y, int z)
 	{
 		return false;
 	}

@@ -1,0 +1,69 @@
+{
+  "replace": false,
+  "values": [
+    "#c:end_stones",
+    "#c:obsidians",
+    "#c:sands",
+    "#minecraft:azalea_grows_on",
+    "#minecraft:big_dripleaf_placeable",
+    "#minecraft:dead_bush_may_place_on",
+    "#minecraft:mushroom_grow_block",
+    "#minecraft:nylium",
+    {
+      "id": "#enderscape:dry_end_growth_plantable_on",
+      "required": false
+    },
+    {
+      "id": "#enderscape:overgrowth_blocks",
+      "required": false
+    },
+    {
+      "id": "#endergetic:chorus_plantable",
+      "required": false
+    },
+    {
+      "id": "#endergetic:end_plantable",
+      "required": false
+    },
+    {
+      "id": "#endergetic:poise_plantable",
+      "required": false
+    },
+    {
+      "id": "biomesoplenty:algal_end_stone",
+      "required": false
+    },
+    {
+      "id": "endreborn:end_moss",
+      "required": false
+    },
+    {
+      "id": "endreborn:end_moss_block",
+      "required": false
+    },
+    {
+      "id": "hibernalherbs:suspicious_end_stone",
+      "required": false
+    },
+    {
+      "id": "eldritch_end:hasturian_moss",
+      "required": false
+    },
+    {
+      "id": "eldritch_end:abysmal_fronds",
+      "required": false
+    },
+    {
+      "id": "eldritch_end:suspicious_fronds",
+      "required": false
+    },
+    {
+      "id": "eldritch_end:hasturian_dune_sand",
+      "required": false
+    },
+    {
+      "id": "eldritch_end:hasturian_sand",
+      "required": false
+    }
+  ]
+}
