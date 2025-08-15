@@ -9,7 +9,7 @@
   "creature_spawn_probability": 0.03,
   "downfall": 0.0,
   "effects": {
-    "fog_color": 12638463,
+    "fog_color": 9340554,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
@@ -22,9 +22,15 @@
       "replace_current_music": false,
       "sound": "minecraft:music.overworld.desert"
     },
-    "sky_color": 11568009,
-    "water_color": 4159204,
-    "water_fog_color": 329011
+    "particle": {
+      "options": {
+        "type": "minecraft:ash"
+      },
+      "probability": 0.00375
+    },
+    "sky_color": 12165026,
+    "water_color": 7768221,
+    "water_fog_color": 5597568
   },
   "features": [
     [],
@@ -84,14 +90,11 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:flower_default",
-      "minecraft:patch_grass_badlands",
+      "strangebiomez:dead_coral_boneyard",
       "strangebiomez:patch_twisting_dead_bush_boneyard",
       "strangebiomez:patch_dead_bush_boneyard",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "minecraft:patch_sugar_cane_badlands",
-      "minecraft:patch_pumpkin",
       "strangebiomez:skull_pole_boneyard"
     ],
     [
@@ -135,7 +138,7 @@
         "type": "minecraft:skeleton",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 100
+        "weight": 200
       },
       {
         "type": "minecraft:creeper",

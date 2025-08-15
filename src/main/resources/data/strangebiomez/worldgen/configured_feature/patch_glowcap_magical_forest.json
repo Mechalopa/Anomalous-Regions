@@ -165,8 +165,8 @@
                         "blocks": "minecraft:air"
                       },
                       {
-                        "type": "minecraft:matching_blocks",
-                        "blocks": "#strangebiomez:glowcap_placeable_world_gen",
+                        "type": "minecraft:matching_block_tag",
+                        "tag": "strangebiomez:glowcap_placeable_world_gen",
                         "offset": [
                           0,
                           -1,

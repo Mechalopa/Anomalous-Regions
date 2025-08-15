@@ -10,16 +10,7 @@
         },
         "target": {
           "predicate_type": "minecraft:tag_match",
-          "tag": "c:sands"
-        }
-      },
-      {
-        "state": {
-          "Name": "minecraft:gravel"
-        },
-        "target": {
-          "predicate_type": "minecraft:tag_match",
-          "tag": "c:sandstone/blocks"
+          "tag": "strangebiomez:boneyard_gravel_ore_replaceables"
         }
       }
     ]

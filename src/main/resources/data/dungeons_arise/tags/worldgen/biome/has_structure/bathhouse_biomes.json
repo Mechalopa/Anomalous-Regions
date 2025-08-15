@@ -1,8 +1,6 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:magical_forest",
-    "strangebiomez:megabloom_garden",
-    "strangebiomez:pumpkin_fields"
+    "strangebiomez:magical_forest"
   ]
 }

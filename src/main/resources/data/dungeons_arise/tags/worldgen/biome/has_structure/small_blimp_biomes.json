@@ -1,8 +1,6 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:boneyard",
-    "strangebiomez:megabloom_garden",
-    "strangebiomez:pumpkin_fields"
+    "strangebiomez:boneyard"
   ]
 }
