@@ -95,8 +95,9 @@
       "strangebiomez:patch_dead_bush_boneyard",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "strangebiomez:patch_bonepile",
-      "strangebiomez:skull_pole_boneyard"
+      "strangebiomez:patch_bone_pile",
+      "strangebiomez:skull_pole_boneyard",
+      "strangebiomez:patch_bone_pile_buried"
     ],
     [
       "minecraft:freeze_top_layer"
