@@ -11,8 +11,7 @@
               "Name": "strangebiomez:basaltic_fumarole",
               "Properties": {
                 "waterlogged": "false",
-                "powered": "false",
-                "blocked": "false"
+                "powered": "false"
               }
             }
           }
