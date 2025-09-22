@@ -56,20 +56,21 @@ public class ModClientEventBusSubscriber
 
 	public static int getMysticalBirchColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
-		return calculateColor(getter, pos, 5420751, 5611464);
+		return calculateColor(getter, pos, 5420751, 4623555, 8, 0.4F);
 	}
 
 	public static int getSpookySpruceColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
-		return calculateColor(getter, pos, 8814946, 7237710);
+		return calculateColor(getter, pos, 8814946, 6513734, 8, 0.4F);
 	}
 
 	@SuppressWarnings("deprecation")
-	public static int calculateColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos, int primaryColor, int secondaryColor)
+	public static int calculateColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos, int primaryColor, int secondaryColor, int scale, float f)
 	{
 		if (getter != null && pos != null)
 		{
-			return FastColor.ARGB32.lerp(RandomSource.create(Mth.getSeed(pos)).nextFloat(), primaryColor, secondaryColor);
+			double d0 = Math.abs(((((double)pos.getX() / (double)scale + (double)pos.getY() / (double)scale + (double)pos.getZ() / (double)scale) / 3.0D) % 1.0D + 1.0D) % 1.0D - 0.5D) * 2.0D;
+			return FastColor.ARGB32.lerp(Mth.clamp((float)d0 + RandomSource.create(Mth.getSeed(pos)).nextFloat() * f * 2 - f, 0.0F, 1.0F), primaryColor, secondaryColor);
 		}
 		else
 		{

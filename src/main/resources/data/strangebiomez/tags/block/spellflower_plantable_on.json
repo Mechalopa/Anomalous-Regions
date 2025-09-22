@@ -9,6 +9,19 @@
     "#minecraft:dead_bush_may_place_on",
     "#minecraft:mushroom_grow_block",
     "#minecraft:nylium",
+    "#strangebiomez:farmlands",
+    {
+      "id": "#forge:chorus_additionally_grows_on",
+      "required": false
+    },
+    {
+      "id": "#neoforge:chorus_additionally_grows_on",
+      "required": false
+    },
+    {
+      "id": "#c:chorus_additionally_grows_on",
+      "required": false
+    },
     {
       "id": "#enderscape:dry_end_growth_plantable_on",
       "required": false

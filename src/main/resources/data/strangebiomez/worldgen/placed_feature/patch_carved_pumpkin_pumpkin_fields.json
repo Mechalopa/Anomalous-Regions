@@ -6,6 +6,14 @@
       "chance": 3
     },
     {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 3,
+        "min_inclusive": 2
+      }
+    },
+    {
       "type": "minecraft:in_square"
     },
     {

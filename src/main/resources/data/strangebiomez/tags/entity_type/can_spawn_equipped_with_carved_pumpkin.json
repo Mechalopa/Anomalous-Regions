@@ -161,6 +161,26 @@
     {
       "id": "eidolon:zombie_brute",
       "required": false
+    },
+    {
+      "id": "windswept:chilled",
+      "required": false
+    },
+    {
+      "id": "mekanismadditions:baby_bogged",
+      "required": false
+    },
+    {
+      "id": "mekanismadditions:baby_skeleton",
+      "required": false
+    },
+    {
+      "id": "mekanismadditions:baby_stray",
+      "required": false
+    },
+    {
+      "id": "mekanismadditions:baby_wither_skeleton",
+      "required": false
     }
   ]
 }
