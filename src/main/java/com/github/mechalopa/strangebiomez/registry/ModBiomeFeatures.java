@@ -9,6 +9,7 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.LichenPat
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModColumnsFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModSpikeFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.PillarFeature;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.SingleCoralFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.SkullPoleFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.BicolorMegabloomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.DeadCoralConfiguration;
@@ -16,6 +17,7 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configura
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.LichenPatchConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModColumnsConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModSpikeConfiguration;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.SingleCoralConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.SkullPoleConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.UnicolorMegabloomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.megabloom.AlliumMegabloomFeature;
@@ -41,6 +43,7 @@ public class ModBiomeFeatures
 	public static final Supplier<Feature<ExtraMonsterRoomConfiguration>> EXTRA_MONSTER_ROOM = REGISTRY.register("extra_monster_room", () -> new ExtraMonsterRoomFeature(ExtraMonsterRoomConfiguration.CODEC));
 	public static final Supplier<Feature<LichenPatchConfiguration>> LICHEN_PATCH = REGISTRY.register("lichen_patch", () -> new LichenPatchFeature(LichenPatchConfiguration.CODEC));
 	public static final Supplier<Feature<SimpleBlockConfiguration>> PILLAR = REGISTRY.register("pillar", () -> new PillarFeature(SimpleBlockConfiguration.CODEC));
+	public static final Supplier<Feature<SingleCoralConfiguration>> SINGLE_CORAL = REGISTRY.register("single_coral", () -> new SingleCoralFeature(SingleCoralConfiguration.CODEC));
 	public static final Supplier<Feature<SkullPoleConfiguration>> SKULL_POLE = REGISTRY.register("skull_pole", () -> new SkullPoleFeature(SkullPoleConfiguration.CODEC));
 	public static final Supplier<Feature<ModSpikeConfiguration>> SPIKE = REGISTRY.register("spike", () -> new ModSpikeFeature(ModSpikeConfiguration.CODEC));
 	public static final Supplier<Feature<UnicolorMegabloomConfiguration>> ALLIUM_MEGABLOOM = REGISTRY.register("allium_megabloom", () -> new AlliumMegabloomFeature(UnicolorMegabloomConfiguration.CODEC));
