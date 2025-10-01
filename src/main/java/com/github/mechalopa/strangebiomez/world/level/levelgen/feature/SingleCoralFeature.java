@@ -44,7 +44,7 @@ public class SingleCoralFeature extends Feature<SingleCoralConfiguration>
 				{
 					BlockPos blockpos1 = blockpos.relative(direction);
 
-					if (random.nextFloat() < config.probabilityInEachDirection() && config.allowedPlacement().test(worldgenlevel, blockpos1))
+					if (config.allowedPlacement().test(worldgenlevel, blockpos1))
 					{
 						if (direction.getAxis().getPlane() == Direction.Plane.HORIZONTAL)
 						{
