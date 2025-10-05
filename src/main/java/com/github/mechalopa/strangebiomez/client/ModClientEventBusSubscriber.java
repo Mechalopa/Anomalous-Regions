@@ -88,57 +88,21 @@ public class ModClientEventBusSubscriber
 		{
 			if (getter != null && pos != null)
 			{
-				double d0 = 0.0D;
+				int facing = state.getValue(PinkPetalsBlock.FACING).get2DDataValue();
+				double x = pos.getX() + (((tintIndex == facing + 1) || (tintIndex == (facing > 2 ? 1 : facing + 2))) ? 0.25D : -0.25D);
+				double z = pos.getZ() + (((tintIndex == (facing < 1 ? 4 : facing)) || (tintIndex == facing + 1)) ? 0.25D : -0.25D);
+				int yRemainder = pos.getY() % 8;
 
-				if (pos.getY() % 2 == 0)
+				if (yRemainder < 0)
 				{
-					d0 = pos.getX();
-
-					switch (state.getValue(PinkPetalsBlock.FACING))
-					{
-					case SOUTH:
-						d0 += tintIndex == 1 ? 1.0D : ((tintIndex == 2 || tintIndex == 4) ? 0.5D : 0.0D);
-						break;
-					case WEST:
-						d0 += tintIndex == 2 ? 1.0D : ((tintIndex == 1 || tintIndex == 3) ? 0.5D : 0.0D);
-						break;
-					case EAST:
-						d0 += tintIndex == 4 ? 1.0D : ((tintIndex == 1 || tintIndex == 3) ? 0.5D : 0.0D);
-						break;
-					default:
-						d0 += tintIndex == 3 ? 1.0D : ((tintIndex == 2 || tintIndex == 4) ? 0.5D : 0.0D);
-						break;
-					}
-				}
-				else
-				{
-					d0 = -pos.getX();
-
-					switch (state.getValue(PinkPetalsBlock.FACING))
-					{
-					case SOUTH:
-						d0 += tintIndex == 4 ? 1.0D : ((tintIndex == 1 || tintIndex == 2) ? 0.5D : 0.0D);
-						break;
-					case WEST:
-						d0 += tintIndex == 1 ? 1.0D : ((tintIndex == 2 || tintIndex == 4) ? 0.5D : 0.0D);
-						break;
-					case EAST:
-						d0 += tintIndex == 3 ? 1.0D : ((tintIndex == 2 || tintIndex == 4) ? 0.5D : 0.0D);
-						break;
-					default:
-						d0 += tintIndex == 2 ? 1.0D : ((tintIndex == 1 || tintIndex == 2) ? 0.5D : 0.0D);
-						break;
-					}
+					yRemainder += 8;
 				}
 
-				float hue = (float)((d0 / 8.0D + pos.getZ() / 7.0D) / 2.0D);
-
-				if (pos.getY() % 4 >= 2)
-				{
-					hue *= -1.0F;
-				}
-
-		        return Color.getHSBColor(hue, 0.45F, 0.99F).getRGB();
+				float rad = (float)Math.PI * (yRemainder * 2 + 1) / 8.0F;
+				double xScale = Mth.sin(rad) * 10.0F;
+				double zScale = Mth.cos(rad) * 10.0F;
+				float hue = (float)((x / xScale / 2.0D + z / zScale / 2.0D) % 1.0D);
+				return Color.getHSBColor(hue, 0.45F, 0.99F).getRGB();
 			}
 			else
 			{
