@@ -1,6 +1,6 @@
 {
   "type": "strangebiomez:surface_fossil",
-  "biomes": "#strangebiomez:has_structure/surface_fossil_wide_spacing",
+  "biomes": "#strangebiomez:has_structure/forest_surface_fossil",
   "height": {
     "type": "minecraft:uniform",
     "max_inclusive": {

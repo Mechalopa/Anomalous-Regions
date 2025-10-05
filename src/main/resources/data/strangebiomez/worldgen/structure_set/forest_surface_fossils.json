@@ -3,11 +3,11 @@
     "type": "minecraft:random_spread",
     "salt": 14357921,
     "separation": 1,
-    "spacing": 5
+    "spacing": 4
   },
   "structures": [
     {
-      "structure": "strangebiomez:surface_fossil_wide_spacing",
+      "structure": "strangebiomez:forest_surface_fossil",
       "weight": 1
     }
   ]
