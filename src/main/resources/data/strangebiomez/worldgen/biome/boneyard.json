@@ -97,8 +97,7 @@
       "minecraft:red_mushroom_normal",
       "strangebiomez:patch_bone_pile",
       "strangebiomez:patch_bone_pile_underwater",
-      "strangebiomez:skull_pole_boneyard",
-      "strangebiomez:patch_bone_pile_buried"
+      "strangebiomez:skull_pole_boneyard"
     ],
     [
       "minecraft:freeze_top_layer"
