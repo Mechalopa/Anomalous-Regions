@@ -4,7 +4,6 @@ import java.util.function.Supplier;
 
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.DeadCoralFeature;
-import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ExtraMonsterRoomFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.LichenPatchFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModColumnsFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModSpikeFeature;
@@ -13,7 +12,6 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.SingleCor
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.SkullPoleFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.BicolorMegabloomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.DeadCoralConfiguration;
-import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ExtraMonsterRoomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.LichenPatchConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModColumnsConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModSpikeConfiguration;
@@ -40,7 +38,6 @@ public class ModBiomeFeatures
 
 	public static final Supplier<Feature<ModColumnsConfiguration>> COLUMNS = REGISTRY.register("columns", () -> new ModColumnsFeature(ModColumnsConfiguration.CODEC));
 	public static final Supplier<Feature<DeadCoralConfiguration>> DEAD_CORAL = REGISTRY.register("dead_coral", () -> new DeadCoralFeature(DeadCoralConfiguration.CODEC));
-	public static final Supplier<Feature<ExtraMonsterRoomConfiguration>> EXTRA_MONSTER_ROOM = REGISTRY.register("extra_monster_room", () -> new ExtraMonsterRoomFeature(ExtraMonsterRoomConfiguration.CODEC));
 	public static final Supplier<Feature<LichenPatchConfiguration>> LICHEN_PATCH = REGISTRY.register("lichen_patch", () -> new LichenPatchFeature(LichenPatchConfiguration.CODEC));
 	public static final Supplier<Feature<SimpleBlockConfiguration>> PILLAR = REGISTRY.register("pillar", () -> new PillarFeature(SimpleBlockConfiguration.CODEC));
 	public static final Supplier<Feature<SingleCoralConfiguration>> SINGLE_CORAL = REGISTRY.register("single_coral", () -> new SingleCoralFeature(SingleCoralConfiguration.CODEC));

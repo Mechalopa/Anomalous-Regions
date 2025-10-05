@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "strangebiomez:block/bone_pile_top",
-    "side": "strangebiomez:block/bone_pile_side"
-  }
-}

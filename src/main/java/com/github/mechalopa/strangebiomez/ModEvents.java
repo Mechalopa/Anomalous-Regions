@@ -4,7 +4,6 @@ import java.util.List;
 
 import com.github.mechalopa.strangebiomez.registry.ModItems;
 import com.github.mechalopa.strangebiomez.util.ModTags;
-import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ExtraMonsterRoomFeature;
 
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.util.RandomSource;
@@ -19,9 +18,7 @@ import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.BasicItemListing;
 import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
 import net.neoforged.neoforge.event.village.WandererTradesEvent;
-import net.neoforged.neoforge.registries.datamaps.DataMapsUpdatedEvent;
 
-@SuppressWarnings("removal")
 @EventBusSubscriber(modid = StrangeBiomez.MODID, bus = EventBusSubscriber.Bus.GAME)
 public class ModEvents
 {
@@ -57,11 +54,5 @@ public class ModEvents
 			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.SKYBLUE_GLOWCAP.get()), 12, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.PINK_GLOWCAP.get()), 12, 1, 0.05F));
 		}
-	}
-
-	@SubscribeEvent
-	public static void onDataMapsUpdated(DataMapsUpdatedEvent event)
-	{
-		ExtraMonsterRoomFeature.refreshMobList(event);
 	}
 }

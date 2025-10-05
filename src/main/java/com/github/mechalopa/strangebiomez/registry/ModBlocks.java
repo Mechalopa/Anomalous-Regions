@@ -15,7 +15,6 @@ import com.github.mechalopa.strangebiomez.world.level.block.ModFlowerPotBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.ModLeavesBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.ModLichenBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.ModSaplingBlock;
-import com.github.mechalopa.strangebiomez.world.level.block.PileBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.SoulLycorisBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.SpellflowerBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.TallGlowcapBlock;
@@ -31,7 +30,6 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
-import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -72,7 +70,6 @@ public class ModBlocks
 	public static final Supplier<Block> POTTED_LIME_GLOWCAP = REGISTRY.register("potted_lime_glowcap", () -> new ModFlowerPotBlock(LIME_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_SKYBLUE_GLOWCAP = REGISTRY.register("potted_skyblue_glowcap", () -> new ModFlowerPotBlock(SKYBLUE_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_PINK_GLOWCAP = REGISTRY.register("potted_pink_glowcap", () -> new ModFlowerPotBlock(PINK_GLOWCAP.get()));
-	public static final Supplier<Block> BONE_PILE = REGISTRY.register("bone_pile", () -> new PileBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND).instrument(NoteBlockInstrument.XYLOPHONE).strength(0.75F).sound(SoundType.BONE_BLOCK).isViewBlocking((state, getter, pos) -> state.getValue(PileBlock.LAYERS) >= 8).pushReaction(PushReaction.DESTROY)));
 	public static final Supplier<Block> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> new GeyserBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).forceSolidOn().strength(1.25F, 4.2F).lightLevel(p -> GeyserBlock.isActive(p) ? 1 : 0).sound(SoundType.BASALT).hasPostProcess((state, getter, pos) -> true)));
 
 	@SubscribeEvent

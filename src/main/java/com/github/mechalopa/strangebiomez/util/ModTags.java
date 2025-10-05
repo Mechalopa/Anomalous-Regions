@@ -35,11 +35,6 @@ public class ModTags
 		public static final TagKey<Biome> MOBS_SPAWN_EQUIPPED_WITH_CARVED_PUMPKIN = createBiomeTag("mobs_spawn_equipped_with_carved_pumpkin");
 	}
 
-//	public static final class EnchantmentTags
-//	{
-//		public static final TagKey<Enchantment> PREVENTS_SILVER_SPROUTS_INFESTED_EFFECTS = createEnchantmentTag("prevents_silver_sprouts_infested_effects");
-//	}
-
 	public static final class EntityTypeTags
 	{
 		public static final TagKey<EntityType<?>> CAN_SPAWN_EQUIPPED_WITH_CARVED_PUMPKIN = createEntityTypeTag("can_spawn_equipped_with_carved_pumpkin");
@@ -54,11 +49,6 @@ public class ModTags
 	{
 		return TagKey.create(Registries.BIOME, ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, name));
 	}
-
-//	private static TagKey<Enchantment> createEnchantmentTag(String name)
-//	{
-//		return TagKey.create(Registries.ENCHANTMENT, ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, name));
-//	}
 
 	private static TagKey<EntityType<?>> createEntityTypeTag(String name)
 	{

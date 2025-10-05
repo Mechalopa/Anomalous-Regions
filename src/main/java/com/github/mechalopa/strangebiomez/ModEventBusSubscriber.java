@@ -1,7 +1,6 @@
 package com.github.mechalopa.strangebiomez;
 
 import com.github.mechalopa.strangebiomez.registry.ModBiomes;
-import com.github.mechalopa.strangebiomez.registry.ModDataMaps;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.ModOverworldSurfaceRule;
 import com.terraformersmc.biolith.api.biome.BiomePlacement;
 import com.terraformersmc.biolith.api.surface.SurfaceGeneration;
@@ -12,7 +11,6 @@ import net.minecraft.world.level.biome.Climate;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
-import net.neoforged.neoforge.registries.datamaps.RegisterDataMapTypesEvent;
 
 @EventBusSubscriber(modid = StrangeBiomez.MODID, bus = EventBusSubscriber.Bus.MOD)
 public class ModEventBusSubscriber
@@ -42,12 +40,5 @@ public class ModEventBusSubscriber
 	public static void registerSurfaceRules()
 	{
 		SurfaceGeneration.addOverworldSurfaceRules(ResourceLocation.fromNamespaceAndPath(StrangeBiomez.MODID, "surface_rules"), ModOverworldSurfaceRule.rules());
-	}
-
-	@Deprecated(forRemoval = true)
-	@SubscribeEvent
-	public static void registerDataMaps(final RegisterDataMapTypesEvent event)
-	{
-		event.register(ModDataMaps.EXTRA_MONSTER_ROOM_MOBS);
 	}
 }
