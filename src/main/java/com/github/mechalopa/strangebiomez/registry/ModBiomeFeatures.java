@@ -5,6 +5,7 @@ import java.util.function.Supplier;
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.BuriedBoneFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.DeadCoralFeature;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.LayeringFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.LichenPatchFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModColumnsFeature;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.ModSpikeFeature;
@@ -14,6 +15,7 @@ import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.SkullPole
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.AllowedPlacementConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.BicolorMegabloomConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.DeadCoralConfiguration;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.LayeringFeatureConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.LichenPatchConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModColumnsConfiguration;
 import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.ModSpikeConfiguration;
@@ -40,6 +42,7 @@ public class ModBiomeFeatures
 	public static final Supplier<Feature<AllowedPlacementConfiguration>> BURIED_BONE = REGISTRY.register("buried_bone", () -> new BuriedBoneFeature(AllowedPlacementConfiguration.CODEC));
 	public static final Supplier<Feature<ModColumnsConfiguration>> COLUMNS = REGISTRY.register("columns", () -> new ModColumnsFeature(ModColumnsConfiguration.CODEC));
 	public static final Supplier<Feature<DeadCoralConfiguration>> DEAD_CORAL = REGISTRY.register("dead_coral", () -> new DeadCoralFeature(DeadCoralConfiguration.CODEC));
+	public static final Supplier<Feature<LayeringFeatureConfiguration>> LAYERING_FEATURE = REGISTRY.register("layering", () -> new LayeringFeature(LayeringFeatureConfiguration.CODEC));
 	public static final Supplier<Feature<LichenPatchConfiguration>> LICHEN_PATCH = REGISTRY.register("lichen_patch", () -> new LichenPatchFeature(LichenPatchConfiguration.CODEC));
 	public static final Supplier<Feature<SimpleBlockConfiguration>> PILLAR = REGISTRY.register("pillar", () -> new PillarFeature(SimpleBlockConfiguration.CODEC));
 	public static final Supplier<Feature<AllowedPlacementConfiguration>> SINGLE_CORAL = REGISTRY.register("single_coral", () -> new SingleCoralFeature(AllowedPlacementConfiguration.CODEC));

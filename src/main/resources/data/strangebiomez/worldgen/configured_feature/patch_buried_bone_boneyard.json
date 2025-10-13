@@ -1,40 +1,173 @@
 {
-  "type": "minecraft:random_patch",
+  "type": "strangebiomez:layering",
   "config": {
-    "feature": {
-      "feature": {
-        "type": "strangebiomez:buried_bone",
-        "config": {
-          "allowed_placement": {
-            "type": "minecraft:not",
-            "predicate": {
-              "type": "minecraft:matching_blocks",
-              "blocks": "minecraft:bone_block"
-            }
-          }
-        }
-      },
-      "placement": [
-        {
-          "type": "minecraft:block_predicate_filter",
-          "predicate": {
-            "type": "minecraft:any_of",
-            "predicates": [
-              {
-                "type": "minecraft:matching_blocks",
-                "blocks": "minecraft:air"
+    "features": [
+      {
+        "feature": {
+          "type": "minecraft:random_patch",
+          "config": {
+            "feature": {
+              "feature": {
+                "type": "strangebiomez:buried_bone",
+                "config": {
+                  "allowed_placement": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:bone_block"
+                    }
+                  }
+                }
               },
-              {
-                "type": "minecraft:matching_fluids",
-                "fluids": "minecraft:water"
-              }
-            ]
+              "placement": [
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:any_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:matching_blocks",
+                        "blocks": "minecraft:air"
+                      },
+                      {
+                        "type": "minecraft:matching_fluids",
+                        "fluids": "minecraft:water"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "tries": 32,
+            "xz_spread": 5,
+            "y_spread": 3
           }
-        }
-      ]
-    },
-    "tries": 32,
-    "xz_spread": 5,
-    "y_spread": 3
+        },
+        "placement": []
+      },
+      {
+        "feature": {
+          "type": "minecraft:random_patch",
+          "config": {
+            "feature": {
+              "feature": {
+                "type": "minecraft:simple_block",
+                "config": {
+                  "to_place": {
+                    "type": "minecraft:weighted_state_provider",
+                    "entries": [
+                      {
+                        "data": {
+                          "Name": "minecraft:bone_block",
+                          "Properties": {
+                            "axis": "x"
+                          }
+                        },
+                        "weight": 1
+                      },
+                      {
+                        "data": {
+                          "Name": "minecraft:bone_block",
+                          "Properties": {
+                            "axis": "y"
+                          }
+                        },
+                        "weight": 1
+                      },
+                      {
+                        "data": {
+                          "Name": "minecraft:bone_block",
+                          "Properties": {
+                            "axis": "z"
+                          }
+                        },
+                        "weight": 1
+                      }
+                    ]
+                  }
+                }
+              },
+              "placement": [
+                {
+                  "type": "minecraft:block_predicate_filter",
+                  "predicate": {
+                    "type": "minecraft:all_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:matching_block_tag",
+                        "tag": "strangebiomez:bone_block_replaceable_world_gen"
+                      },
+                      {
+                        "type": "minecraft:any_of",
+                        "predicates": [
+                          {
+                            "type": "minecraft:matching_block_tag",
+                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "offset": [
+                              -1,
+                              0,
+                              0
+                            ]
+                          },
+                          {
+                            "type": "minecraft:matching_block_tag",
+                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "offset": [
+                              1,
+                              0,
+                              0
+                            ]
+                          },
+                          {
+                            "type": "minecraft:matching_block_tag",
+                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "offset": [
+                              0,
+                              -1,
+                              0
+                            ]
+                          },
+                          {
+                            "type": "minecraft:matching_block_tag",
+                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "offset": [
+                              0,
+                              1,
+                              0
+                            ]
+                          },
+                          {
+                            "type": "minecraft:matching_block_tag",
+                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "offset": [
+                              0,
+                              0,
+                              -1
+                            ]
+                          },
+                          {
+                            "type": "minecraft:matching_block_tag",
+                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "offset": [
+                              0,
+                              0,
+                              1
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "tries": 24,
+            "xz_spread": 5,
+            "y_spread": 4
+          }
+        },
+        "placement": []
+      }
+    ]
   }
 }
