@@ -7,9 +7,11 @@ import com.github.mechalopa.strangebiomez.registry.ModItems;
 import com.github.mechalopa.strangebiomez.util.ModTags;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundSource;
+import net.minecraft.stats.Stats;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.EquipmentSlot;
@@ -17,6 +19,7 @@ import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.MobSpawnType;
 import net.minecraft.world.entity.npc.VillagerTrades.ItemListing;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.item.AdventureModePredicate;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -25,6 +28,7 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.pattern.BlockInWorld;
 import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -47,35 +51,43 @@ public class ModEvents
 		{
 			Player player = event.getEntity();
 
-			if (player instanceof ServerPlayer serverPlayer)
+			if (!(player instanceof ServerPlayer serverPlayer && !serverPlayer.gameMode.isSurvival() && !serverPlayer.gameMode.isCreative()))
 			{
-				if (!(serverPlayer.gameMode.isSurvival() || serverPlayer.gameMode.isCreative()))
+				ItemStack stack = event.getItemStack();
+
+				if (stack.is(Items.BONE))
 				{
-					return;
-				}
-			}
-
-			ItemStack stack = event.getItemStack();
-
-			if (stack.is(Items.BONE))
-			{
-				BlockPlaceContext context = new BlockPlaceContext(new UseOnContext(player, event.getHand(), new BlockHitResult(player.getLookAngle(), event.getFace(), event.getPos(), false)));
-
-				if (context.canPlace())
-				{
-					BlockPos pos = context.getClickedPos();
-					BlockState state = ModBlocks.BURIED_BONE.get().getStateForPlacement(context);
 					Level level = event.getLevel();
+					UseOnContext useOnContext = new UseOnContext(player, event.getHand(), new BlockHitResult(player.getLookAngle(), event.getFace(), event.getPos(), false));
 
-					if (state != null && state.canSurvive(level, pos) && level.isUnobstructed(state, pos, CollisionContext.of(player)) && level.mayInteract(player, pos) && !EventHooks.onBlockPlace(player, BlockSnapshot.create(level.dimension(), level, pos), event.getFace()))
+					if (!player.getAbilities().mayBuild)
 					{
-						level.setBlock(pos, state, 3);
-						SoundType soundtype = state.getSoundType(level, pos, player);
-						level.playSound(player, pos, state.getSoundType(level, pos, player).getPlaceSound(), SoundSource.BLOCKS, (soundtype.getVolume() + 1.0F) / 2.0F, soundtype.getPitch() * 0.8F);
-						level.gameEvent(GameEvent.BLOCK_PLACE, pos, GameEvent.Context.of(player, state));
-						stack.consume(1, player);
-						event.setCancellationResult(InteractionResult.SUCCESS);
-						event.setCanceled(true);
+						AdventureModePredicate adventureModePredicate = stack.get(DataComponents.CAN_PLACE_ON);
+
+						if (adventureModePredicate == null || !adventureModePredicate.test(new BlockInWorld(level, useOnContext.getClickedPos(), false)))
+						{
+							return;
+						}
+					}
+
+					BlockPlaceContext context = new BlockPlaceContext(useOnContext);
+
+					if (context.canPlace())
+					{
+						BlockPos pos = context.getClickedPos();
+						BlockState state = ModBlocks.BURIED_BONE.get().getStateForPlacement(context);
+
+						if (state != null && state.canSurvive(level, pos) && level.isUnobstructed(state, pos, CollisionContext.of(player)) && level.mayInteract(player, pos) && !EventHooks.onBlockPlace(player, BlockSnapshot.create(level.dimension(), level, pos), event.getFace()))
+						{
+							level.setBlock(pos, state, 3);
+							SoundType soundtype = state.getSoundType(level, pos, player);
+							level.playSound(player, pos, state.getSoundType(level, pos, player).getPlaceSound(), SoundSource.BLOCKS, (soundtype.getVolume() + 1.0F) / 2.0F, soundtype.getPitch() * 0.8F);
+							level.gameEvent(GameEvent.BLOCK_PLACE, pos, GameEvent.Context.of(player, state));
+							player.awardStat(Stats.ITEM_USED.get(stack.getItem()));
+							stack.consume(1, player);
+							event.setCancellationResult(InteractionResult.SUCCESS);
+							event.setCanceled(true);
+						}
 					}
 				}
 			}
