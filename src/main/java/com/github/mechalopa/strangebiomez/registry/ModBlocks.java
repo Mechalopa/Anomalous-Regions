@@ -3,6 +3,7 @@ package com.github.mechalopa.strangebiomez.registry;
 import java.util.function.Supplier;
 
 import com.github.mechalopa.strangebiomez.StrangeBiomez;
+import com.github.mechalopa.strangebiomez.world.level.block.BuriedBoneBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.CurlyGrassBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.GeyserBlock;
 import com.github.mechalopa.strangebiomez.world.level.block.GlowcapBlock;
@@ -30,6 +31,7 @@ import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -71,6 +73,7 @@ public class ModBlocks
 	public static final Supplier<Block> POTTED_SKYBLUE_GLOWCAP = REGISTRY.register("potted_skyblue_glowcap", () -> new ModFlowerPotBlock(SKYBLUE_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_PINK_GLOWCAP = REGISTRY.register("potted_pink_glowcap", () -> new ModFlowerPotBlock(PINK_GLOWCAP.get()));
 	public static final Supplier<Block> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> new GeyserBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).forceSolidOn().strength(1.25F, 4.2F).lightLevel(p -> GeyserBlock.isActive(p) ? 1 : 0).sound(SoundType.BASALT).hasPostProcess((state, getter, pos) -> true)));
+	public static final Supplier<Block> BURIED_BONE = REGISTRY.register("buried_bone", () -> new BuriedBoneBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND).noCollission().strength(0.1F).sound(SoundType.BONE_BLOCK).pushReaction(PushReaction.DESTROY)));
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)

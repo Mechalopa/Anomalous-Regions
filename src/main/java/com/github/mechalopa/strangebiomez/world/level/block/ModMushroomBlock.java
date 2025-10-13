@@ -28,7 +28,7 @@ public class ModMushroomBlock extends BushBlock
 	@Override
 	protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos)
 	{
-		return state.isSolidRender(level, pos);
+		return state.isSolidRender(level, pos) || super.mayPlaceOn(state, level, pos);
 	}
 
 //	@Override

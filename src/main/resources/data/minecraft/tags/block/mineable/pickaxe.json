@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:basaltic_fumarole"
+    "strangebiomez:basaltic_fumarole",
+    "strangebiomez:buried_bone"
   ]
 }
