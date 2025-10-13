@@ -1,6 +1,6 @@
 package com.github.mechalopa.strangebiomez.world.level.levelgen.feature;
 
-import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.SingleCoralConfiguration;
+import com.github.mechalopa.strangebiomez.world.level.levelgen.feature.configurations.AllowedPlacementConfiguration;
 import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
@@ -16,23 +16,22 @@ import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 
-public class SingleCoralFeature extends Feature<SingleCoralConfiguration>
+public class SingleCoralFeature extends Feature<AllowedPlacementConfiguration>
 {
-	public SingleCoralFeature(Codec<SingleCoralConfiguration> codec)
+	public SingleCoralFeature(Codec<AllowedPlacementConfiguration> codec)
 	{
 		super(codec);
 	}
 
 	@Override
-	public boolean place(FeaturePlaceContext<SingleCoralConfiguration> context)
+	public boolean place(FeaturePlaceContext<AllowedPlacementConfiguration> context)
 	{
-		SingleCoralConfiguration config = context.config();
+		AllowedPlacementConfiguration config = context.config();
 		BlockPos blockpos = context.origin();
 		WorldGenLevel worldgenlevel = context.level();
 		RandomSource random = context.random();
-        BlockState blockstate = worldgenlevel.getBlockState(blockpos);
 
-		if (random.nextFloat() >= config.probability() || !blockstate.is(Blocks.WATER))
+		if (random.nextFloat() >= config.probability() || !worldgenlevel.getBlockState(blockpos).is(Blocks.WATER))
 		{
 			return false;
 		}
@@ -49,14 +48,14 @@ public class SingleCoralFeature extends Feature<SingleCoralConfiguration>
 						if (direction.getAxis().getPlane() == Direction.Plane.HORIZONTAL)
 						{
 							BuiltInRegistries.BLOCK.getRandomElementOf(BlockTags.WALL_CORALS, random).map(Holder::value).ifPresent(p -> {
-								BlockState blockstate1 = p.defaultBlockState();
+								BlockState blockstate = p.defaultBlockState();
 
-								if (blockstate1.hasProperty(BaseCoralWallFanBlock.FACING))
+								if (blockstate.hasProperty(BaseCoralWallFanBlock.FACING))
 								{
-									blockstate1 = blockstate1.setValue(BaseCoralWallFanBlock.FACING, direction.getOpposite());
+									blockstate = blockstate.setValue(BaseCoralWallFanBlock.FACING, direction.getOpposite());
 								}
 
-								worldgenlevel.setBlock(blockpos, blockstate1, 2);
+								worldgenlevel.setBlock(blockpos, blockstate, 2);
 							});
 						}
 						else

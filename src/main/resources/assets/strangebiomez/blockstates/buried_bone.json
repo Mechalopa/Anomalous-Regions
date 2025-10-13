@@ -2,64 +2,116 @@
   "variants": {
     "facing=down": [
       {
-        "model": "strangebiomez:block/buried_bone",
+        "model": "strangebiomez:block/buried_bone_1",
         "x": 180
       },
       {
-        "model": "strangebiomez:block/buried_bone_mirrored",
+        "model": "strangebiomez:block/buried_bone_2",
+        "x": 180
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_1_mirrored",
+        "x": 180
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_2_mirrored",
         "x": 180
       }
     ],
     "facing=east": [
       {
-        "model": "strangebiomez:block/buried_bone",
+        "model": "strangebiomez:block/buried_bone_1",
         "x": 90,
         "y": 90
       },
       {
-        "model": "strangebiomez:block/buried_bone_mirrored",
+        "model": "strangebiomez:block/buried_bone_2",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_1_mirrored",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_2_mirrored",
         "x": 90,
         "y": 90
       }
     ],
     "facing=north": [
       {
-        "model": "strangebiomez:block/buried_bone",
+        "model": "strangebiomez:block/buried_bone_1",
         "x": 90
       },
       {
-        "model": "strangebiomez:block/buried_bone_mirrored",
+        "model": "strangebiomez:block/buried_bone_2",
+        "x": 90
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_1_mirrored",
+        "x": 90
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_2_mirrored",
         "x": 90
       }
     ],
     "facing=south": [
       {
-        "model": "strangebiomez:block/buried_bone",
+        "model": "strangebiomez:block/buried_bone_1",
         "x": 90,
         "y": 180
       },
       {
-        "model": "strangebiomez:block/buried_bone_mirrored",
+        "model": "strangebiomez:block/buried_bone_2",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_1_mirrored",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_2_mirrored",
         "x": 90,
         "y": 180
       }
     ],
     "facing=up": [
       {
-        "model": "strangebiomez:block/buried_bone"
+        "model": "strangebiomez:block/buried_bone_1"
       },
       {
-        "model": "strangebiomez:block/buried_bone_mirrored"
+        "model": "strangebiomez:block/buried_bone_2"
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_1_mirrored"
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_2_mirrored"
       }
     ],
     "facing=west": [
       {
-        "model": "strangebiomez:block/buried_bone",
+        "model": "strangebiomez:block/buried_bone_1",
         "x": 90,
         "y": 270
       },
       {
-        "model": "strangebiomez:block/buried_bone_mirrored",
+        "model": "strangebiomez:block/buried_bone_2",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_1_mirrored",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_2_mirrored",
         "x": 90,
         "y": 270
       }

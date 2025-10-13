@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "strangebiomez:block/buried_bone"
+    "cross": "strangebiomez:block/buried_bone_1"
   }
 }

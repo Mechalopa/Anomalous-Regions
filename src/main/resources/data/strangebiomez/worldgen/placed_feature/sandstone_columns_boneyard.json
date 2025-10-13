@@ -2,15 +2,11 @@
   "feature": "strangebiomez:sandstone_columns_boneyard",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 3
-    },
-    {
       "type": "minecraft:count",
       "count": {
         "type": "minecraft:uniform",
         "max_inclusive": 6,
-        "min_inclusive": 4
+        "min_inclusive": 3
       }
     },
     {
