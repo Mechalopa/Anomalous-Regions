@@ -1,57 +1,68 @@
 {
   "variants": {
-    "face=ceiling,facing=east": {
-      "model": "strangebiomez:block/buried_bone",
-      "x": 180,
-      "y": 270
-    },
-    "face=ceiling,facing=north": {
-      "model": "strangebiomez:block/buried_bone",
-      "x": 180,
-      "y": 180
-    },
-    "face=ceiling,facing=south": {
-      "model": "strangebiomez:block/buried_bone",
-      "x": 180
-    },
-    "face=ceiling,facing=west": {
-      "model": "strangebiomez:block/buried_bone",
-      "x": 180,
-      "y": 90
-    },
-    "face=floor,facing=east": {
-      "model": "strangebiomez:block/buried_bone",
-      "y": 90
-    },
-    "face=floor,facing=north": {
-      "model": "strangebiomez:block/buried_bone"
-    },
-    "face=floor,facing=south": {
-      "model": "strangebiomez:block/buried_bone",
-      "y": 180
-    },
-    "face=floor,facing=west": {
-      "model": "strangebiomez:block/buried_bone",
-      "y": 270
-    },
-    "face=wall,facing=east": {
-      "model": "strangebiomez:block/buried_bone",
-      "x": 90,
-      "y": 90
-    },
-    "face=wall,facing=north": {
-      "model": "strangebiomez:block/buried_bone",
-      "x": 90
-    },
-    "face=wall,facing=south": {
-      "model": "strangebiomez:block/buried_bone",
-      "x": 90,
-      "y": 180
-    },
-    "face=wall,facing=west": {
-      "model": "strangebiomez:block/buried_bone",
-      "x": 90,
-      "y": 270
-    }
+    "facing=down": [
+      {
+        "model": "strangebiomez:block/buried_bone",
+        "x": 180
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_mirrored",
+        "x": 180
+      }
+    ],
+    "facing=east": [
+      {
+        "model": "strangebiomez:block/buried_bone",
+        "x": 90,
+        "y": 90
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_mirrored",
+        "x": 90,
+        "y": 90
+      }
+    ],
+    "facing=north": [
+      {
+        "model": "strangebiomez:block/buried_bone",
+        "x": 90
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_mirrored",
+        "x": 90
+      }
+    ],
+    "facing=south": [
+      {
+        "model": "strangebiomez:block/buried_bone",
+        "x": 90,
+        "y": 180
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_mirrored",
+        "x": 90,
+        "y": 180
+      }
+    ],
+    "facing=up": [
+      {
+        "model": "strangebiomez:block/buried_bone"
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_mirrored"
+      }
+    ],
+    "facing=west": [
+      {
+        "model": "strangebiomez:block/buried_bone",
+        "x": 90,
+        "y": 270
+      },
+      {
+        "model": "strangebiomez:block/buried_bone_mirrored",
+        "x": 90,
+        "y": 270
+      }
+    ]
   }
 }
