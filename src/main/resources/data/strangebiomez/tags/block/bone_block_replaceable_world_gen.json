@@ -3,6 +3,10 @@
   "values": [
     "#c:sands",
     "#c:sandstone/blocks",
-    "#minecraft:base_stone_overworld"
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:gravel",
+    "minecraft:clay",
+    "minecraft:mud"
   ]
 }

@@ -102,7 +102,7 @@
                         "predicates": [
                           {
                             "type": "minecraft:matching_block_tag",
-                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "tag": "strangebiomez:bone_block_placeable_beside_world_gen",
                             "offset": [
                               -1,
                               0,
@@ -111,7 +111,7 @@
                           },
                           {
                             "type": "minecraft:matching_block_tag",
-                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "tag": "strangebiomez:bone_block_placeable_beside_world_gen",
                             "offset": [
                               1,
                               0,
@@ -120,7 +120,7 @@
                           },
                           {
                             "type": "minecraft:matching_block_tag",
-                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "tag": "strangebiomez:bone_block_placeable_beside_world_gen",
                             "offset": [
                               0,
                               -1,
@@ -129,7 +129,7 @@
                           },
                           {
                             "type": "minecraft:matching_block_tag",
-                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "tag": "strangebiomez:bone_block_placeable_beside_world_gen",
                             "offset": [
                               0,
                               1,
@@ -138,7 +138,7 @@
                           },
                           {
                             "type": "minecraft:matching_block_tag",
-                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "tag": "strangebiomez:bone_block_placeable_beside_world_gen",
                             "offset": [
                               0,
                               0,
@@ -147,7 +147,7 @@
                           },
                           {
                             "type": "minecraft:matching_block_tag",
-                            "tag": "strangebiomez:bone_block_placeable_adjacently_world_gen",
+                            "tag": "strangebiomez:bone_block_placeable_beside_world_gen",
                             "offset": [
                               0,
                               0,
