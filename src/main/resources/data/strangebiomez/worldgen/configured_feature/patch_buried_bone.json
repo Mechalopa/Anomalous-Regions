@@ -6,20 +6,21 @@
         "type": "strangebiomez:buried_bone",
         "config": {
           "allowed_placement": {
-            "type": "minecraft:not",
-            "predicate": {
-              "type": "minecraft:any_of",
-              "predicates": [
-                {
-                  "type": "minecraft:matching_blocks",
-                  "blocks": "minecraft:bone_block"
-                },
-                {
-                  "type": "minecraft:matching_block_tag",
-                  "tag": "minecraft:features_cannot_replace"
-                }
-              ]
-            }
+            "type": "minecraft:matching_blocks",
+            "blocks": [
+              "minecraft:dirt",
+              "minecraft:coarse_dirt",
+              "minecraft:gravel",
+              "minecraft:sand",
+              "minecraft:red_sand",
+              "minecraft:sandstone",
+              "minecraft:red_sandstone",
+              "minecraft:mud",
+              "minecraft:clay",
+              "minecraft:snow_block",
+              "minecraft:soul_sand",
+              "minecraft:soul_soil"
+            ]
           },
           "chance_of_bone_block": 0.4
         }

@@ -2,7 +2,6 @@ package com.github.mechalopa.strangebiomez.world.level.block;
 
 import javax.annotation.Nullable;
 
-import com.github.mechalopa.strangebiomez.util.ModTags;
 import com.mojang.serialization.MapCodec;
 
 import net.minecraft.core.BlockPos;
@@ -16,6 +15,8 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.DirectionalBlock;
+import net.minecraft.world.level.block.DirtPathBlock;
+import net.minecraft.world.level.block.FarmBlock;
 import net.minecraft.world.level.block.Mirror;
 import net.minecraft.world.level.block.PowderSnowBlock;
 import net.minecraft.world.level.block.Rotation;
@@ -128,7 +129,7 @@ public class BuriedBoneBlock extends DirectionalBlock implements SimpleWaterlogg
 	{
 		BlockPos blockpos = pos.relative(direction);
 		BlockState state = level.getBlockState(blockpos);
-		return state.is(ModTags.BlockTags.BURIED_BONE_MAY_PLACE_ON) && (state.getBlock() instanceof PowderSnowBlock || Block.canSupportCenter(level, blockpos, direction.getOpposite()));
+		return state.getBlock() instanceof PowderSnowBlock || ((state.getBlock() instanceof FarmBlock || state.getBlock() instanceof DirtPathBlock) && Block.canSupportCenter(level, blockpos, direction.getOpposite())) || state.isFaceSturdy(level, blockpos, direction.getOpposite());
 	}
 
 	@Override

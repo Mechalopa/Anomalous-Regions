@@ -1,0 +1,300 @@
+{
+  "type": "minecraft:random_patch",
+  "config": {
+    "feature": {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "config": {
+          "to_place": {
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "data": {
+                  "Name": "minecraft:bone_block",
+                  "Properties": {
+                    "axis": "x"
+                  }
+                },
+                "weight": 2
+              },
+              {
+                "data": {
+                  "Name": "minecraft:bone_block",
+                  "Properties": {
+                    "axis": "y"
+                  }
+                },
+                "weight": 3
+              },
+              {
+                "data": {
+                  "Name": "minecraft:bone_block",
+                  "Properties": {
+                    "axis": "z"
+                  }
+                },
+                "weight": 2
+              }
+            ]
+          }
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:dirt",
+                  "minecraft:coarse_dirt",
+                  "minecraft:gravel",
+                  "minecraft:sand",
+                  "minecraft:red_sand",
+                  "minecraft:sandstone",
+                  "minecraft:red_sandstone",
+                  "minecraft:mud",
+                  "minecraft:clay",
+                  "minecraft:snow_block",
+                  "minecraft:soul_sand",
+                  "minecraft:soul_soil"
+                ]
+              },
+              {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:all_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:matching_blocks",
+                        "blocks": [
+                          "minecraft:air",
+                          "minecraft:water"
+                        ],
+                        "offset": [
+                          0,
+                          -1,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:has_sturdy_face",
+                        "direction": "up",
+                        "offset": [
+                          0,
+                          1,
+                          0
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "minecraft:all_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:matching_blocks",
+                        "blocks": [
+                          "minecraft:air",
+                          "minecraft:water"
+                        ],
+                        "offset": [
+                          0,
+                          1,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:has_sturdy_face",
+                        "direction": "down",
+                        "offset": [
+                          0,
+                          -1,
+                          0
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:all_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          -1,
+                          0,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          1,
+                          0,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          0,
+                          0,
+                          -1
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "minecraft:all_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          -1,
+                          0,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          0,
+                          0,
+                          -1
+                        ]
+                      },
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "minecraft:all_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          -1,
+                          0,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          1,
+                          0,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          0,
+                          0,
+                          1
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "type": "minecraft:all_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          -1,
+                          0,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          1,
+                          0,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:solid",
+                        "offset": [
+                          0,
+                          0,
+                          -1
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:bone_block",
+                  "offset": [
+                    -1,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:bone_block",
+                  "offset": [
+                    1,
+                    0,
+                    0
+                  ]
+                }
+              },
+              {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:bone_block",
+                  "offset": [
+                    0,
+                    0,
+                    -1
+                  ]
+                }
+              },
+              {
+                "type": "minecraft:not",
+                "predicate": {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": "minecraft:bone_block",
+                  "offset": [
+                    0,
+                    0,
+                    1
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "tries": 20,
+    "xz_spread": 5,
+    "y_spread": 3
+  }
+}

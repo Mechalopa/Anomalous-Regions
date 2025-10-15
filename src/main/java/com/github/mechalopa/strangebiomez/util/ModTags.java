@@ -13,7 +13,6 @@ public class ModTags
 {
 	public static final class BlockTags
 	{
-		public static final TagKey<Block> BURIED_BONE_MAY_PLACE_ON = createBlockTag("buried_bone_may_place_on");
 		public static final TagKey<Block> GENERATABLE_DEAD_CORAL_BLOCKS = createBlockTag("generatable_dead_coral_blocks");
 		public static final TagKey<Block> GENERATABLE_DEAD_CORALS = createBlockTag("generatable_dead_corals");
 		public static final TagKey<Block> GENERATABLE_DEAD_WALL_CORALS = createBlockTag("generatable_dead_wall_corals");
