@@ -10,6 +10,8 @@
     "#minecraft:mushroom_grow_block",
     "#minecraft:nylium",
     "#strangebiomez:farmlands",
+    "minecraft:packed_ice",
+    "minecraft:blue_ice",
     {
       "id": "#forge:chorus_additionally_grows_on",
       "required": false
