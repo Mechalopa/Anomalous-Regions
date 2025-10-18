@@ -33,7 +33,6 @@ public class ModTags
 	public static final class BiomeTags
 	{
 		public static final TagKey<Biome> MOBS_SPAWN_EQUIPPED_WITH_CARVED_PUMPKIN = createBiomeTag("mobs_spawn_equipped_with_carved_pumpkin");
-		public static final TagKey<Biome> MORE_FREQUENT_SKELETON_TRAP_SPAWNS = createBiomeTag("more_frequent_skeleton_trap_spawns");
 	}
 
 	public static final class EntityTypeTags

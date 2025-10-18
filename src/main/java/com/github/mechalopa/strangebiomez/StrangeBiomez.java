@@ -2,6 +2,7 @@ package com.github.mechalopa.strangebiomez;
 
 import org.slf4j.Logger;
 
+import com.github.mechalopa.strangebiomez.registry.ModAttachmentTypes;
 import com.github.mechalopa.strangebiomez.registry.ModBiomeFeatures;
 import com.github.mechalopa.strangebiomez.registry.ModBlocks;
 import com.github.mechalopa.strangebiomez.registry.ModCreativeModeTabs;
@@ -30,6 +31,7 @@ public class StrangeBiomez
 		modContainer.registerConfig(ModConfig.Type.COMMON, ModConfigs.SERVER_CONFIG);
 		modContainer.registerExtensionPoint(IConfigScreenFactory.class, ConfigurationScreen::new);
 
+		ModAttachmentTypes.register(modEventBus);
 		ModBlocks.register(modEventBus);
 		ModBiomeFeatures.register(modEventBus);
 		ModCreativeModeTabs.register(modEventBus);
