@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8.6",
+  "package": "com.github.mechalopa.regionesanomalae.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BoneMealItemMixin",
+    "ShearsItemMixin",
+    "SkeletonHorseMixin",
+    "SurfaceSystemMixin",
+    "TemplateStructurePieceMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "refmap": "regionesanomalae.refmap.json"
+}
