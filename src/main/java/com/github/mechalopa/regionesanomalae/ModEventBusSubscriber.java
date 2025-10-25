@@ -12,7 +12,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 
-@EventBusSubscriber(modid = RegionesAnomalae.MODID, bus = EventBusSubscriber.Bus.MOD)
+@EventBusSubscriber(modid = RegionesAnomalae.MODID)
 public class ModEventBusSubscriber
 {
 	@SubscribeEvent

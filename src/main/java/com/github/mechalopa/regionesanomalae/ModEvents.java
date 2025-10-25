@@ -41,7 +41,7 @@ import net.neoforged.neoforge.event.entity.living.FinalizeSpawnEvent;
 import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent.RightClickBlock;
 import net.neoforged.neoforge.event.village.WandererTradesEvent;
 
-@EventBusSubscriber(modid = RegionesAnomalae.MODID, bus = EventBusSubscriber.Bus.GAME)
+@EventBusSubscriber(modid = RegionesAnomalae.MODID)
 public class ModEvents
 {
 	@SubscribeEvent
