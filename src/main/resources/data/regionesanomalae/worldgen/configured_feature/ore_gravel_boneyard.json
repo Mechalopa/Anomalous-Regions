@@ -10,7 +10,7 @@
         },
         "target": {
           "predicate_type": "minecraft:tag_match",
-          "tag": "strangebiomez:boneyard_gravel_ore_replaceables"
+          "tag": "regionesanomalae:boneyard_gravel_ore_replaceables"
         }
       }
     ]

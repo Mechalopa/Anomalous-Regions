@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "#strangebiomez:leaves",
-    "#strangebiomez:megabloom_petals",
-    "strangebiomez:rainbow_petals"
+    "#regionesanomalae:leaves",
+    "#regionesanomalae:megabloom_petals",
+    "regionesanomalae:rainbow_petals"
   ]
 }

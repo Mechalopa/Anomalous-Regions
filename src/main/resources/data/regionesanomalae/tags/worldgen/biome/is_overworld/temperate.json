@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "#strangebiomez:is_overworld/cave/temperate",
-    "#strangebiomez:is_overworld/ocean/temperate",
-    "#strangebiomez:is_overworld/surface/temperate"
+    "#regionesanomalae:is_overworld/cave/temperate",
+    "#regionesanomalae:is_overworld/ocean/temperate",
+    "#regionesanomalae:is_overworld/surface/temperate"
   ]
 }

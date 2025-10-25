@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:magical_forest",
-    "strangebiomez:megabloom_garden",
-    "strangebiomez:pumpkin_fields"
+    "regionesanomalae:magical_forest",
+    "regionesanomalae:megabloom_garden",
+    "regionesanomalae:pumpkin_fields"
   ]
 }

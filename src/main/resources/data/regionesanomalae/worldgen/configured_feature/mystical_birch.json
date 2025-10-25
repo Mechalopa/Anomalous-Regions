@@ -17,7 +17,7 @@
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "strangebiomez:mystical_birch_leaves",
+        "Name": "regionesanomalae:mystical_birch_leaves",
         "Properties": {
           "distance": "7",
           "persistent": "false",

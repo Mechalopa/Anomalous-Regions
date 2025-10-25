@@ -80,8 +80,8 @@
     ],
     [
       "minecraft:glow_lichen",
-      "strangebiomez:megabloom_garden_megablooms",
-      "strangebiomez:megabloom_garden_flowers",
+      "regionesanomalae:megabloom_garden_megablooms",
+      "regionesanomalae:megabloom_garden_flowers",
       "minecraft:patch_grass_plain",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",

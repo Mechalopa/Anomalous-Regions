@@ -1,6 +1,6 @@
 {
-  "type": "strangebiomez:surface_fossil",
-  "biomes": "#strangebiomez:has_structure/forest_surface_fossil",
+  "type": "regionesanomalae:surface_fossil",
+  "biomes": "#regionesanomalae:has_structure/forest_surface_fossil",
   "chance_of_skeleton_trap": 0.0,
   "height": {
     "type": "minecraft:uniform",

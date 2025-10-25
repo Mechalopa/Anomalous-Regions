@@ -2,7 +2,7 @@
   "multipart": [
     {
       "apply": {
-        "model": "strangebiomez:block/staring_lichen"
+        "model": "regionesanomalae:block/staring_lichen"
       },
       "when": {
         "north": "true"
@@ -10,7 +10,7 @@
     },
     {
       "apply": {
-        "model": "strangebiomez:block/staring_lichen"
+        "model": "regionesanomalae:block/staring_lichen"
       },
       "when": {
         "down": "false",
@@ -23,7 +23,7 @@
     },
     {
       "apply": {
-        "model": "strangebiomez:block/staring_lichen",
+        "model": "regionesanomalae:block/staring_lichen",
         "uvlock": true,
         "y": 90
       },
@@ -33,7 +33,7 @@
     },
     {
       "apply": {
-        "model": "strangebiomez:block/staring_lichen",
+        "model": "regionesanomalae:block/staring_lichen",
         "uvlock": true,
         "y": 90
       },
@@ -48,7 +48,7 @@
     },
     {
       "apply": {
-        "model": "strangebiomez:block/staring_lichen",
+        "model": "regionesanomalae:block/staring_lichen",
         "uvlock": true,
         "y": 180
       },
@@ -58,7 +58,7 @@
     },
     {
       "apply": {
-        "model": "strangebiomez:block/staring_lichen",
+        "model": "regionesanomalae:block/staring_lichen",
         "uvlock": true,
         "y": 180
       },
@@ -73,7 +73,7 @@
     },
     {
       "apply": {
-        "model": "strangebiomez:block/staring_lichen",
+        "model": "regionesanomalae:block/staring_lichen",
         "uvlock": true,
         "y": 270
       },
@@ -83,7 +83,7 @@
     },
     {
       "apply": {
-        "model": "strangebiomez:block/staring_lichen",
+        "model": "regionesanomalae:block/staring_lichen",
         "uvlock": true,
         "y": 270
       },
@@ -99,21 +99,21 @@
     {
       "apply": [
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 270
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 270,
           "y": 90
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 270,
           "y": 180
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 270,
           "y": 270
         }
@@ -125,21 +125,21 @@
     {
       "apply": [
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 270
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 270,
           "y": 90
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 270,
           "y": 180
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 270,
           "y": 270
         }
@@ -156,21 +156,21 @@
     {
       "apply": [
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 90
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 90,
           "y": 90
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 90,
           "y": 180
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 90,
           "y": 270
         }
@@ -182,21 +182,21 @@
     {
       "apply": [
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 90
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 90,
           "y": 90
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 90,
           "y": 180
         },
         {
-          "model": "strangebiomez:block/staring_lichen",
+          "model": "regionesanomalae:block/staring_lichen",
           "x": 90,
           "y": 270
         }

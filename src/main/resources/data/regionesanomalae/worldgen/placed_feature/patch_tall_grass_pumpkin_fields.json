@@ -1,5 +1,5 @@
 {
-  "feature": "strangebiomez:patch_tall_grass_pumpkin_fields",
+  "feature": "regionesanomalae:patch_tall_grass_pumpkin_fields",
   "placement": [
     {
       "type": "minecraft:noise_threshold_count",

@@ -1,5 +1,5 @@
 {
-  "feature": "strangebiomez:pumpkin_totem",
+  "feature": "regionesanomalae:pumpkin_totem",
   "placement": [
     {
       "type": "minecraft:rarity_filter",
@@ -27,7 +27,7 @@
         "predicates": [
           {
             "type": "minecraft:matching_block_tag",
-            "tag": "strangebiomez:totem_placeable_world_gen",
+            "tag": "regionesanomalae:totem_placeable_world_gen",
             "offset": [
               0,
               -1,

@@ -2,6 +2,6 @@
   "parent": "minecraft:block/flower_pot_cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "plant": "strangebiomez:block/mystical_birch_sapling"
+    "plant": "regionesanomalae:block/mystical_birch_sapling"
   }
 }

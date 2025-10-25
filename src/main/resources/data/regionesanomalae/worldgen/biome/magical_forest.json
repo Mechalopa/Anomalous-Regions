@@ -11,7 +11,7 @@
     "fog_color": 12638463,
     "foliage_color": 5693537,
     "grass_color": 5233023,
-    "grass_color_modifier": "strangebiomez:magical_forest",
+    "grass_color_modifier": "regionesanomalae:magical_forest",
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
@@ -82,19 +82,19 @@
     ],
     [
       "minecraft:glow_lichen",
-      "strangebiomez:stone_bricks_totem_magical_forest",
-      "strangebiomez:patch_large_fern_magical_forest",
-      "strangebiomez:magical_forest_vegetation",
-      "strangebiomez:magical_forest_flowers",
+      "regionesanomalae:stone_bricks_totem_magical_forest",
+      "regionesanomalae:patch_large_fern_magical_forest",
+      "regionesanomalae:magical_forest_vegetation",
+      "regionesanomalae:magical_forest_flowers",
       "minecraft:flower_default",
-      "strangebiomez:patch_spellflower_magical_forest",
-      "strangebiomez:patch_grass_magical_forest",
-      "strangebiomez:patch_waterlily_magical_forest",
+      "regionesanomalae:patch_spellflower_magical_forest",
+      "regionesanomalae:patch_grass_magical_forest",
+      "regionesanomalae:patch_waterlily_magical_forest",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "strangebiomez:patch_glowcap_magical_forest",
+      "regionesanomalae:patch_glowcap_magical_forest",
       "minecraft:patch_sugar_cane",
-      "strangebiomez:patch_carved_pumpkin_magical_forest"
+      "regionesanomalae:patch_carved_pumpkin_magical_forest"
     ],
     [
       "minecraft:freeze_top_layer"

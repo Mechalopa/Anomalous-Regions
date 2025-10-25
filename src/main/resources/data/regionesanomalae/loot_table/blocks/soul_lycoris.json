@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:soul_lycoris"
+          "name": "regionesanomalae:soul_lycoris"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/soul_lycoris"
+  "random_sequence": "regionesanomalae:blocks/soul_lycoris"
 }

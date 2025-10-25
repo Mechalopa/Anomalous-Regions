@@ -1,6 +1,6 @@
 {
   "type": "neoforge:add_features",
   "biomes": "#c:is_end",
-  "features": "strangebiomez:end_staring_lichen",
+  "features": "regionesanomalae:end_staring_lichen",
   "step": "vegetal_decoration"
 }

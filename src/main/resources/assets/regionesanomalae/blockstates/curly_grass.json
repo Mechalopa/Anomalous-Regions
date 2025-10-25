@@ -2,10 +2,10 @@
   "variants": {
     "": [
       {
-        "model": "strangebiomez:block/curly_grass"
+        "model": "regionesanomalae:block/curly_grass"
       },
       {
-        "model": "strangebiomez:block/curly_grass_mirrored"
+        "model": "regionesanomalae:block/curly_grass_mirrored"
       }
     ]
   }

@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:megabloom_stem"
+          "name": "regionesanomalae:megabloom_stem"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/megabloom_stem"
+  "random_sequence": "regionesanomalae:blocks/megabloom_stem"
 }

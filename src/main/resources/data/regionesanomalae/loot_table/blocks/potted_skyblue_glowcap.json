@@ -26,11 +26,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:skyblue_glowcap"
+          "name": "regionesanomalae:skyblue_glowcap"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/potted_skyblue_glowcap"
+  "random_sequence": "regionesanomalae:blocks/potted_skyblue_glowcap"
 }

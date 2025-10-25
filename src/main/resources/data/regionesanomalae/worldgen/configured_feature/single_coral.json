@@ -1,5 +1,5 @@
 {
-  "type": "strangebiomez:single_coral",
+  "type": "regionesanomalae:single_coral",
   "config": {
     "allowed_placement": {
       "type": "minecraft:any_of",

@@ -13,18 +13,18 @@
           "type": "minecraft:item",
           "conditions": [
             {
-              "block": "strangebiomez:grim_iris",
+              "block": "regionesanomalae:grim_iris",
               "condition": "minecraft:block_state_property",
               "properties": {
                 "half": "lower"
               }
             }
           ],
-          "name": "strangebiomez:grim_iris"
+          "name": "regionesanomalae:grim_iris"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/grim_iris"
+  "random_sequence": "regionesanomalae:blocks/grim_iris"
 }

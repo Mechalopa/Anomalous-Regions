@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "#strangebiomez:small_mushrooms",
-    "#strangebiomez:tall_mushrooms"
+    "#regionesanomalae:small_mushrooms",
+    "#regionesanomalae:tall_mushrooms"
   ]
 }

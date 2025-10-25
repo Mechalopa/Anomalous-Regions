@@ -26,11 +26,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:lime_glowcap"
+          "name": "regionesanomalae:lime_glowcap"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/potted_lime_glowcap"
+  "random_sequence": "regionesanomalae:blocks/potted_lime_glowcap"
 }

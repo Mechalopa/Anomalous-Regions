@@ -1,16 +1,16 @@
 {
-  "type": "strangebiomez:daisy_megabloom",
+  "type": "regionesanomalae:daisy_megabloom",
   "config": {
     "petal_provider_a": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "strangebiomez:white_megabloom_petal"
+        "Name": "regionesanomalae:white_megabloom_petal"
       }
     },
     "petal_provider_b": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "strangebiomez:yellow_megabloom_petal"
+        "Name": "regionesanomalae:yellow_megabloom_petal"
       }
     },
     "stem_base_height": 4,
@@ -18,7 +18,7 @@
     "stem_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "strangebiomez:megabloom_stem",
+        "Name": "regionesanomalae:megabloom_stem",
         "Properties": {
           "axis": "y"
         }

@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:basaltic_fumarole"
+          "name": "regionesanomalae:basaltic_fumarole"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/basaltic_fumarole"
+  "random_sequence": "regionesanomalae:blocks/basaltic_fumarole"
 }

@@ -5,7 +5,7 @@
       "bonus_rolls": 0.0,
       "conditions": [
         {
-          "block": "strangebiomez:tall_curly_grass",
+          "block": "regionesanomalae:tall_curly_grass",
           "condition": "minecraft:block_state_property",
           "properties": {
             "half": "lower"
@@ -16,7 +16,7 @@
           "offsetY": 1,
           "predicate": {
             "block": {
-              "blocks": "strangebiomez:tall_curly_grass",
+              "blocks": "regionesanomalae:tall_curly_grass",
               "state": {
                 "half": "upper"
               }
@@ -43,7 +43,7 @@
                   "function": "minecraft:set_count"
                 }
               ],
-              "name": "strangebiomez:curly_grass"
+              "name": "regionesanomalae:curly_grass"
             },
             {
               "type": "minecraft:item",
@@ -67,7 +67,7 @@
       "bonus_rolls": 0.0,
       "conditions": [
         {
-          "block": "strangebiomez:tall_curly_grass",
+          "block": "regionesanomalae:tall_curly_grass",
           "condition": "minecraft:block_state_property",
           "properties": {
             "half": "upper"
@@ -78,7 +78,7 @@
           "offsetY": -1,
           "predicate": {
             "block": {
-              "blocks": "strangebiomez:tall_curly_grass",
+              "blocks": "regionesanomalae:tall_curly_grass",
               "state": {
                 "half": "lower"
               }
@@ -105,7 +105,7 @@
                   "function": "minecraft:set_count"
                 }
               ],
-              "name": "strangebiomez:curly_grass"
+              "name": "regionesanomalae:curly_grass"
             },
             {
               "type": "minecraft:item",
@@ -126,5 +126,5 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/tall_curly_grass"
+  "random_sequence": "regionesanomalae:blocks/tall_curly_grass"
 }

@@ -1,5 +1,5 @@
 {
-  "type": "strangebiomez:columns",
+  "type": "regionesanomalae:columns",
   "config": {
     "cannot_place_on": [
       "minecraft:bedrock",

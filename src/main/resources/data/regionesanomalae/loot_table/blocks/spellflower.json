@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:spellflower"
+          "name": "regionesanomalae:spellflower"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/spellflower"
+  "random_sequence": "regionesanomalae:blocks/spellflower"
 }

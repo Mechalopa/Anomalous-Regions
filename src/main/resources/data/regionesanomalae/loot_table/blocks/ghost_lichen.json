@@ -17,7 +17,7 @@
               "add": true,
               "conditions": [
                 {
-                  "block": "strangebiomez:ghost_lichen",
+                  "block": "regionesanomalae:ghost_lichen",
                   "condition": "minecraft:block_state_property",
                   "properties": {
                     "down": "true"
@@ -31,7 +31,7 @@
               "add": true,
               "conditions": [
                 {
-                  "block": "strangebiomez:ghost_lichen",
+                  "block": "regionesanomalae:ghost_lichen",
                   "condition": "minecraft:block_state_property",
                   "properties": {
                     "up": "true"
@@ -45,7 +45,7 @@
               "add": true,
               "conditions": [
                 {
-                  "block": "strangebiomez:ghost_lichen",
+                  "block": "regionesanomalae:ghost_lichen",
                   "condition": "minecraft:block_state_property",
                   "properties": {
                     "north": "true"
@@ -59,7 +59,7 @@
               "add": true,
               "conditions": [
                 {
-                  "block": "strangebiomez:ghost_lichen",
+                  "block": "regionesanomalae:ghost_lichen",
                   "condition": "minecraft:block_state_property",
                   "properties": {
                     "south": "true"
@@ -73,7 +73,7 @@
               "add": true,
               "conditions": [
                 {
-                  "block": "strangebiomez:ghost_lichen",
+                  "block": "regionesanomalae:ghost_lichen",
                   "condition": "minecraft:block_state_property",
                   "properties": {
                     "west": "true"
@@ -87,7 +87,7 @@
               "add": true,
               "conditions": [
                 {
-                  "block": "strangebiomez:ghost_lichen",
+                  "block": "regionesanomalae:ghost_lichen",
                   "condition": "minecraft:block_state_property",
                   "properties": {
                     "east": "true"
@@ -106,11 +106,11 @@
               "function": "minecraft:explosion_decay"
             }
           ],
-          "name": "strangebiomez:ghost_lichen"
+          "name": "regionesanomalae:ghost_lichen"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/ghost_lichen"
+  "random_sequence": "regionesanomalae:blocks/ghost_lichen"
 }

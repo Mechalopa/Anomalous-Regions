@@ -1,7 +1,7 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": "strangebiomez:magical_forest_oak",
+    "default": "regionesanomalae:magical_forest_oak",
     "features": [
       {
         "chance": 0.025,
@@ -19,11 +19,11 @@
       },
       {
         "chance": 0.15,
-        "feature": "strangebiomez:mystical_birch_bees_0002"
+        "feature": "regionesanomalae:mystical_birch_bees_0002"
       },
       {
         "chance": 0.5,
-        "feature": "strangebiomez:magical_forest_fancy_oak"
+        "feature": "regionesanomalae:magical_forest_fancy_oak"
       }
     ]
   }

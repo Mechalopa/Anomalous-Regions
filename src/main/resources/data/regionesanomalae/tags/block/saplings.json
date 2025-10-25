@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:mystical_birch_sapling",
-    "strangebiomez:spooky_spruce_sapling"
+    "regionesanomalae:mystical_birch_sapling",
+    "regionesanomalae:spooky_spruce_sapling"
   ]
 }

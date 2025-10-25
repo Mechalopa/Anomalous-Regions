@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:red_megabloom_petal"
+          "name": "regionesanomalae:red_megabloom_petal"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/red_megabloom_petal"
+  "random_sequence": "regionesanomalae:blocks/red_megabloom_petal"
 }

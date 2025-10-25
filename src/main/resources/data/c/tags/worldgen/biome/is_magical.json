@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:eldritch_valley",
-    "strangebiomez:insane_peaks",
-    "strangebiomez:magical_forest"
+    "regionesanomalae:eldritch_valley",
+    "regionesanomalae:insane_peaks",
+    "regionesanomalae:magical_forest"
   ]
 }

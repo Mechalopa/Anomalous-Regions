@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "strangebiomez:block/soul_lycoris"
+    "layer0": "regionesanomalae:block/soul_lycoris"
   }
 }

@@ -1,9 +1,9 @@
 {
-  "parent": "strangebiomez:block/geyser",
+  "parent": "regionesanomalae:block/geyser",
   "textures": {
     "bottom": "minecraft:block/basalt_top",
     "lower_side": "minecraft:block/basalt_side",
-    "top": "strangebiomez:block/basaltic_fumarole_top",
-    "upper_side": "strangebiomez:block/basaltic_fumarole_side"
+    "top": "regionesanomalae:block/basaltic_fumarole_top",
+    "upper_side": "regionesanomalae:block/basaltic_fumarole_side"
   }
 }

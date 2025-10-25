@@ -1,5 +1,5 @@
 {
-  "feature": "strangebiomez:fancy_oak_cobwebs",
+  "feature": "regionesanomalae:fancy_oak_cobwebs",
   "placement": [
     {
       "type": "minecraft:block_predicate_filter",

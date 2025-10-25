@@ -1,9 +1,9 @@
 {
   "values": {
-    "#strangebiomez:megabloom_stems": {
+    "#regionesanomalae:megabloom_stems": {
       "burn_time": 300
     },
-    "strangebiomez:twisting_dead_bush": {
+    "regionesanomalae:twisting_dead_bush": {
       "burn_time": 200
     }
   }

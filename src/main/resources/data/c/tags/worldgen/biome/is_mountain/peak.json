@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:insane_peaks",
-    "strangebiomez:volcanic_peaks"
+    "regionesanomalae:insane_peaks",
+    "regionesanomalae:volcanic_peaks"
   ]
 }

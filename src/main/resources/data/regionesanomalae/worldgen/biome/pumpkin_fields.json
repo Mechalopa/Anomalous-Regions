@@ -35,7 +35,7 @@
     ],
     [
       "minecraft:amethyst_geode",
-      "strangebiomez:pumpkin_fields_rock"
+      "regionesanomalae:pumpkin_fields_rock"
     ],
     [
       "minecraft:monster_room",
@@ -81,18 +81,18 @@
     ],
     [
       "minecraft:glow_lichen",
-      "strangebiomez:patch_tall_grass_pumpkin_fields",
-      "strangebiomez:trees_pumpkin_fields",
-      "strangebiomez:pumpkin_fields_flowers",
-      "strangebiomez:patch_grass_pumpkin_fields",
-      "strangebiomez:patch_twisting_dead_bush",
-      "strangebiomez:patch_dead_bush_pumpkin_fields",
+      "regionesanomalae:patch_tall_grass_pumpkin_fields",
+      "regionesanomalae:trees_pumpkin_fields",
+      "regionesanomalae:pumpkin_fields_flowers",
+      "regionesanomalae:patch_grass_pumpkin_fields",
+      "regionesanomalae:patch_twisting_dead_bush",
+      "regionesanomalae:patch_dead_bush_pumpkin_fields",
       "minecraft:brown_mushroom_taiga",
       "minecraft:red_mushroom_taiga",
       "minecraft:patch_sugar_cane",
-      "strangebiomez:patch_carved_pumpkin_pumpkin_fields",
-      "strangebiomez:patch_berry_pumpkin_fields",
-      "strangebiomez:pumpkin_totem"
+      "regionesanomalae:patch_carved_pumpkin_pumpkin_fields",
+      "regionesanomalae:patch_berry_pumpkin_fields",
+      "regionesanomalae:pumpkin_totem"
     ],
     [
       "minecraft:freeze_top_layer"

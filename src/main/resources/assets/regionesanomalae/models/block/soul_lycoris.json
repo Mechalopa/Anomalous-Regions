@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "strangebiomez:block/soul_lycoris"
+    "cross": "regionesanomalae:block/soul_lycoris"
   }
 }

@@ -7,15 +7,15 @@
     },
     [
       {
-        "tag": "strangebiomez:megabloom_petals"
+        "tag": "regionesanomalae:megabloom_petals"
       },
       {
-        "item": "strangebiomez:mystical_birch_leaves"
+        "item": "regionesanomalae:mystical_birch_leaves"
       }
     ],
     [
       {
-        "tag": "strangebiomez:mushrooms"
+        "tag": "regionesanomalae:mushrooms"
       },
       {
         "item": "minecraft:sea_pickle"
@@ -27,6 +27,6 @@
   ],
   "result": {
     "count": 4,
-    "id": "strangebiomez:megablooming_fertilizer"
+    "id": "regionesanomalae:megablooming_fertilizer"
   }
 }

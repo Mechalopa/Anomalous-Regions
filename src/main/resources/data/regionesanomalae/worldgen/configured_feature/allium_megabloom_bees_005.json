@@ -1,11 +1,11 @@
 {
-  "type": "strangebiomez:allium_megabloom",
+  "type": "regionesanomalae:allium_megabloom",
   "config": {
     "beehive_probability": 0.05,
     "petal_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "strangebiomez:magenta_megabloom_petal"
+        "Name": "regionesanomalae:magenta_megabloom_petal"
       }
     },
     "stem_base_height": 4,
@@ -13,7 +13,7 @@
     "stem_provider": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "strangebiomez:megabloom_stem",
+        "Name": "regionesanomalae:megabloom_stem",
         "Properties": {
           "axis": "y"
         }

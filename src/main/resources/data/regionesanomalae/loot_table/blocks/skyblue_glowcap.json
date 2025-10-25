@@ -35,7 +35,7 @@
                   ]
                 }
               ],
-              "name": "strangebiomez:skyblue_glowcap"
+              "name": "regionesanomalae:skyblue_glowcap"
             },
             {
               "type": "minecraft:alternatives",
@@ -72,5 +72,5 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/skyblue_glowcap"
+  "random_sequence": "regionesanomalae:blocks/skyblue_glowcap"
 }

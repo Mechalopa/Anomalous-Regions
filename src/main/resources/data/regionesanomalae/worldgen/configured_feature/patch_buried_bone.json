@@ -3,7 +3,7 @@
   "config": {
     "feature": {
       "feature": {
-        "type": "strangebiomez:buried_bone",
+        "type": "regionesanomalae:buried_bone",
         "config": {
           "allowed_placement": {
             "type": "minecraft:matching_blocks",

@@ -1,13 +1,13 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:boneyard",
-    "strangebiomez:eldritch_valley",
-    "strangebiomez:haunted_woods",
-    "strangebiomez:insane_peaks",
-    "strangebiomez:magical_forest",
-    "strangebiomez:megabloom_garden",
-    "strangebiomez:pumpkin_fields",
-    "strangebiomez:volcanic_peaks"
+    "regionesanomalae:boneyard",
+    "regionesanomalae:eldritch_valley",
+    "regionesanomalae:haunted_woods",
+    "regionesanomalae:insane_peaks",
+    "regionesanomalae:magical_forest",
+    "regionesanomalae:megabloom_garden",
+    "regionesanomalae:pumpkin_fields",
+    "regionesanomalae:volcanic_peaks"
   ]
 }

@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:lime_glowcap",
-    "strangebiomez:skyblue_glowcap",
-    "strangebiomez:pink_glowcap"
+    "regionesanomalae:lime_glowcap",
+    "regionesanomalae:skyblue_glowcap",
+    "regionesanomalae:pink_glowcap"
   ]
 }

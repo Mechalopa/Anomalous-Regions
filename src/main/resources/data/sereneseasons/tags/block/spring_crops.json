@@ -1,9 +1,9 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:mystical_birch_sapling",
-    "strangebiomez:spooky_spruce_sapling",
-    "#strangebiomez:small_mushrooms",
-    "#strangebiomez:tall_mushrooms"
+    "regionesanomalae:mystical_birch_sapling",
+    "regionesanomalae:spooky_spruce_sapling",
+    "#regionesanomalae:small_mushrooms",
+    "#regionesanomalae:tall_mushrooms"
   ]
 }

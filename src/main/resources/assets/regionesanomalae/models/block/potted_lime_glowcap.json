@@ -1,7 +1,7 @@
 {
-  "parent": "strangebiomez:block/flower_pot_translucent_cross",
+  "parent": "regionesanomalae:block/flower_pot_translucent_cross",
   "render_type": "minecraft:translucent",
   "textures": {
-    "plant": "strangebiomez:block/lime_glowcap"
+    "plant": "regionesanomalae:block/lime_glowcap"
   }
 }

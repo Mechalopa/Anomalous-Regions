@@ -1,21 +1,21 @@
 {
   "values": {
-    "strangebiomez:boneyard": {
+    "regionesanomalae:boneyard": {
       "villager_type": "minecraft:desert"
     },
-    "strangebiomez:eldritch_valley": {
+    "regionesanomalae:eldritch_valley": {
       "villager_type": "minecraft:desert"
     },
-    "strangebiomez:haunted_woods": {
+    "regionesanomalae:haunted_woods": {
       "villager_type": "minecraft:taiga"
     },
-    "strangebiomez:insane_peaks": {
+    "regionesanomalae:insane_peaks": {
       "villager_type": "minecraft:snow"
     },
-    "strangebiomez:pumpkin_fields": {
+    "regionesanomalae:pumpkin_fields": {
       "villager_type": "minecraft:taiga"
     },
-    "strangebiomez:volcanic_peaks": {
+    "regionesanomalae:volcanic_peaks": {
       "villager_type": "minecraft:savanna"
     }
   }

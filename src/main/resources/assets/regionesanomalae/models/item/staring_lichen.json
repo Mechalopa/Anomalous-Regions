@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "strangebiomez:block/staring_lichen"
+    "layer0": "regionesanomalae:block/staring_lichen"
   }
 }

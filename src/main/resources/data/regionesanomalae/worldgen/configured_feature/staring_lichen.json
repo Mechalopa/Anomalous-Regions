@@ -1,7 +1,7 @@
 {
   "type": "minecraft:multiface_growth",
   "config": {
-    "block": "strangebiomez:staring_lichen",
+    "block": "regionesanomalae:staring_lichen",
     "can_be_placed_on": [
       "minecraft:terracotta",
       "minecraft:white_terracotta",

@@ -1,5 +1,5 @@
 {
-  "type": "strangebiomez:skull_pole",
+  "type": "regionesanomalae:skull_pole",
   "config": {
     "chance_of_skull": 0.3,
     "fence": {

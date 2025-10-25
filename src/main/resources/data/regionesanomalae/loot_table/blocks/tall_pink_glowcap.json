@@ -5,7 +5,7 @@
       "bonus_rolls": 0.0,
       "conditions": [
         {
-          "block": "strangebiomez:tall_pink_glowcap",
+          "block": "regionesanomalae:tall_pink_glowcap",
           "condition": "minecraft:block_state_property",
           "properties": {
             "half": "lower"
@@ -16,7 +16,7 @@
           "offsetY": 1,
           "predicate": {
             "block": {
-              "blocks": "strangebiomez:tall_pink_glowcap",
+              "blocks": "regionesanomalae:tall_pink_glowcap",
               "state": {
                 "half": "upper"
               }
@@ -63,7 +63,7 @@
                   "function": "minecraft:set_count"
                 }
               ],
-              "name": "strangebiomez:tall_pink_glowcap"
+              "name": "regionesanomalae:tall_pink_glowcap"
             },
             {
               "type": "minecraft:alternatives",
@@ -110,7 +110,7 @@
       "bonus_rolls": 0.0,
       "conditions": [
         {
-          "block": "strangebiomez:tall_pink_glowcap",
+          "block": "regionesanomalae:tall_pink_glowcap",
           "condition": "minecraft:block_state_property",
           "properties": {
             "half": "upper"
@@ -121,7 +121,7 @@
           "offsetY": -1,
           "predicate": {
             "block": {
-              "blocks": "strangebiomez:tall_pink_glowcap",
+              "blocks": "regionesanomalae:tall_pink_glowcap",
               "state": {
                 "half": "lower"
               }
@@ -168,7 +168,7 @@
                   "function": "minecraft:set_count"
                 }
               ],
-              "name": "strangebiomez:tall_pink_glowcap"
+              "name": "regionesanomalae:tall_pink_glowcap"
             },
             {
               "type": "minecraft:alternatives",
@@ -212,5 +212,5 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/tall_pink_glowcap"
+  "random_sequence": "regionesanomalae:blocks/tall_pink_glowcap"
 }

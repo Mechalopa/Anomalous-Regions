@@ -1,12 +1,12 @@
 {
-  "feature": "strangebiomez:mystical_birch_bees_0002",
+  "feature": "regionesanomalae:mystical_birch_bees_0002",
   "placement": [
     {
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "type": "minecraft:would_survive",
         "state": {
-          "Name": "strangebiomez:mystical_birch_sapling",
+          "Name": "regionesanomalae:mystical_birch_sapling",
           "Properties": {
             "stage": "0"
           }

@@ -1,12 +1,12 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:eldritch_valley",
-    "strangebiomez:haunted_woods",
-    "strangebiomez:insane_peaks",
-    "strangebiomez:megabloom_garden",
-    "strangebiomez:pumpkin_fields",
-    "strangebiomez:spiky_reefs",
-    "strangebiomez:volcanic_peaks"
+    "regionesanomalae:eldritch_valley",
+    "regionesanomalae:haunted_woods",
+    "regionesanomalae:insane_peaks",
+    "regionesanomalae:megabloom_garden",
+    "regionesanomalae:pumpkin_fields",
+    "regionesanomalae:spiky_reefs",
+    "regionesanomalae:volcanic_peaks"
   ]
 }

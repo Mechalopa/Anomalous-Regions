@@ -2,6 +2,6 @@
   "parent": "minecraft:item/generated",
   "render_type": "minecraft:translucent",
   "textures": {
-    "layer0": "strangebiomez:block/lime_glowcap"
+    "layer0": "regionesanomalae:block/lime_glowcap"
   }
 }

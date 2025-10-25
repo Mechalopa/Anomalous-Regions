@@ -1,10 +1,10 @@
 {
   "variants": {
     "half=lower": {
-      "model": "strangebiomez:block/tall_curly_grass_bottom"
+      "model": "regionesanomalae:block/tall_curly_grass_bottom"
     },
     "half=upper": {
-      "model": "strangebiomez:block/tall_curly_grass_top"
+      "model": "regionesanomalae:block/tall_curly_grass_top"
     }
   }
 }

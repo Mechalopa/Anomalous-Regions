@@ -88,17 +88,17 @@
     ],
     [
       "minecraft:glow_lichen",
-      "strangebiomez:obsidian_totem_eldritch_valley",
+      "regionesanomalae:obsidian_totem_eldritch_valley",
       "minecraft:patch_grass_badlands",
-      "strangebiomez:patch_twisting_dead_bush_eldritch_valley",
-      "strangebiomez:patch_dead_bush_eldritch_valley",
+      "regionesanomalae:patch_twisting_dead_bush_eldritch_valley",
+      "regionesanomalae:patch_dead_bush_eldritch_valley",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_badlands",
       "minecraft:patch_pumpkin",
       "minecraft:patch_cactus_decorated",
-      "strangebiomez:patch_spellflower_sparse",
-      "strangebiomez:staring_lichen"
+      "regionesanomalae:patch_spellflower_sparse",
+      "regionesanomalae:staring_lichen"
     ],
     [
       "minecraft:freeze_top_layer"

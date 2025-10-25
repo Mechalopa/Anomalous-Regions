@@ -1,5 +1,5 @@
 {
-  "type": "strangebiomez:dead_coral",
+  "type": "regionesanomalae:dead_coral",
   "config": {
     "chance_of_dead_coral_on_disk": 0.45,
     "chance_of_dead_coral_on_tree": 0.25,
@@ -39,7 +39,7 @@
         },
         {
           "type": "minecraft:matching_block_tag",
-          "tag": "strangebiomez:dead_coral_replaceable_world_gen"
+          "tag": "regionesanomalae:dead_coral_replaceable_world_gen"
         }
       ]
     },

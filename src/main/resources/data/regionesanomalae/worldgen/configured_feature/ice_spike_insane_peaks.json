@@ -1,5 +1,5 @@
 {
-  "type": "strangebiomez:spike",
+  "type": "regionesanomalae:spike",
   "config": {
     "allowed_placement": {
       "type": "minecraft:any_of",

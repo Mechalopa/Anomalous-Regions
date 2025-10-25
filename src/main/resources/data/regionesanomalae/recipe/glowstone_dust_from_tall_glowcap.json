@@ -4,13 +4,13 @@
   "ingredients": [
     [
       {
-        "item": "strangebiomez:tall_lime_glowcap"
+        "item": "regionesanomalae:tall_lime_glowcap"
       },
       {
-        "item": "strangebiomez:tall_skyblue_glowcap"
+        "item": "regionesanomalae:tall_skyblue_glowcap"
       },
       {
-        "item": "strangebiomez:tall_pink_glowcap"
+        "item": "regionesanomalae:tall_pink_glowcap"
       }
     ]
   ],

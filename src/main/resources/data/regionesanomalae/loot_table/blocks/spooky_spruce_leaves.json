@@ -35,7 +35,7 @@
                   ]
                 }
               ],
-              "name": "strangebiomez:spooky_spruce_leaves"
+              "name": "regionesanomalae:spooky_spruce_leaves"
             },
             {
               "type": "minecraft:item",
@@ -54,7 +54,7 @@
                   "enchantment": "minecraft:fortune"
                 }
               ],
-              "name": "strangebiomez:spooky_spruce_sapling"
+              "name": "regionesanomalae:spooky_spruce_sapling"
             }
           ]
         }
@@ -128,5 +128,5 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/spooky_spruce_leaves"
+  "random_sequence": "regionesanomalae:blocks/spooky_spruce_leaves"
 }

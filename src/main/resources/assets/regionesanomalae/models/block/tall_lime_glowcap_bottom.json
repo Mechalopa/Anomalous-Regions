@@ -1,7 +1,7 @@
 {
-  "parent": "strangebiomez:block/translucent_cross",
+  "parent": "regionesanomalae:block/translucent_cross",
   "render_type": "minecraft:translucent",
   "textures": {
-    "cross": "strangebiomez:block/tall_lime_glowcap_bottom"
+    "cross": "regionesanomalae:block/tall_lime_glowcap_bottom"
   }
 }

@@ -45,9 +45,9 @@
       "minecraft:monster_room_deep"
     ],
     [
-      "strangebiomez:delta_volcanic_peaks",
-      "strangebiomez:blackstone_columns_volcanic_peaks",
-      "strangebiomez:basalt_columns_volcanic_peaks"
+      "regionesanomalae:delta_volcanic_peaks",
+      "regionesanomalae:blackstone_columns_volcanic_peaks",
+      "regionesanomalae:basalt_columns_volcanic_peaks"
     ],
     [],
     [
@@ -81,9 +81,9 @@
       "minecraft:disk_clay",
       "minecraft:disk_gravel",
       "minecraft:ore_emerald",
-      "strangebiomez:ore_blackstone_volcanic_peaks",
-      "strangebiomez:ore_gravel_volcanic_peaks",
-      "strangebiomez:patch_magma_block_volcanic_peaks"
+      "regionesanomalae:ore_blackstone_volcanic_peaks",
+      "regionesanomalae:ore_gravel_volcanic_peaks",
+      "regionesanomalae:patch_magma_block_volcanic_peaks"
     ],
     [
       "minecraft:ore_infested"
@@ -91,14 +91,14 @@
     [
       "minecraft:spring_water",
       "minecraft:spring_lava",
-      "strangebiomez:spring_lava_volcanic_peaks"
+      "regionesanomalae:spring_lava_volcanic_peaks"
     ],
     [
       "minecraft:glow_lichen",
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "strangebiomez:patch_basaltic_fumarole_volcanic_peaks"
+      "regionesanomalae:patch_basaltic_fumarole_volcanic_peaks"
     ],
     [
       "minecraft:freeze_top_layer"

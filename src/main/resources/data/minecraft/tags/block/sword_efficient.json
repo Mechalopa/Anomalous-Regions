@@ -1,14 +1,14 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:curly_grass",
-    "strangebiomez:tall_curly_grass",
-    "strangebiomez:twisting_dead_bush",
-    "#strangebiomez:megabloom_petals",
-    "#strangebiomez:mushrooms",
-    "#strangebiomez:lichen",
-    "#strangebiomez:tall_flowers",
-    "strangebiomez:rainbow_petals",
-    "strangebiomez:buried_bone"
+    "regionesanomalae:curly_grass",
+    "regionesanomalae:tall_curly_grass",
+    "regionesanomalae:twisting_dead_bush",
+    "#regionesanomalae:megabloom_petals",
+    "#regionesanomalae:mushrooms",
+    "#regionesanomalae:lichen",
+    "#regionesanomalae:tall_flowers",
+    "regionesanomalae:rainbow_petals",
+    "regionesanomalae:buried_bone"
   ]
 }

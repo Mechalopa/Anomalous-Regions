@@ -8,7 +8,7 @@
           "to_place": {
             "type": "minecraft:simple_state_provider",
             "state": {
-              "Name": "strangebiomez:twisting_dead_bush",
+              "Name": "regionesanomalae:twisting_dead_bush",
               "Properties": {
                 "half": "lower"
               }

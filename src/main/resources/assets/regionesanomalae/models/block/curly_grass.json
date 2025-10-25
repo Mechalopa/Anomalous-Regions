@@ -2,6 +2,6 @@
   "parent": "minecraft:block/tinted_cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "strangebiomez:block/curly_grass"
+    "cross": "regionesanomalae:block/curly_grass"
   }
 }

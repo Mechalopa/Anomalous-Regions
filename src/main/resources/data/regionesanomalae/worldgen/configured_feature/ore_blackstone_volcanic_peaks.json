@@ -10,7 +10,7 @@
         },
         "target": {
           "predicate_type": "minecraft:tag_match",
-          "tag": "strangebiomez:basalts"
+          "tag": "regionesanomalae:basalts"
         }
       }
     ]

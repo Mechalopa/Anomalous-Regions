@@ -4,7 +4,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "strangebiomez:magenta_megabloom_petal"
+    "item": "regionesanomalae:magenta_megabloom_petal"
   },
   "result": {
     "id": "minecraft:magenta_dye"

@@ -1,15 +1,15 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": "strangebiomez:spooky_spruce_cobwebs_haunted_woods",
+    "default": "regionesanomalae:spooky_spruce_cobwebs_haunted_woods",
     "features": [
       {
         "chance": 0.625,
-        "feature": "strangebiomez:mega_spooky_spruce_cobwebs_haunted_woods"
+        "feature": "regionesanomalae:mega_spooky_spruce_cobwebs_haunted_woods"
       },
       {
         "chance": 0.25,
-        "feature": "strangebiomez:tall_spooky_spruce_cobwebs_haunted_woods"
+        "feature": "regionesanomalae:tall_spooky_spruce_cobwebs_haunted_woods"
       }
     ]
   }

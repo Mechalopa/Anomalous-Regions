@@ -47,7 +47,7 @@
       "minecraft:monster_room_deep"
     ],
     [
-      "strangebiomez:ice_spike_insane_peaks"
+      "regionesanomalae:ice_spike_insane_peaks"
     ],
     [],
     [
@@ -92,10 +92,10 @@
     ],
     [
       "minecraft:glow_lichen",
-      "strangebiomez:dead_coral_insane_peaks",
-      "strangebiomez:obsidian_totem_insane_peaks",
-      "strangebiomez:patch_spellflower_sparse",
-      "strangebiomez:staring_lichen"
+      "regionesanomalae:dead_coral_insane_peaks",
+      "regionesanomalae:obsidian_totem_insane_peaks",
+      "regionesanomalae:patch_spellflower_sparse",
+      "regionesanomalae:staring_lichen"
     ],
     [
       "minecraft:freeze_top_layer"

@@ -15,7 +15,7 @@
                   "condition": "neoforge:can_item_perform_ability"
                 }
               ],
-              "name": "strangebiomez:curly_grass"
+              "name": "regionesanomalae:curly_grass"
             },
             {
               "type": "minecraft:item",
@@ -46,5 +46,5 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/curly_grass"
+  "random_sequence": "regionesanomalae:blocks/curly_grass"
 }

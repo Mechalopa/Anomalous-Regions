@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "strangebiomez:block/twisting_dead_bush_top"
+    "layer0": "regionesanomalae:block/twisting_dead_bush_top"
   }
 }

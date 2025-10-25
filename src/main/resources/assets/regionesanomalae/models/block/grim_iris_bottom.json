@@ -2,6 +2,6 @@
   "parent": "minecraft:block/cross",
   "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "strangebiomez:block/grim_iris_bottom"
+    "cross": "regionesanomalae:block/grim_iris_bottom"
   }
 }

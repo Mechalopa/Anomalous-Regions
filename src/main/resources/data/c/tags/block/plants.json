@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:curly_grass",
-    "strangebiomez:tall_curly_grass",
-    "strangebiomez:twisting_dead_bush"
+    "regionesanomalae:curly_grass",
+    "regionesanomalae:tall_curly_grass",
+    "regionesanomalae:twisting_dead_bush"
   ]
 }

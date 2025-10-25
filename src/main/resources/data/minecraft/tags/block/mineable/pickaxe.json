@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:basaltic_fumarole",
-    "strangebiomez:buried_bone"
+    "regionesanomalae:basaltic_fumarole",
+    "regionesanomalae:buried_bone"
   ]
 }

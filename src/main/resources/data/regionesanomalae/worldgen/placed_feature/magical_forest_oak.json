@@ -1,5 +1,5 @@
 {
-  "feature": "strangebiomez:magical_forest_oak",
+  "feature": "regionesanomalae:magical_forest_oak",
   "placement": [
     {
       "type": "minecraft:block_predicate_filter",

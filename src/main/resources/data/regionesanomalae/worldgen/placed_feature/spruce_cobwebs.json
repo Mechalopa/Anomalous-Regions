@@ -1,5 +1,5 @@
 {
-  "feature": "strangebiomez:spruce_cobwebs",
+  "feature": "regionesanomalae:spruce_cobwebs",
   "placement": [
     {
       "type": "minecraft:block_predicate_filter",

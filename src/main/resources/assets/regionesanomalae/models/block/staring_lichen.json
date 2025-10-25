@@ -2,8 +2,8 @@
   "ambientocclusion": false,
   "render_type": "minecraft:cutout",
   "textures": {
-    "particle": "strangebiomez:block/staring_lichen",
-    "lichen": "strangebiomez:block/staring_lichen"
+    "particle": "regionesanomalae:block/staring_lichen",
+    "lichen": "regionesanomalae:block/staring_lichen"
   },
   "elements": [
     {

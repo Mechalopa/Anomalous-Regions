@@ -5,7 +5,7 @@
       "bonus_rolls": 0.0,
       "conditions": [
         {
-          "block": "strangebiomez:twisting_dead_bush",
+          "block": "regionesanomalae:twisting_dead_bush",
           "condition": "minecraft:block_state_property",
           "properties": {
             "half": "lower"
@@ -16,7 +16,7 @@
           "offsetY": 1,
           "predicate": {
             "block": {
-              "blocks": "strangebiomez:twisting_dead_bush",
+              "blocks": "regionesanomalae:twisting_dead_bush",
               "state": {
                 "half": "upper"
               }
@@ -43,7 +43,7 @@
                   "function": "minecraft:set_count"
                 }
               ],
-              "name": "strangebiomez:twisting_dead_bush"
+              "name": "regionesanomalae:twisting_dead_bush"
             },
             {
               "type": "minecraft:item",
@@ -81,7 +81,7 @@
       "bonus_rolls": 0.0,
       "conditions": [
         {
-          "block": "strangebiomez:twisting_dead_bush",
+          "block": "regionesanomalae:twisting_dead_bush",
           "condition": "minecraft:block_state_property",
           "properties": {
             "half": "upper"
@@ -92,7 +92,7 @@
           "offsetY": -1,
           "predicate": {
             "block": {
-              "blocks": "strangebiomez:twisting_dead_bush",
+              "blocks": "regionesanomalae:twisting_dead_bush",
               "state": {
                 "half": "lower"
               }
@@ -119,7 +119,7 @@
                   "function": "minecraft:set_count"
                 }
               ],
-              "name": "strangebiomez:twisting_dead_bush"
+              "name": "regionesanomalae:twisting_dead_bush"
             },
             {
               "type": "minecraft:item",
@@ -154,5 +154,5 @@
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/twisting_dead_bush"
+  "random_sequence": "regionesanomalae:blocks/twisting_dead_bush"
 }

@@ -1,10 +1,10 @@
 {
   "variants": {
     "powered=false": {
-      "model": "strangebiomez:block/basaltic_fumarole_active"
+      "model": "regionesanomalae:block/basaltic_fumarole_active"
     },
     "powered=true": {
-      "model": "strangebiomez:block/basaltic_fumarole"
+      "model": "regionesanomalae:block/basaltic_fumarole"
     }
   }
 }

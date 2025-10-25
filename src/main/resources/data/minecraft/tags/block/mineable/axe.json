@@ -1,11 +1,11 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:curly_grass",
-    "strangebiomez:tall_curly_grass",
-    "strangebiomez:twisting_dead_bush",
-    "#strangebiomez:megabloom_stems",
-    "#strangebiomez:mushrooms",
-    "#strangebiomez:lichen"
+    "regionesanomalae:curly_grass",
+    "regionesanomalae:tall_curly_grass",
+    "regionesanomalae:twisting_dead_bush",
+    "#regionesanomalae:megabloom_stems",
+    "#regionesanomalae:mushrooms",
+    "#regionesanomalae:lichen"
   ]
 }

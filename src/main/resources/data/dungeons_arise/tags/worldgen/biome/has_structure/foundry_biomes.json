@@ -1,8 +1,8 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:boneyard",
-    "strangebiomez:megabloom_garden",
-    "strangebiomez:pumpkin_fields"
+    "regionesanomalae:boneyard",
+    "regionesanomalae:megabloom_garden",
+    "regionesanomalae:pumpkin_fields"
   ]
 }

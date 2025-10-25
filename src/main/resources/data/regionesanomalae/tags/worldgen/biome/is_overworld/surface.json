@@ -1,10 +1,10 @@
 {
   "replace": false,
   "values": [
-    "#strangebiomez:is_overworld/surface/cold",
-    "#strangebiomez:is_overworld/surface/dry",
-    "#strangebiomez:is_overworld/surface/hot",
-    "#strangebiomez:is_overworld/surface/snowy",
-    "#strangebiomez:is_overworld/surface/temperate"
+    "#regionesanomalae:is_overworld/surface/cold",
+    "#regionesanomalae:is_overworld/surface/dry",
+    "#regionesanomalae:is_overworld/surface/hot",
+    "#regionesanomalae:is_overworld/surface/snowy",
+    "#regionesanomalae:is_overworld/surface/temperate"
   ]
 }

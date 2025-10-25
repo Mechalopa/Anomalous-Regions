@@ -1,5 +1,5 @@
 {
-  "feature": "strangebiomez:skull_pole_boneyard",
+  "feature": "regionesanomalae:skull_pole_boneyard",
   "placement": [
     {
       "type": "minecraft:rarity_filter",
@@ -24,7 +24,7 @@
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "type": "minecraft:matching_block_tag",
-        "tag": "strangebiomez:skull_pole_placeable_world_gen",
+        "tag": "regionesanomalae:skull_pole_placeable_world_gen",
         "offset": [
           0,
           -1,

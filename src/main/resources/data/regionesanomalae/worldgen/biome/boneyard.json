@@ -48,7 +48,7 @@
       "minecraft:monster_room_deep"
     ],
     [
-      "strangebiomez:sandstone_columns_boneyard"
+      "regionesanomalae:sandstone_columns_boneyard"
     ],
     [],
     [
@@ -81,7 +81,7 @@
       "minecraft:disk_sand",
       "minecraft:disk_clay",
       "minecraft:disk_gravel",
-      "strangebiomez:ore_gravel_boneyard"
+      "regionesanomalae:ore_gravel_boneyard"
     ],
     [],
     [
@@ -90,14 +90,14 @@
     ],
     [
       "minecraft:glow_lichen",
-      "strangebiomez:dead_coral_boneyard",
-      "strangebiomez:patch_buried_bone_boneyard",
-      "strangebiomez:patch_bone_block_boneyard",
-      "strangebiomez:patch_twisting_dead_bush_boneyard",
-      "strangebiomez:patch_dead_bush_boneyard",
+      "regionesanomalae:dead_coral_boneyard",
+      "regionesanomalae:patch_buried_bone_boneyard",
+      "regionesanomalae:patch_bone_block_boneyard",
+      "regionesanomalae:patch_twisting_dead_bush_boneyard",
+      "regionesanomalae:patch_dead_bush_boneyard",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "strangebiomez:skull_pole_boneyard"
+      "regionesanomalae:skull_pole_boneyard"
     ],
     [
       "minecraft:freeze_top_layer"

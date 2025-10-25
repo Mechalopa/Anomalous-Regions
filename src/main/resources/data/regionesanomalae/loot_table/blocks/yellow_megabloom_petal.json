@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:yellow_megabloom_petal"
+          "name": "regionesanomalae:yellow_megabloom_petal"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/yellow_megabloom_petal"
+  "random_sequence": "regionesanomalae:blocks/yellow_megabloom_petal"
 }

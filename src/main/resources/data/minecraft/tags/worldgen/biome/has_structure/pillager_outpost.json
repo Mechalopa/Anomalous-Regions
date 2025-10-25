@@ -1,11 +1,11 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:pumpkin_fields"
+    "regionesanomalae:pumpkin_fields"
   ],
   "remove": [
-    "strangebiomez:eldritch_valley",
-    "strangebiomez:insane_peaks",
-    "strangebiomez:volcanic_peaks"
+    "regionesanomalae:eldritch_valley",
+    "regionesanomalae:insane_peaks",
+    "regionesanomalae:volcanic_peaks"
   ]
 }

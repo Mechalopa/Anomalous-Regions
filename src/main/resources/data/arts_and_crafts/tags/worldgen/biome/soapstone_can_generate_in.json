@@ -1,10 +1,10 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:boneyard",
-    "strangebiomez:eldritch_valley",
-    "strangebiomez:haunted_woods",
-    "strangebiomez:megabloom_garden",
-    "strangebiomez:pumpkin_fields"
+    "regionesanomalae:boneyard",
+    "regionesanomalae:eldritch_valley",
+    "regionesanomalae:haunted_woods",
+    "regionesanomalae:megabloom_garden",
+    "regionesanomalae:pumpkin_fields"
   ]
 }

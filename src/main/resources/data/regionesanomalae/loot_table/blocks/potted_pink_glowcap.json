@@ -26,11 +26,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "strangebiomez:pink_glowcap"
+          "name": "regionesanomalae:pink_glowcap"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "strangebiomez:blocks/potted_pink_glowcap"
+  "random_sequence": "regionesanomalae:blocks/potted_pink_glowcap"
 }

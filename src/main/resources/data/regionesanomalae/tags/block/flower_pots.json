@@ -1,12 +1,12 @@
 {
   "replace": false,
   "values": [
-    "strangebiomez:potted_mystical_birch_sapling",
-    "strangebiomez:potted_spooky_spruce_sapling",
-    "strangebiomez:potted_spellflower",
-    "strangebiomez:potted_soul_lycoris",
-    "strangebiomez:potted_lime_glowcap",
-    "strangebiomez:potted_skyblue_glowcap",
-    "strangebiomez:potted_pink_glowcap"
+    "regionesanomalae:potted_mystical_birch_sapling",
+    "regionesanomalae:potted_spooky_spruce_sapling",
+    "regionesanomalae:potted_spellflower",
+    "regionesanomalae:potted_soul_lycoris",
+    "regionesanomalae:potted_lime_glowcap",
+    "regionesanomalae:potted_skyblue_glowcap",
+    "regionesanomalae:potted_pink_glowcap"
   ]
 }

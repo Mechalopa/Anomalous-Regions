@@ -1,8 +1,8 @@
 {
-  "parent": "strangebiomez:block/multicolor_flowerbed_2",
+  "parent": "regionesanomalae:block/multicolor_flowerbed_2",
   "render_type": "minecraft:cutout",
   "textures": {
-    "flowerbed": "strangebiomez:block/rainbow_petals",
+    "flowerbed": "regionesanomalae:block/rainbow_petals",
     "stem": "minecraft:block/pink_petals_stem"
   }
 }
