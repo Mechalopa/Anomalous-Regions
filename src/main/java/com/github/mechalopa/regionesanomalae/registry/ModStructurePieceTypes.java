@@ -3,6 +3,7 @@ package com.github.mechalopa.regionesanomalae.registry;
 import java.util.Locale;
 
 import com.github.mechalopa.regionesanomalae.RegionesAnomalae;
+import com.github.mechalopa.regionesanomalae.world.level.levelgen.structure.structures.SkeletonTrapHorseFossilPiece;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.structure.structures.SurfaceFossilPieces;
 
 import net.minecraft.core.registries.Registries;
@@ -16,6 +17,7 @@ public class ModStructurePieceTypes
 {
 	private static final DeferredRegister<StructurePieceType> REGISTRY = DeferredRegister.create(Registries.STRUCTURE_PIECE, RegionesAnomalae.MODID);
 
+	public static final DeferredHolder<StructurePieceType, StructurePieceType> SKELETON_TRAP_HORSE_FOSSIL = create("SkeletonTrapHorseFossil", SkeletonTrapHorseFossilPiece::new);
 	public static final DeferredHolder<StructurePieceType, StructurePieceType> SURFACE_FOSSIL = create("SurfaceFossil", SurfaceFossilPieces.SurfaceFossilPiece::new);
 
 	private static DeferredHolder<StructurePieceType, StructurePieceType> create(String name, StructurePieceType type)

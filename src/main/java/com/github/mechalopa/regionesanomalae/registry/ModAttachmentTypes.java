@@ -15,7 +15,7 @@ public class ModAttachmentTypes
 {
 	private static final DeferredRegister<AttachmentType<?>> REGISTRY = DeferredRegister.create(NeoForgeRegistries.Keys.ATTACHMENT_TYPES, RegionesAnomalae.MODID);
 
-	public static final Supplier<AttachmentType<Boolean>> IGNORE_TRAP_TIME = REGISTRY.register("ignore_trap_time", () -> AttachmentType.builder(() -> false).serialize(Codec.BOOL).build());
+	public static final Supplier<AttachmentType<Boolean>> IS_FOSSIL_TRAP = REGISTRY.register("is_fossil_trap", () -> AttachmentType.builder(() -> false).serialize(Codec.BOOL).build());
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)

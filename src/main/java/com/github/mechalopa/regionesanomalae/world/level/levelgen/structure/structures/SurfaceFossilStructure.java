@@ -3,7 +3,6 @@ package com.github.mechalopa.regionesanomalae.world.level.levelgen.structure.str
 import java.util.Optional;
 
 import com.github.mechalopa.regionesanomalae.registry.ModStructureTypes;
-import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 
@@ -22,14 +21,12 @@ import net.minecraft.world.level.levelgen.structure.StructureType;
 
 public class SurfaceFossilStructure extends Structure
 {
-	public static final MapCodec<SurfaceFossilStructure> CODEC = RecordCodecBuilder.mapCodec(p -> p.group(settingsCodec(p), Codec.floatRange(0.0F, 1.0F).fieldOf("chance_of_skeleton_trap").forGetter(p1 -> p1.chanceOfSkeletonTrap), HeightProvider.CODEC.fieldOf("height").forGetter(p1 -> p1.height)).apply(p, SurfaceFossilStructure::new));
-	public final float chanceOfSkeletonTrap;
+	public static final MapCodec<SurfaceFossilStructure> CODEC = RecordCodecBuilder.mapCodec(p -> p.group(settingsCodec(p), HeightProvider.CODEC.fieldOf("height").forGetter(p1 -> p1.height)).apply(p, SurfaceFossilStructure::new));
 	public final HeightProvider height;
 
-	public SurfaceFossilStructure(Structure.StructureSettings settings, float chanceOfSkeletonTrap, HeightProvider height)
+	public SurfaceFossilStructure(Structure.StructureSettings settings, HeightProvider height)
 	{
 		super(settings);
-		this.chanceOfSkeletonTrap = chanceOfSkeletonTrap;
 		this.height = height;
 	}
 
@@ -63,7 +60,7 @@ public class SurfaceFossilStructure extends Structure
 		else
 		{
 			BlockPos blockpos = new BlockPos(i, l, j);
-			return Optional.of(new Structure.GenerationStub(blockpos, p -> SurfaceFossilPieces.addPieces(context.structureTemplateManager(), p, worldgenrandom, blockpos, this.chanceOfSkeletonTrap)));
+			return Optional.of(new Structure.GenerationStub(blockpos, p -> SurfaceFossilPieces.addPieces(context.structureTemplateManager(), p, worldgenrandom, blockpos)));
 		}
 	}
 

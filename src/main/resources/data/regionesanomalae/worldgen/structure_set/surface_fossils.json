@@ -8,6 +8,10 @@
   "structures": [
     {
       "structure": "regionesanomalae:surface_fossil",
+      "weight": 24
+    },
+    {
+      "structure": "regionesanomalae:skeleton_trap_horse_fossil",
       "weight": 1
     }
   ]

@@ -28,7 +28,7 @@ public abstract class SkeletonHorseMixin extends Entity
 	@Inject(method = "Lnet/minecraft/world/entity/animal/horse/SkeletonHorse;aiStep()V", at = @At("HEAD"), locals = LocalCapture.CAPTURE_FAILEXCEPTION)
 	public void regionesanomalae_aiStep(CallbackInfo info)
 	{
-		if (this.hasData(ModAttachmentTypes.IGNORE_TRAP_TIME.get()) && this.getData(ModAttachmentTypes.IGNORE_TRAP_TIME.get()))
+		if (this.hasData(ModAttachmentTypes.IS_FOSSIL_TRAP.get()) && this.getData(ModAttachmentTypes.IS_FOSSIL_TRAP.get()))
 		{
 			this.trapTime = 0;
 		}
@@ -39,9 +39,9 @@ public abstract class SkeletonHorseMixin extends Entity
 	{
 		if (!isTrap)
 		{
-			if (this.hasData(ModAttachmentTypes.IGNORE_TRAP_TIME.get()))
+			if (this.hasData(ModAttachmentTypes.IS_FOSSIL_TRAP.get()))
 			{
-				this.removeData(ModAttachmentTypes.IGNORE_TRAP_TIME.get());
+				this.removeData(ModAttachmentTypes.IS_FOSSIL_TRAP.get());
 			}
 		}
 	}
