@@ -5,9 +5,11 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "BoneMealItemMixin",
+    "RandomStrollGoalMixin",
     "ShearsItemMixin",
     "SkeletonHorseMixin",
-    "SurfaceSystemMixin"
+    "SurfaceSystemMixin",
+    "TemplateStructurePieceMixin"
   ],
   "injectors": {
     "defaultRequire": 1

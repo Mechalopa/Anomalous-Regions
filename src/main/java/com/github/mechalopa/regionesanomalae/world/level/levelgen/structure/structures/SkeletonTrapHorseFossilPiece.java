@@ -67,14 +67,13 @@ public class SkeletonTrapHorseFossilPiece extends TemplateStructurePiece
 	{
 		box.encapsulate(this.template.getBoundingBox(this.placeSettings, this.templatePosition));
 		super.postProcess(level, structureManager, generator, random, box, chunkPos, pos);
-		this.spawnSkeletonTrap(level, box);
 	}
 
-	private void spawnSkeletonTrap(ServerLevelAccessor level, BoundingBox box)
+	public void spawnSkeletonTrap(ServerLevelAccessor level, BoundingBox box, RandomSource random)
 	{
 		if (!this.spawnedSkeletonTrap)
 		{
-			BlockPos blockpos = this.getWorldPos(2, 2, 2);
+			BlockPos blockpos = this.getWorldPos(4, 1, 4);
 
 			if (box.isInside(blockpos))
 			{
@@ -86,7 +85,7 @@ public class SkeletonTrapHorseFossilPiece extends TemplateStructurePiece
 					skeletonhorse.setPersistenceRequired();
 					skeletonhorse.setTrap(true);
 					skeletonhorse.setAge(0);
-					skeletonhorse.moveTo(blockpos.getX() + 0.5D, blockpos.getY(), blockpos.getZ() + 0.5D, 0.0F, 0.0F);
+					skeletonhorse.moveTo(blockpos.getX() + 0.5D, blockpos.getY(), blockpos.getZ() + 0.5D, random.nextFloat() * 360.0F, 0.0F);
 					skeletonhorse.setData(ModAttachmentTypes.IS_FOSSIL_TRAP.get(), true);
 					level.addFreshEntity(skeletonhorse);
 				}
