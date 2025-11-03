@@ -33,7 +33,7 @@ public class ModEventBusSubscriber
 		BiomePlacement.replaceOverworld(Biomes.FOREST, ModBiomes.MAGICAL_FOREST, 0.15D);
 		BiomePlacement.replaceOverworld(Biomes.PLAINS, ModBiomes.MEGABLOOM_GARDEN, 0.15D);
 		BiomePlacement.replaceOverworld(Biomes.TAIGA, ModBiomes.PUMPKIN_FIELDS, 0.15D);
-		BiomePlacement.addOverworld(ModBiomes.SPIKY_REEFS, new Climate.ParameterPoint(Climate.Parameter.span(-0.45F, 0.55F), Climate.Parameter.span(-1.0F, 0.3F), Climate.Parameter.span(-0.455F, -0.19F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.0F), Climate.Parameter.span(0.4F, 0.9F), 0L));
+		BiomePlacement.addOverworld(ModBiomes.SPIKY_REEFS, new Climate.ParameterPoint(Climate.Parameter.span(-0.45F, 0.55F), Climate.Parameter.span(-1.0F, 0.7F), Climate.Parameter.span(-0.455F, -0.19F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.0F), Climate.Parameter.span(0.1F, 0.9F), 0L));
 		BiomePlacement.replaceOverworld(Biomes.STONY_PEAKS, ModBiomes.VOLCANIC_PEAKS, 0.3D);
 	}
 

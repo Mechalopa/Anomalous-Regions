@@ -6,7 +6,7 @@
       "count": {
         "type": "minecraft:uniform",
         "max_inclusive": 204,
-        "min_inclusive": 127
+        "min_inclusive": 169
       }
     },
     {

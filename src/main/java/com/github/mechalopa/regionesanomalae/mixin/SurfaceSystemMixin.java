@@ -1,5 +1,6 @@
 package com.github.mechalopa.regionesanomalae.mixin;
 
+import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
@@ -32,24 +33,37 @@ import net.minecraft.world.level.levelgen.synth.NormalNoise;
 public abstract class SurfaceSystemMixin
 {
 	@Inject(method = "buildSurface", at = @At(value = "INVOKE", target="Lnet/minecraft/core/Holder;is(Lnet/minecraft/resources/ResourceKey;)Z", shift = At.Shift.AFTER), locals = LocalCapture.CAPTURE_FAILEXCEPTION)
-	public void regionesanomalae_buildSurface(RandomState randomState, BiomeManager manager, Registry<Biome> biomes, boolean useLegacyRandomSource, WorldGenerationContext context, final ChunkAccess chunk, NoiseChunk noiseChunk, SurfaceRules.RuleSource ruleSource, CallbackInfo info, final BlockPos.MutableBlockPos pos, final ChunkPos chunkpos, int i, int j, BlockColumn blockcolumn, SurfaceRules.Context surfacerulesContext, SurfaceRules.SurfaceRule surfaceRule, BlockPos.MutableBlockPos pos1, int k, int l, int i1, int j1, int k1, Holder<Biome> holder)
+	public void regionesanomalae_buildSurface(RandomState randomState, BiomeManager manager, Registry<Biome> biomes, boolean useLegacyRandomSource, WorldGenerationContext context, final ChunkAccess chunk, NoiseChunk noiseChunk, SurfaceRules.RuleSource ruleSource, CallbackInfo info, final BlockPos.MutableBlockPos mutablepos, final ChunkPos chunkpos, int i, int j, BlockColumn blockcolumn, SurfaceRules.Context surfacerulesContext, SurfaceRules.SurfaceRule surfaceRule, BlockPos.MutableBlockPos mutablepos1, int k, int l, int i1, int j1, int k1, Holder<Biome> holder)
 	{
 		if (holder.is(ModBiomes.ELDRITCH_VALLEY))
 		{
 			this.eldritchValleyExtension(blockcolumn, i1, j1, k1, chunk);
 		}
+
+		if (holder.is(ModBiomes.SPIKY_REEFS))
+		{
+			this.spikyReefsExtension(blockcolumn, i1, j1, k1, chunk);
+		}
 	}
 
 	@Shadow
+	@Final
 	public BlockState defaultBlock;
 	@Shadow
+	@Final
 	public int seaLevel;
 	@Shadow
+	@Final
 	public NormalNoise badlandsPillarNoise;
 	@Shadow
+	@Final
 	public NormalNoise badlandsPillarRoofNoise;
 	@Shadow
+	@Final
 	public NormalNoise badlandsSurfaceNoise;
+	@Shadow
+	@Final
+	public NormalNoise icebergPillarRoofNoise;
 
 	private void eldritchValleyExtension(BlockColumn blockColumn, int x, int z, int height, LevelHeightAccessor level)
 	{
@@ -89,6 +103,30 @@ public abstract class SurfaceSystemMixin
 				}
 
 				for (int k = i; k >= level.getMinBuildHeight() && blockColumn.getBlock(k).isAir(); k--)
+				{
+					blockColumn.setBlock(k, this.defaultBlock);
+				}
+			}
+		}
+	}
+
+	private void spikyReefsExtension(BlockColumn blockColumn, int x, int z, int height, LevelHeightAccessor level)
+	{
+		if (height <= this.seaLevel)
+		{
+			double d0 = Math.min(Math.abs(this.badlandsSurfaceNoise.getValue(x, 0.0D, z) * 8.25D), this.badlandsPillarNoise.getValue(x * 0.2D, 0.0D, z * 0.2D) * 15.0D);
+			double d1 = Math.ceil(Math.abs(this.icebergPillarRoofNoise.getValue(x * 0.9D, 0.0D, z * 0.9D) * 1.5D) * 48.0D) + 12.0D;
+
+			if (d0 > 0.0D)
+			{
+				d1 = Math.max(d1, Math.min(d0 * d0 * 1.5D, Math.ceil(Math.abs(this.badlandsPillarRoofNoise.getValue(x * 0.75D, 0.0D, z * 0.75D) * 1.5D) * 50.0D) + 16.0D));
+			}
+
+			int i = Mth.floor(d1 + 8.0D);
+
+			if (height <= i)
+			{
+				for (int k = i; k >= level.getMinBuildHeight() && (blockColumn.getBlock(k).isAir() || blockColumn.getBlock(k).is(Blocks.WATER)); k--)
 				{
 					blockColumn.setBlock(k, this.defaultBlock);
 				}

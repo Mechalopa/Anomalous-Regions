@@ -26,8 +26,7 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:amethyst_geode",
-      "regionesanomalae:spiky_reefs_rock"
+      "minecraft:amethyst_geode"
     ],
     [
       "minecraft:monster_room",
@@ -38,6 +37,7 @@
     ],
     [],
     [
+      "regionesanomalae:patch_cobblestone_spiky_reefs",
       "regionesanomalae:patch_mossy_cobblestone_spiky_reefs",
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
@@ -77,7 +77,6 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:trees_water",
       "minecraft:flower_default",
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",

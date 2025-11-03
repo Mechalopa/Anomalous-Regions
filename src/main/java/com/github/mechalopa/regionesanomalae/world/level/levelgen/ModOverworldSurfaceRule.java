@@ -64,12 +64,16 @@ public class ModOverworldSurfaceRule
 		SurfaceRules.RuleSource rulesource = SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, GRAVEL);
 		SurfaceRules.RuleSource rulesource1 = SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, SANDSTONE), SAND);
 		SurfaceRules.RuleSource rulesource2 = SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, STONE), GRAVEL);
-		SurfaceRules.RuleSource rulesource3 = SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.VOLCANIC_PEAKS), SurfaceRules.sequence(
-			SurfaceRules.ifTrue(conditionsource6, BLACKSTONE),
-			SurfaceRules.ifTrue(conditionsource7, BASALT),
-			SurfaceRules.ifTrue(conditionsource8, BASALT),
-			SMOOTH_BASALT
-		));
+		SurfaceRules.RuleSource rulesource3 = SurfaceRules.sequence(
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.VOLCANIC_PEAKS),
+			SurfaceRules.sequence(
+				SurfaceRules.ifTrue(conditionsource6, BLACKSTONE),
+				SurfaceRules.ifTrue(conditionsource7, BASALT),
+				SurfaceRules.ifTrue(conditionsource8, BASALT),
+				SMOOTH_BASALT
+			)),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.SPIKY_REEFS), STONE)
+		);
 		SurfaceRules.RuleSource rulesource4 = SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.BONEYARD), SurfaceRules.sequence(
 			SurfaceRules.ifTrue(conditionsource6, STONE),
 			SurfaceRules.ifTrue(conditionsource7, rulesource1),
