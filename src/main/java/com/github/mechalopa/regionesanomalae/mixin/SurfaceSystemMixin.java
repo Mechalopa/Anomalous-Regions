@@ -63,6 +63,9 @@ public abstract class SurfaceSystemMixin
 	public NormalNoise badlandsSurfaceNoise;
 	@Shadow
 	@Final
+	public NormalNoise icebergPillarNoise;
+	@Shadow
+	@Final
 	public NormalNoise icebergPillarRoofNoise;
 
 	private void eldritchValleyExtension(BlockColumn blockColumn, int x, int z, int height, LevelHeightAccessor level)
@@ -114,15 +117,7 @@ public abstract class SurfaceSystemMixin
 	{
 		if (height <= this.seaLevel)
 		{
-			double d0 = Math.min(Math.abs(this.badlandsSurfaceNoise.getValue(x, 0.0D, z) * 8.25D), this.badlandsPillarNoise.getValue(x * 0.2D, 0.0D, z * 0.2D) * 15.0D);
-			double d1 = Math.ceil(Math.abs(this.icebergPillarRoofNoise.getValue(x * 0.9D, 0.0D, z * 0.9D) * 1.5D) * 48.0D) + 12.0D;
-
-			if (d0 > 0.0D)
-			{
-				d1 = Math.max(d1, Math.min(d0 * d0 * 1.5D, Math.ceil(Math.abs(this.badlandsPillarRoofNoise.getValue(x * 0.75D, 0.0D, z * 0.75D) * 1.5D) * 50.0D) + 16.0D));
-			}
-
-			int i = Mth.floor(d1 + 8.0D);
+			int i = Mth.floor(Math.abs(this.icebergPillarRoofNoise.getValue(x * 0.9D, 0.0D, z * 0.9D)) * 60.0D + 30.0D);
 
 			if (height <= i)
 			{

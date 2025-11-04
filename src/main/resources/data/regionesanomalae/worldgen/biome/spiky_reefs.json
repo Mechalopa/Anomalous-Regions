@@ -37,9 +37,7 @@
     ],
     [],
     [
-      "regionesanomalae:patch_cobblestone_spiky_reefs",
-      "regionesanomalae:patch_mossy_cobblestone_spiky_reefs",
-      "minecraft:ore_dirt",
+      "regionesanomalae:ore_dirt_spiky_reefs",
       "minecraft:ore_gravel",
       "minecraft:ore_granite_upper",
       "minecraft:ore_granite_lower",
@@ -68,7 +66,9 @@
       "regionesanomalae:underwater_magma_spiky_reefs",
       "minecraft:disk_clay",
       "minecraft:disk_gravel",
-      "regionesanomalae:disk_gravel_spiky_reefs"
+      "regionesanomalae:disk_sand_spiky_reefs",
+      "regionesanomalae:patch_cobblestone_spiky_reefs",
+      "regionesanomalae:patch_mossy_cobblestone_spiky_reefs"
     ],
     [],
     [

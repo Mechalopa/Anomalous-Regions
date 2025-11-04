@@ -80,5 +80,8 @@
       "id": "eldritch_end:hasturian_sand",
       "required": false
     }
+  ],
+  "remove": [
+    "minecraft:powder_snow"
   ]
 }
