@@ -16,8 +16,8 @@
       "tick_delay": 6000
     },
     "sky_color": 8103167,
-    "water_color": 4093130,
-    "water_fog_color": 1318711
+    "water_color": 4298441,
+    "water_fog_color": 1584702
   },
   "features": [
     [],
@@ -190,7 +190,7 @@
         "type": "minecraft:squid",
         "maxCount": 2,
         "minCount": 1,
-        "weight": 1
+        "weight": 2
       }
     ]
   },

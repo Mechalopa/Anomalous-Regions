@@ -10,17 +10,12 @@
         "tag": "regionesanomalae:megabloom_petals"
       },
       {
-        "item": "regionesanomalae:mystical_birch_leaves"
+        "tag": "regionesanomalae:megabloom_stems"
       }
     ],
-    [
-      {
-        "tag": "regionesanomalae:mushrooms"
-      },
-      {
-        "item": "minecraft:sea_pickle"
-      }
-    ],
+    {
+      "tag": "regionesanomalae:mushrooms"
+    },
     {
       "tag": "c:seeds"
     }

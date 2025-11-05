@@ -63,9 +63,6 @@ public abstract class SurfaceSystemMixin
 	public NormalNoise badlandsSurfaceNoise;
 	@Shadow
 	@Final
-	public NormalNoise icebergPillarNoise;
-	@Shadow
-	@Final
 	public NormalNoise icebergPillarRoofNoise;
 
 	private void eldritchValleyExtension(BlockColumn blockColumn, int x, int z, int height, LevelHeightAccessor level)
