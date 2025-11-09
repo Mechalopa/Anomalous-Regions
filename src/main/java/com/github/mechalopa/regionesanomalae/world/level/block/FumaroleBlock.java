@@ -32,21 +32,21 @@ import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
-public class GeyserBlock extends Block implements SimpleWaterloggedBlock
+public class FumaroleBlock extends Block implements SimpleWaterloggedBlock
 {
-	public static final MapCodec<GeyserBlock> CODEC = simpleCodec(GeyserBlock::new);
+	public static final MapCodec<FumaroleBlock> CODEC = simpleCodec(FumaroleBlock::new);
 	private static final BooleanProperty WATERLOGGED = BlockStateProperties.WATERLOGGED;
 	private static final BooleanProperty POWERED = BlockStateProperties.POWERED;
 	private static final VoxelShape SHAPE = Shapes.or(Block.box(2.0D, 0.0D, 2.0D, 14.0D, 7.0D, 14.0D), Block.box(4.0D, 7.0D, 4.0D, 12.0D, 14.0D, 12.0D));
 
-	public GeyserBlock(BlockBehaviour.Properties properties)
+	public FumaroleBlock(BlockBehaviour.Properties properties)
 	{
 		super(properties);
 		this.registerDefaultState(this.stateDefinition.any().setValue(WATERLOGGED, Boolean.valueOf(false)).setValue(POWERED, Boolean.valueOf(false)));
 	}
 
 	@Override
-	public MapCodec<GeyserBlock> codec()
+	public MapCodec<FumaroleBlock> codec()
 	{
 		return CODEC;
 	}

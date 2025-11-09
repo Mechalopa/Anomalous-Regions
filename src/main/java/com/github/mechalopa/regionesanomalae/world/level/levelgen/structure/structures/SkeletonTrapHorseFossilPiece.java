@@ -73,7 +73,7 @@ public class SkeletonTrapHorseFossilPiece extends TemplateStructurePiece
 	{
 		if (!this.spawnedSkeletonTrap)
 		{
-			BlockPos blockpos = this.getWorldPos(4, 1, 4);
+			BlockPos blockpos = this.getWorldPos(5, 1, 5);
 
 			if (box.isInside(blockpos))
 			{

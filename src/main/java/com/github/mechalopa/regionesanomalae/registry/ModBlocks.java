@@ -5,7 +5,7 @@ import java.util.function.Supplier;
 import com.github.mechalopa.regionesanomalae.RegionesAnomalae;
 import com.github.mechalopa.regionesanomalae.world.level.block.BuriedBoneBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.CurlyGrassBlock;
-import com.github.mechalopa.regionesanomalae.world.level.block.GeyserBlock;
+import com.github.mechalopa.regionesanomalae.world.level.block.FumaroleBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.GlowcapBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.GrimIrisBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.MegabloomPetalBlock;
@@ -72,7 +72,7 @@ public class ModBlocks
 	public static final Supplier<Block> POTTED_LIME_GLOWCAP = REGISTRY.register("potted_lime_glowcap", () -> new ModFlowerPotBlock(LIME_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_SKYBLUE_GLOWCAP = REGISTRY.register("potted_skyblue_glowcap", () -> new ModFlowerPotBlock(SKYBLUE_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_PINK_GLOWCAP = REGISTRY.register("potted_pink_glowcap", () -> new ModFlowerPotBlock(PINK_GLOWCAP.get()));
-	public static final Supplier<Block> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> new GeyserBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).forceSolidOn().strength(1.25F, 4.2F).lightLevel(p -> GeyserBlock.isActive(p) ? 1 : 0).sound(SoundType.BASALT).hasPostProcess((state, getter, pos) -> true)));
+	public static final Supplier<Block> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> new FumaroleBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).forceSolidOn().strength(1.25F, 4.2F).lightLevel(p -> FumaroleBlock.isActive(p) ? 1 : 0).sound(SoundType.BASALT).hasPostProcess((state, getter, pos) -> true)));
 	public static final Supplier<Block> BURIED_BONE = REGISTRY.register("buried_bone", () -> new BuriedBoneBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND).noCollission().strength(0.1F).sound(SoundType.BONE_BLOCK).pushReaction(PushReaction.DESTROY)));
 
 	@SubscribeEvent
