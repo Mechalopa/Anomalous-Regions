@@ -1,0 +1,22 @@
+{
+  "replace": false,
+  "values": [
+    "#minecraft:base_stone_overworld",
+    "#minecraft:dirt",
+    "#minecraft:logs",
+    "#minecraft:planks",
+    "#c:cobblestones/normal",
+    "#c:cobblestones/mossy",
+    "#c:gravels",
+    "#c:sandstone/blocks",
+    "minecraft:calcite",
+    "minecraft:clay",
+    "minecraft:suspicious_gravel",
+    "minecraft:soul_sand",
+    "minecraft:soul_soil"
+  ],
+  "remove": [
+    "minecraft:grass_block",
+    "minecraft:podzol"
+  ]
+}

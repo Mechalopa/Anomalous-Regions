@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "regionesanomalae:glowcap_grotto",
     "regionesanomalae:megabloom_garden",
     "regionesanomalae:pumpkin_fields"
   ]
