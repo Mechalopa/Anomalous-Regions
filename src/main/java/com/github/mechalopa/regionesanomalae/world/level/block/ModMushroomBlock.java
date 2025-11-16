@@ -30,13 +30,4 @@ public class ModMushroomBlock extends BushBlock
 	{
 		return state.isSolidRender(level, pos) || super.mayPlaceOn(state, level, pos);
 	}
-
-//	@Override
-//	protected boolean canSurvive(BlockState state, LevelReader level, BlockPos pos)
-//	{
-//		BlockPos blockpos = pos.below();
-//		BlockState blockstate = level.getBlockState(blockpos);
-//		TriState soilDecision = blockstate.canSustainPlant(level, blockpos, Direction.UP, state);
-//		return blockstate.is(BlockTags.MUSHROOM_GROW_BLOCK) ? true : soilDecision.isDefault() ? (level.getRawBrightness(pos, 0) < 13 && this.mayPlaceOn(blockstate, level, blockpos)) : soilDecision.isTrue();
-//	}
 }

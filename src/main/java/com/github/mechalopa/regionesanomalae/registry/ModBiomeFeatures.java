@@ -9,7 +9,6 @@ import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.HugeGl
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.LichenPatchFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.ModColumnsFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.ModSpikeFeature;
-import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.PillarFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.SingleCoralFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.SkullPoleFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.AllowedPlacementConfiguration;
@@ -30,12 +29,10 @@ import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.megabl
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
-import net.minecraft.world.level.levelgen.feature.configurations.SimpleBlockConfiguration;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-@SuppressWarnings("removal")
 public class ModBiomeFeatures
 {
 	private static final DeferredRegister<Feature<?>> REGISTRY = DeferredRegister.create(Registries.FEATURE, RegionesAnomalae.MODID);
@@ -45,7 +42,6 @@ public class ModBiomeFeatures
 	public static final Supplier<Feature<DeadCoralConfiguration>> DEAD_CORAL = REGISTRY.register("dead_coral", () -> new DeadCoralFeature(DeadCoralConfiguration.CODEC));
 	public static final Supplier<Feature<ModHugeMushroomConfiguration>> HUGE_GLOWCAP = REGISTRY.register("huge_glowcap", () -> new HugeGlowcapFeature(ModHugeMushroomConfiguration.CODEC));
 	public static final Supplier<Feature<LichenPatchConfiguration>> LICHEN_PATCH = REGISTRY.register("lichen_patch", () -> new LichenPatchFeature(LichenPatchConfiguration.CODEC));
-	public static final Supplier<Feature<SimpleBlockConfiguration>> PILLAR = REGISTRY.register("pillar", () -> new PillarFeature(SimpleBlockConfiguration.CODEC));
 	public static final Supplier<Feature<AllowedPlacementConfiguration>> SINGLE_CORAL = REGISTRY.register("single_coral", () -> new SingleCoralFeature(AllowedPlacementConfiguration.CODEC));
 	public static final Supplier<Feature<SkullPoleConfiguration>> SKULL_POLE = REGISTRY.register("skull_pole", () -> new SkullPoleFeature(SkullPoleConfiguration.CODEC));
 	public static final Supplier<Feature<ModSpikeConfiguration>> SPIKE = REGISTRY.register("spike", () -> new ModSpikeFeature(ModSpikeConfiguration.CODEC));

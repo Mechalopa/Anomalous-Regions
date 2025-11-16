@@ -18,6 +18,9 @@ public class ModConfiguredFeatures
 	public static final ResourceKey<ConfiguredFeature<?, ?>> DAISY_MEGABLOOM = createKey("daisy_megabloom");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> DANDELION_MEGABLOOM = createKey("dandelion_megabloom");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> POPPY_MEGABLOOM = createKey("poppy_megabloom");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_LIME_GLOWCAP_PLANTED = createKey("huge_lime_glowcap_planted");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_SKYBLUE_GLOWCAP_PLANTED = createKey("huge_skyblue_glowcap_planted");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_PINK_GLOWCAP_PLANTED = createKey("huge_pink_glowcap_planted");
 
 	private static ResourceKey<ConfiguredFeature<?, ?>> createKey(String name)
 	{

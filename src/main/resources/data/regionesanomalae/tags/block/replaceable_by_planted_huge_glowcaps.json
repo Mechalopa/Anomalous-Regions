@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "#regionesanomalae:replaceable_by_huge_glowcaps",
+    "#regionesanomalae:glowcap_blocks"
+  ]
+}

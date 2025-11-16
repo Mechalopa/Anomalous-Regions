@@ -16,6 +16,8 @@ public class ModTags
 		public static final TagKey<Block> GENERATABLE_DEAD_CORAL_BLOCKS = createBlockTag("generatable_dead_coral_blocks");
 		public static final TagKey<Block> GENERATABLE_DEAD_CORALS = createBlockTag("generatable_dead_corals");
 		public static final TagKey<Block> GENERATABLE_DEAD_WALL_CORALS = createBlockTag("generatable_dead_wall_corals");
+		public static final TagKey<Block> GLOWCAP_BLOCKS = createBlockTag("glowcap_blocks");
+		public static final TagKey<Block> GLOWCAP_STEMS = createBlockTag("glowcap_stems");
 		public static final TagKey<Block> GRIM_IRIS_PLANTABLE_ON = createBlockTag("grim_iris_plantable_on");
 		public static final TagKey<Block> GROWABLE_TO_ALLIUM_MEGABLOOM = createBlockTag("growable_to_allium_megabloom");
 		public static final TagKey<Block> GROWABLE_TO_CORNFLOWER_MEGABLOOM = createBlockTag("growable_to_cornflower_megabloom");
@@ -25,6 +27,9 @@ public class ModTags
 		public static final TagKey<Block> LICHEN = createBlockTag("lichen");
 		public static final TagKey<Block> MEGABLOOMING_SOILS = createBlockTag("megablooming_soils");
 		public static final TagKey<Block> MEGABLOOM_PETALS = createBlockTag("megabloom_petals");
+		public static final TagKey<Block> REPLACEABLE_BY_HUGE_GLOWCAPS = createBlockTag("replaceable_by_huge_glowcaps");
+		public static final TagKey<Block> REPLACEABLE_BY_MEGABLOOMS = createBlockTag("replaceable_by_megablooms");
+		public static final TagKey<Block> REPLACEABLE_BY_PLANTED_HUGE_GLOWCAPS = createBlockTag("replaceable_by_planted_huge_glowcaps");
 		public static final TagKey<Block> SOUL_LYCORIS_PLANTABLE_ON = createBlockTag("soul_lycoris_plantable_on");
 		public static final TagKey<Block> SPELLFLOWER_PLANTABLE_ON = createBlockTag("spellflower_plantable_on");
 		public static final TagKey<Block> TWISTING_DEAD_BUSH_MAY_PLACE_ON = createBlockTag("twisting_dead_bush_may_place_on");

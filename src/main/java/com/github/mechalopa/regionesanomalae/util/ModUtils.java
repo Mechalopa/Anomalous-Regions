@@ -37,16 +37,19 @@ public class ModUtils
 		return level.getSeaLevel();
 	}
 
+	@Deprecated
 	public static boolean hasSpreadableNeighbourPos(LevelReader level, BlockPos pos, BlockState state)
 	{
 		return getSpreadableNeighbourPos(Direction.Plane.HORIZONTAL.stream().toList(), level, pos, state).isPresent();
 	}
 
+	@Deprecated
 	public static Optional<BlockPos> findSpreadableNeighbourPos(LevelReader level, RandomSource random, BlockPos pos, BlockState state)
 	{
 		return getSpreadableNeighbourPos(Direction.Plane.HORIZONTAL.shuffledCopy(random), level, pos, state);
 	}
 
+	@Deprecated
 	private static Optional<BlockPos> getSpreadableNeighbourPos(List<Direction> list, LevelReader level, BlockPos pos, BlockState state)
 	{
 		for (Direction direction : list)

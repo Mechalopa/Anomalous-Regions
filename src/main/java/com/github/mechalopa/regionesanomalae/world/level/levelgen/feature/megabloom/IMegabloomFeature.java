@@ -1,11 +1,11 @@
 package com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.megabloom;
 
+import com.github.mechalopa.regionesanomalae.util.ModTags;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.IMegabloomConfiguration;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.BlockPos.MutableBlockPos;
 import net.minecraft.core.Direction;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelWriter;
@@ -132,7 +132,7 @@ public interface IMegabloomFeature
 						{
 							BlockState blockstate = level.getBlockState(mutablePos.setWithOffset(pos, l, j, i1));
 
-							if (!blockstate.isAir() && !blockstate.is(BlockTags.LEAVES))
+							if (!blockstate.isAir() && !blockstate.is(ModTags.BlockTags.REPLACEABLE_BY_MEGABLOOMS))
 							{
 								return false;
 							}

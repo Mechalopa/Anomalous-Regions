@@ -2,6 +2,7 @@ package com.github.mechalopa.regionesanomalae.world.level.block;
 
 import com.github.mechalopa.regionesanomalae.ModConfigs;
 import com.github.mechalopa.regionesanomalae.registry.ModBlocks;
+import com.github.mechalopa.regionesanomalae.util.ModTags;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
@@ -24,6 +25,12 @@ public class GlowcapBlock extends ModMushroomBlock implements BonemealableBlock,
 	public GlowcapBlock(BlockBehaviour.Properties properties)
 	{
 		super(properties);
+	}
+
+	@Override
+	protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos)
+	{
+		return state.is(ModTags.BlockTags.GLOWCAP_BLOCKS) || state.is(ModTags.BlockTags.GLOWCAP_STEMS) || super.mayPlaceOn(state, level, pos);
 	}
 
 	@Override

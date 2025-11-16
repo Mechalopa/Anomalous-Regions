@@ -11,6 +11,7 @@
         "Name": "regionesanomalae:skyblue_glowcap_block"
       }
     },
+    "chance_of_taller_stem": 0.0,
     "foliage_radius": 3,
     "stem_base_height": 4,
     "stem_height_rand": 3,

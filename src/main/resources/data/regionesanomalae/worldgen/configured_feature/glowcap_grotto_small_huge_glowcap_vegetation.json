@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": {
+      "feature": "regionesanomalae:underground_small_huge_lime_glowcap",
+      "placement": []
+    },
+    "features": [
+      {
+        "chance": 0.0125,
+        "feature": {
+          "feature": "regionesanomalae:underground_small_huge_pink_glowcap",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "regionesanomalae:underground_small_huge_skyblue_glowcap",
+          "placement": []
+        }
+      }
+    ]
+  }
+}
