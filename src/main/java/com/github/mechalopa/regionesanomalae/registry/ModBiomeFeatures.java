@@ -5,6 +5,7 @@ import java.util.function.Supplier;
 import com.github.mechalopa.regionesanomalae.RegionesAnomalae;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.BuriedBoneFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.DeadCoralFeature;
+import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.HugeGlowcapFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.LichenPatchFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.ModColumnsFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.ModSpikeFeature;
@@ -17,6 +18,7 @@ import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.config
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.DeadCoralConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.LichenPatchConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.ModColumnsConfiguration;
+import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.ModHugeMushroomConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.ModSpikeConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.SkullPoleConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.UnicolorMegabloomConfiguration;
@@ -41,6 +43,7 @@ public class ModBiomeFeatures
 	public static final Supplier<Feature<BuriedBoneConfiguration>> BURIED_BONE = REGISTRY.register("buried_bone", () -> new BuriedBoneFeature(BuriedBoneConfiguration.CODEC));
 	public static final Supplier<Feature<ModColumnsConfiguration>> COLUMNS = REGISTRY.register("columns", () -> new ModColumnsFeature(ModColumnsConfiguration.CODEC));
 	public static final Supplier<Feature<DeadCoralConfiguration>> DEAD_CORAL = REGISTRY.register("dead_coral", () -> new DeadCoralFeature(DeadCoralConfiguration.CODEC));
+	public static final Supplier<Feature<ModHugeMushroomConfiguration>> HUGE_GLOWCAP = REGISTRY.register("huge_glowcap", () -> new HugeGlowcapFeature(ModHugeMushroomConfiguration.CODEC));
 	public static final Supplier<Feature<LichenPatchConfiguration>> LICHEN_PATCH = REGISTRY.register("lichen_patch", () -> new LichenPatchFeature(LichenPatchConfiguration.CODEC));
 	public static final Supplier<Feature<SimpleBlockConfiguration>> PILLAR = REGISTRY.register("pillar", () -> new PillarFeature(SimpleBlockConfiguration.CODEC));
 	public static final Supplier<Feature<AllowedPlacementConfiguration>> SINGLE_CORAL = REGISTRY.register("single_coral", () -> new SingleCoralFeature(AllowedPlacementConfiguration.CODEC));

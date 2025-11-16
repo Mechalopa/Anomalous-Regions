@@ -1,6 +1,5 @@
 package com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.megabloom;
 
-import com.github.mechalopa.regionesanomalae.util.ModTags;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.IMegabloomConfiguration;
 
 import net.minecraft.core.BlockPos;
@@ -16,7 +15,6 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BeehiveBlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.levelgen.feature.Feature;
 
 public interface IMegabloomFeature
 {
@@ -33,7 +31,6 @@ public interface IMegabloomFeature
 		{
 			this.makePetals(level, random, pos, config, stemHeight, mutableblockpos);
 			this.placeTrunk(level, random, pos, config, stemHeight, mutableblockpos);
-
 			return true;
 		}
 	}
@@ -112,16 +109,14 @@ public interface IMegabloomFeature
 		return random.nextInt(config.stemHeightRand()) + config.stemBaseHeight();
 	}
 
-	public default boolean isValidPosition(LevelAccessor level, BlockPos pos, int stemHeight, BlockPos.MutableBlockPos mutablePos, IMegabloomConfiguration config)
+	public default boolean isValidPosition(WorldGenLevel level, BlockPos pos, int stemHeight, BlockPos.MutableBlockPos mutablePos, IMegabloomConfiguration config)
 	{
 		int i = pos.getY();
 		final int maxTotalHeight = stemHeight + this.getPetalHeight();
 
 		if (i >= level.getMinBuildHeight() + 1 && i + maxTotalHeight < level.getMaxBuildHeight())
 		{
-			BlockState blockstate = level.getBlockState(pos.below());
-
-			if (!Feature.isDirt(blockstate) && !blockstate.is(ModTags.BlockTags.MEGABLOOMING_SOILS))
+			if (!config.allowedPlacement().test(level, pos.below()))
 			{
 				return false;
 			}
@@ -135,9 +130,9 @@ public interface IMegabloomFeature
 					{
 						for (int i1 = -k; i1 <= k; i1++)
 						{
-							BlockState blockstate1 = level.getBlockState(mutablePos.setWithOffset(pos, l, j, i1));
+							BlockState blockstate = level.getBlockState(mutablePos.setWithOffset(pos, l, j, i1));
 
-							if (!blockstate1.isAir() && !blockstate1.is(BlockTags.LEAVES))
+							if (!blockstate.isAir() && !blockstate.is(BlockTags.LEAVES))
 							{
 								return false;
 							}

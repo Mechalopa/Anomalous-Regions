@@ -1,0 +1,27 @@
+{
+  "type": "regionesanomalae:huge_glowcap",
+  "config": {
+    "allowed_placement": {
+      "type": "minecraft:matching_block_tag",
+      "tag": "regionesanomalae:underground_huge_glowcap_placeable_world_gen"
+    },
+    "cap_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "regionesanomalae:pink_glowcap_block"
+      }
+    },
+    "foliage_radius": 3,
+    "stem_base_height": 4,
+    "stem_height_rand": 3,
+    "stem_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "regionesanomalae:pink_glowcap_stem",
+        "Properties": {
+          "axis": "y"
+        }
+      }
+    }
+  }
+}
