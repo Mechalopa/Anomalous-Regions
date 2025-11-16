@@ -34,10 +34,16 @@ public class ModItems
 	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new BlockItem(ModBlocks.SOUL_LYCORIS.get(), new Item.Properties()));
 	public static final Supplier<Item> GRIM_IRIS = REGISTRY.register("grim_iris", () -> new DoubleHighBlockItem(ModBlocks.GRIM_IRIS.get(), new Item.Properties()));
 	public static final Supplier<Item> RAINBOW_PETALS = REGISTRY.register("rainbow_petals", () -> new BlockItem(ModBlocks.RAINBOW_PETALS.get(), new Item.Properties()));
+	public static final Supplier<Item> LIME_GLOWCAP_STEM = REGISTRY.register("lime_glowcap_stem", () -> new BlockItem(ModBlocks.LIME_GLOWCAP_STEM.get(), new Item.Properties()));
+	public static final Supplier<Item> LIME_GLOWCAP_BLOCK = REGISTRY.register("lime_glowcap_block", () -> new BlockItem(ModBlocks.LIME_GLOWCAP_BLOCK.get(), new Item.Properties()));
 	public static final Supplier<Item> LIME_GLOWCAP = REGISTRY.register("lime_glowcap", () -> new BlockItem(ModBlocks.LIME_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_LIME_GLOWCAP = REGISTRY.register("tall_lime_glowcap", () -> new DoubleHighBlockItem(ModBlocks.TALL_LIME_GLOWCAP.get(), new Item.Properties()));
+	public static final Supplier<Item> SKYBLUE_GLOWCAP_STEM = REGISTRY.register("skyblue_glowcap_stem", () -> new BlockItem(ModBlocks.SKYBLUE_GLOWCAP_STEM.get(), new Item.Properties()));
+	public static final Supplier<Item> SKYBLUE_GLOWCAP_BLOCK = REGISTRY.register("skyblue_glowcap_block", () -> new BlockItem(ModBlocks.SKYBLUE_GLOWCAP_BLOCK.get(), new Item.Properties()));
 	public static final Supplier<Item> SKYBLUE_GLOWCAP = REGISTRY.register("skyblue_glowcap", () -> new BlockItem(ModBlocks.SKYBLUE_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_SKYBLUE_GLOWCAP = REGISTRY.register("tall_skyblue_glowcap", () -> new DoubleHighBlockItem(ModBlocks.TALL_SKYBLUE_GLOWCAP.get(), new Item.Properties()));
+	public static final Supplier<Item> PINK_GLOWCAP_STEM = REGISTRY.register("pink_glowcap_stem", () -> new BlockItem(ModBlocks.PINK_GLOWCAP_STEM.get(), new Item.Properties()));
+	public static final Supplier<Item> PINK_GLOWCAP_BLOCK = REGISTRY.register("pink_glowcap_block", () -> new BlockItem(ModBlocks.PINK_GLOWCAP_BLOCK.get(), new Item.Properties()));
 	public static final Supplier<Item> PINK_GLOWCAP = REGISTRY.register("pink_glowcap", () -> new BlockItem(ModBlocks.PINK_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> TALL_PINK_GLOWCAP = REGISTRY.register("tall_pink_glowcap", () -> new DoubleHighBlockItem(ModBlocks.TALL_PINK_GLOWCAP.get(), new Item.Properties()));
 	public static final Supplier<Item> GHOST_LICHEN = REGISTRY.register("ghost_lichen", () -> new BlockItem(ModBlocks.GHOST_LICHEN.get(), new Item.Properties()));

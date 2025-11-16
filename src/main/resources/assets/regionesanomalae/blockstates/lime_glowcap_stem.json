@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "regionesanomalae:block/lime_glowcap_stem_horizontal",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "regionesanomalae:block/lime_glowcap_stem"
+    },
+    "axis=z": {
+      "model": "regionesanomalae:block/lime_glowcap_stem_horizontal",
+      "x": 90
+    }
+  }
+}

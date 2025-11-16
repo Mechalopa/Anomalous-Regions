@@ -21,6 +21,11 @@
       }
     },
     {
+      "type": "minecraft:surface_relative_threshold_filter",
+      "heightmap": "WORLD_SURFACE_WG",
+      "max_inclusive": -4
+    },
+    {
       "type": "minecraft:biome"
     }
   ]

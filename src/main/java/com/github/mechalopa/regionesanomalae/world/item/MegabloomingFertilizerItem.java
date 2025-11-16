@@ -98,7 +98,7 @@ public class MegabloomingFertilizerItem extends Item
 		BlockState blockstate = level.getBlockState(pos);
 		BlockState blockstate1 = level.getBlockState(pos.below());
 
-		if (blockstate1.is(ModTags.BlockTags.MEGABLOOM_GROW_BLOCK))
+		if (blockstate1.is(ModTags.BlockTags.MEGABLOOMING_SOILS))
 		{
 			ResourceKey<ConfiguredFeature<?, ?>> megabloomfeaturekey = getMegabloomFeatureKey(blockstate);
 

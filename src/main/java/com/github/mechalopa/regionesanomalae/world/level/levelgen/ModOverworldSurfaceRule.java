@@ -74,15 +74,8 @@ public class ModOverworldSurfaceRule
 			)),
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.SPIKY_REEFS), STONE)
 		);
-		SurfaceRules.RuleSource rulesource4 = SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.BONEYARD), SurfaceRules.sequence(
-			SurfaceRules.ifTrue(conditionsource6, STONE),
-			SurfaceRules.ifTrue(conditionsource7, rulesource1),
-			SurfaceRules.ifTrue(conditionsource8, STONE),
-			SANDSTONE
-		));
 		SurfaceRules.RuleSource rulesource5 = SurfaceRules.sequence(
-			SurfaceRules.ifTrue(
-				SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS),
 				SurfaceRules.sequence(
 					SurfaceRules.ifTrue(conditionsource10, PACKED_ICE),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.POWDER_SNOW, 0.48D, 0.52D), SurfaceRules.ifTrue(conditionsource9, POWDER_SNOW)),
@@ -91,9 +84,15 @@ public class ModOverworldSurfaceRule
 				)
 			),
 			rulesource3,
-			rulesource4,
-			SurfaceRules.ifTrue(
-				SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.BONEYARD),
+				SurfaceRules.sequence(
+					SurfaceRules.ifTrue(conditionsource6, rulesource2),
+					SurfaceRules.ifTrue(conditionsource7, rulesource1),
+					SurfaceRules.ifTrue(conditionsource8, rulesource2),
+					SANDSTONE
+				)
+			),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS),
 				SurfaceRules.sequence(
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.3125D, -0.125D), SurfaceRules.ifTrue(conditionsource9, rulesource2)),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0625D, 0.0125D), SurfaceRules.ifTrue(conditionsource9, SOUL_SOIL))
@@ -101,8 +100,7 @@ public class ModOverworldSurfaceRule
 			)
 		);
 		SurfaceRules.RuleSource rulesource6 = SurfaceRules.sequence(
-			SurfaceRules.ifTrue(
-				SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS),
 				SurfaceRules.sequence(
 					SurfaceRules.ifTrue(conditionsource10, PACKED_ICE),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.POWDER_SNOW, 0.45D, 0.56D), SurfaceRules.ifTrue(conditionsource9, POWDER_SNOW)),
@@ -111,9 +109,16 @@ public class ModOverworldSurfaceRule
 				)
 			),
 			rulesource3,
-			rulesource4,
-			SurfaceRules.ifTrue(
-				SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.BONEYARD),
+				SurfaceRules.sequence(
+					SurfaceRules.ifTrue(conditionsource6, rulesource2),
+					SurfaceRules.ifTrue(conditionsource7, rulesource1),
+					SurfaceRules.ifTrue(conditionsource8, rulesource2),
+					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, 0.0D, 0.0025D), rulesource1),
+					SANDSTONE
+				)
+			),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS),
 				SurfaceRules.sequence(
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.325D, -0.25D), SurfaceRules.ifTrue(conditionsource9, rulesource)),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.1D, -0.0175D), SurfaceRules.ifTrue(conditionsource9, SOUL_SOIL)),
@@ -123,21 +128,15 @@ public class ModOverworldSurfaceRule
 					COARSE_DIRT
 				)
 			),
-			SurfaceRules.ifTrue(
-				SurfaceRules.isBiome(ModBiomes.PUMPKIN_FIELDS),
-				SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0125D, 0.0025D), COARSE_DIRT))
-			)
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.PUMPKIN_FIELDS), SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0125D, 0.0025D), COARSE_DIRT))
 		);
 		SurfaceRules.RuleSource rulesource7 = SurfaceRules.sequence(
-			SurfaceRules.ifTrue(
-				SurfaceRules.isBiome(ModBiomes.ELDRITCH_VALLEY),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.ELDRITCH_VALLEY),
 				SurfaceRules.sequence(
-					SurfaceRules.ifTrue(
-						SurfaceRules.ON_FLOOR,
+					SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR,
 						SurfaceRules.sequence(
 							SurfaceRules.ifTrue(conditionsource, BLUE_TERRACOTTA),
-							SurfaceRules.ifTrue(
-								conditionsource2,
+							SurfaceRules.ifTrue(conditionsource2,
 								SurfaceRules.sequence(
 									SurfaceRules.ifTrue(conditionsource6, CYAN_TERRACOTTA),
 									SurfaceRules.ifTrue(conditionsource7, CYAN_TERRACOTTA),
@@ -145,8 +144,7 @@ public class ModOverworldSurfaceRule
 									eldritchBandlands()
 								)
 							),
-							SurfaceRules.ifTrue(
-								conditionsource4,
+							SurfaceRules.ifTrue(conditionsource4,
 								SurfaceRules.sequence(
 									SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, SANDSTONE),
 									SurfaceRules.ifTrue(surfaceNoiseAbove(1.75D), LIGHT_GRAY_TERRACOTTA),
@@ -159,8 +157,7 @@ public class ModOverworldSurfaceRule
 							rulesource2
 						)
 					),
-					SurfaceRules.ifTrue(
-						conditionsource1,
+					SurfaceRules.ifTrue(conditionsource1,
 						SurfaceRules.sequence(
 							SurfaceRules.ifTrue(conditionsource3, SurfaceRules.ifTrue(SurfaceRules.not(conditionsource2), BLUE_TERRACOTTA)),
 							eldritchBandlands()
@@ -169,11 +166,8 @@ public class ModOverworldSurfaceRule
 					SurfaceRules.ifTrue(SurfaceRules.UNDER_FLOOR, SurfaceRules.ifTrue(conditionsource5, WHITE_TERRACOTTA))
 				)
 			),
-			SurfaceRules.ifTrue(
-				SurfaceRules.ON_FLOOR, SurfaceRules.ifTrue(conditionsource4, rulesource6)
-			),
-			SurfaceRules.ifTrue(
-				conditionsource5,
+			SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, SurfaceRules.ifTrue(conditionsource4, rulesource6)),
+			SurfaceRules.ifTrue(conditionsource5,
 				SurfaceRules.sequence(
 					SurfaceRules.ifTrue(SurfaceRules.UNDER_FLOOR, rulesource5),
 					SurfaceRules.ifTrue(SurfaceRules.VERY_DEEP_UNDER_FLOOR,
@@ -190,12 +184,8 @@ public class ModOverworldSurfaceRule
 					)
 				)
 			),
-			SurfaceRules.ifTrue(
-				SurfaceRules.stoneDepthCheck(0, true, 12, CaveSurface.FLOOR), SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS), SurfaceRules.ifTrue(conditionsource5, BLUE_ICE))
-			),
-			SurfaceRules.ifTrue(
-				SurfaceRules.ON_FLOOR, SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS), STONE)
-			)
+			SurfaceRules.ifTrue(SurfaceRules.stoneDepthCheck(0, true, 12, CaveSurface.FLOOR), SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS), SurfaceRules.ifTrue(conditionsource5, BLUE_ICE))),
+			SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS), STONE))
 		);
 		SurfaceRules.RuleSource rulesource8 = SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), rulesource7);
 		return SurfaceRules.sequence(rulesource8);

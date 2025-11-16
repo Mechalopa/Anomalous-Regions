@@ -2,11 +2,15 @@
   "feature": "regionesanomalae:sandstone_columns_boneyard",
   "placement": [
     {
+      "type": "minecraft:rarity_filter",
+      "chance": 2
+    },
+    {
       "type": "minecraft:count",
       "count": {
         "type": "minecraft:uniform",
-        "max_inclusive": 6,
-        "min_inclusive": 3
+        "max_inclusive": 5,
+        "min_inclusive": 2
       }
     },
     {

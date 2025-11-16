@@ -121,7 +121,7 @@ public interface IMegabloomFeature
 		{
 			BlockState blockstate = level.getBlockState(pos.below());
 
-			if (!Feature.isDirt(blockstate) && !blockstate.is(ModTags.BlockTags.MEGABLOOM_GROW_BLOCK))
+			if (!Feature.isDirt(blockstate) && !blockstate.is(ModTags.BlockTags.MEGABLOOMING_SOILS))
 			{
 				return false;
 			}

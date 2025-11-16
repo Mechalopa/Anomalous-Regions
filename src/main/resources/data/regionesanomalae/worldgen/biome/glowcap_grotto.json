@@ -78,10 +78,10 @@
       "minecraft:spring_lava"
     ],
     [
-      "regionesanomalae:glow_lichen_patch",
       "minecraft:glow_lichen",
       "regionesanomalae:glowcap_grotto_ceiling_vegetation",
       "regionesanomalae:glowcap_grotto_vegetation",
+      "regionesanomalae:glow_lichen_patch",
       "minecraft:trees_plains",
       "minecraft:flower_default",
       "minecraft:patch_grass_badlands",

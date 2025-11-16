@@ -23,7 +23,7 @@ public class ModTags
 		public static final TagKey<Block> GROWABLE_TO_DANDELION_MEGABLOOM = createBlockTag("growable_to_dandelion_megabloom");
 		public static final TagKey<Block> GROWABLE_TO_POPPY_MEGABLOOM = createBlockTag("growable_to_poppy_megabloom");
 		public static final TagKey<Block> LICHEN = createBlockTag("lichen");
-		public static final TagKey<Block> MEGABLOOM_GROW_BLOCK = createBlockTag("megabloom_grow_block");
+		public static final TagKey<Block> MEGABLOOMING_SOILS = createBlockTag("megablooming_soils");
 		public static final TagKey<Block> MEGABLOOM_PETALS = createBlockTag("megabloom_petals");
 		public static final TagKey<Block> SOUL_LYCORIS_PLANTABLE_ON = createBlockTag("soul_lycoris_plantable_on");
 		public static final TagKey<Block> SPELLFLOWER_PLANTABLE_ON = createBlockTag("spellflower_plantable_on");
