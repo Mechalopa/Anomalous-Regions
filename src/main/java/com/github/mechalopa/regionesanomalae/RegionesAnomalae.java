@@ -7,6 +7,7 @@ import com.github.mechalopa.regionesanomalae.registry.ModBiomeFeatures;
 import com.github.mechalopa.regionesanomalae.registry.ModBlocks;
 import com.github.mechalopa.regionesanomalae.registry.ModCreativeModeTabs;
 import com.github.mechalopa.regionesanomalae.registry.ModItems;
+import com.github.mechalopa.regionesanomalae.registry.ModParticleTypes;
 import com.github.mechalopa.regionesanomalae.registry.ModStructurePieceTypes;
 import com.github.mechalopa.regionesanomalae.registry.ModStructureTypes;
 import com.mojang.logging.LogUtils;
@@ -41,6 +42,7 @@ public class RegionesAnomalae
 		ModBiomeFeatures.register(modEventBus);
 		ModCreativeModeTabs.register(modEventBus);
 		ModItems.register(modEventBus);
+		ModParticleTypes.register(modEventBus);
 		ModStructurePieceTypes.register(modEventBus);
 		ModStructureTypes.register(modEventBus);
 	}

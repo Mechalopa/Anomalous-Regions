@@ -1,10 +1,10 @@
 package com.github.mechalopa.regionesanomalae.world.level.block;
 
+import com.github.mechalopa.regionesanomalae.registry.ModParticleTypes;
 import com.github.mechalopa.regionesanomalae.util.ModTags;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
-import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.level.BlockGetter;
@@ -37,17 +37,15 @@ public class SpellflowerBlock extends ModFlowerBlock
 	{
 		VoxelShape voxelshape = this.getShape(state, level, pos, CollisionContext.empty());
 		Vec3 vec3 = voxelshape.bounds().getCenter();
-		double d0 = vec3.x();
-		double d1 = vec3.z();
+		double d0 = pos.getX() + vec3.x();
+		double d1 = pos.getZ() + vec3.z();
 
-		for (int i = 0; i < 5; i++)
+		for (int i = random.nextInt(2); i < 3; i++)
 		{
-			if (random.nextInt(8) == 0)
-			{
-				double d2 = random.nextDouble() * Math.PI * 2.0D;
-				float f = 1.0F + random.nextFloat() * 1.5F;
-				level.addParticle(ParticleTypes.ENCHANT, pos.getX() + d0, pos.getY() + 2.0D, pos.getZ() + d1, (float)Math.cos(d2) * f, -random.nextFloat() - random.nextFloat(), (float)Math.sin(d2) * f);
-			}
+			double d2 = (random.nextDouble() - 0.5D) * 2.0D;
+			double d3 = random.nextDouble() - 0.25D;
+			double d4 = (random.nextDouble() - 0.5D) * 2.0D;
+			level.addParticle(ModParticleTypes.ENCHANTMENT_PORTAL.get(), d0 + (random.nextDouble() - 0.5D) * 2.0D, pos.getY() - 0.25D + random.nextDouble() * 2.0D, d1 + (random.nextDouble() - 0.5D) * 2.0D, d2, d3, d4);
 		}
 	}
 
