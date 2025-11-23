@@ -6,7 +6,7 @@
       "count": {
         "type": "minecraft:uniform",
         "max_inclusive": 75,
-        "min_inclusive": 64
+        "min_inclusive": 48
       }
     },
     {
@@ -45,7 +45,7 @@
         ]
       },
       "direction_of_search": "down",
-      "max_steps": 16,
+      "max_steps": 12,
       "target_condition": {
         "type": "minecraft:all_of",
         "predicates": [
