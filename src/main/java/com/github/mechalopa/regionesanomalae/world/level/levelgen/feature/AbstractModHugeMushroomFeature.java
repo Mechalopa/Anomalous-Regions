@@ -5,7 +5,6 @@ import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.BlockPos.MutableBlockPos;
-import net.minecraft.core.Direction;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.WorldGenLevel;
@@ -48,7 +47,7 @@ public abstract class AbstractModHugeMushroomFeature extends Feature<ModHugeMush
 	{
 		for (int i = 0; i < stemHeight; i++)
 		{
-			mutablePos.set(pos).move(Direction.UP, i);
+			mutablePos.set(pos).move(config.surface().getDirection().getOpposite(), i);
 
 			if (!level.getBlockState(mutablePos).isSolidRender(level, mutablePos))
 			{
@@ -71,26 +70,27 @@ public abstract class AbstractModHugeMushroomFeature extends Feature<ModHugeMush
 
 	protected boolean isValidPosition(WorldGenLevel level, BlockPos pos, int stemHeight, BlockPos.MutableBlockPos mutablePos, ModHugeMushroomConfiguration config)
 	{
-		int i = pos.getY();
+		final int i = pos.getY();
 		final int maxTotalHeight = stemHeight + this.getFoliageHeight();
+		final int j = (config.surface().getY() - 1) / -2;
 
-		if (i >= level.getMinBuildHeight() + 1 && i + maxTotalHeight < level.getMaxBuildHeight())
+		if (i + (maxTotalHeight * (j - 1)) >= level.getMinBuildHeight() + 1 && i + (maxTotalHeight * j) < level.getMaxBuildHeight())
 		{
-			if (!config.allowedPlacement().test(level, pos.below()))
+			if (!config.allowedPlacement().test(level, pos.above(config.surface().getY())))
 			{
 				return false;
 			}
 			else
 			{
-				for (int j = 0; j <= maxTotalHeight; j++)
+				for (int k = 0; k <= maxTotalHeight; k++)
 				{
-					int k = this.getTreeRadiusForHeight(config.stemBaseHeight(), config.foliageRadius(), j);
+					int l = this.getTreeRadiusForHeight(config.stemBaseHeight(), config.foliageRadius(), k);
 
-					for (int l = -k; l <= k; l++)
+					for (int i1 = -l; i1 <= l; i1++)
 					{
-						for (int i1 = -k; i1 <= k; i1++)
+						for (int j1 = -l; j1 <= l; j1++)
 						{
-							if (!this.validState(level.getBlockState(mutablePos.setWithOffset(pos, l, j, i1)), config.planted()))
+							if (!this.validState(level.getBlockState(mutablePos.setWithOffset(pos, i1, k * -config.surface().getY(), j1)), config.planted()))
 							{
 								return false;
 							}

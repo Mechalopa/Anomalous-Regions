@@ -1,7 +1,10 @@
 {
   "replace": false,
   "values": [
+    "#minecraft:base_stone_overworld",
     "#minecraft:dirt",
-    "#c:cobblestones/mossy"
+    "#c:cobblestones/normal",
+    "#c:cobblestones/mossy",
+    "minecraft:calcite"
   ]
 }

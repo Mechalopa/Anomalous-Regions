@@ -1,37 +1,36 @@
 package com.github.mechalopa.regionesanomalae.world.level.levelgen.feature;
 
-import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.AllowedPlacementConfiguration;
+import com.github.mechalopa.regionesanomalae.util.ModUtils;
+import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.SingleCoralConfiguration;
 import com.mojang.serialization.Codec;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.BaseCoralWallFanBlock;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 
-public class SingleCoralFeature extends Feature<AllowedPlacementConfiguration>
+public class SingleCoralFeature extends Feature<SingleCoralConfiguration>
 {
-	public SingleCoralFeature(Codec<AllowedPlacementConfiguration> codec)
+	public SingleCoralFeature(Codec<SingleCoralConfiguration> codec)
 	{
 		super(codec);
 	}
 
 	@Override
-	public boolean place(FeaturePlaceContext<AllowedPlacementConfiguration> context)
+	public boolean place(FeaturePlaceContext<SingleCoralConfiguration> context)
 	{
-		AllowedPlacementConfiguration config = context.config();
+		SingleCoralConfiguration config = context.config();
 		BlockPos blockpos = context.origin();
 		WorldGenLevel worldgenlevel = context.level();
 		RandomSource random = context.random();
 
-		if (random.nextFloat() >= config.probability() || !worldgenlevel.getBlockState(blockpos).is(Blocks.WATER))
+		if (random.nextFloat() >= config.probability() || !config.target().test(worldgenlevel, blockpos))
 		{
 			return false;
 		}
@@ -47,8 +46,8 @@ public class SingleCoralFeature extends Feature<AllowedPlacementConfiguration>
 					{
 						if (direction.getAxis().getPlane() == Direction.Plane.HORIZONTAL)
 						{
-							BuiltInRegistries.BLOCK.getRandomElementOf(BlockTags.WALL_CORALS, random).map(Holder::value).ifPresent(p -> {
-								BlockState blockstate = p.defaultBlockState();
+							BuiltInRegistries.BLOCK.getRandomElementOf(config.wallCoralTag(), random).map(Holder::value).ifPresent(p -> {
+								BlockState blockstate = ModUtils.tryWaterlogged(worldgenlevel, blockpos, p.defaultBlockState());
 
 								if (blockstate.hasProperty(BaseCoralWallFanBlock.FACING))
 								{
@@ -60,7 +59,7 @@ public class SingleCoralFeature extends Feature<AllowedPlacementConfiguration>
 						}
 						else
 						{
-							BuiltInRegistries.BLOCK.getRandomElementOf(BlockTags.CORALS, random).map(Holder::value).ifPresent(p -> worldgenlevel.setBlock(blockpos, p.defaultBlockState(), 2));
+							BuiltInRegistries.BLOCK.getRandomElementOf(config.coralTag(), random).map(Holder::value).ifPresent(p -> worldgenlevel.setBlock(blockpos, ModUtils.tryWaterlogged(worldgenlevel, blockpos, p.defaultBlockState()), 2));
 						}
 
 						return true;

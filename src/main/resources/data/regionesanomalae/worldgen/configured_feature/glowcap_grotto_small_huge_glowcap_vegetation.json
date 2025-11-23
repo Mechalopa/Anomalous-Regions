@@ -1,24 +1,48 @@
 {
-  "type": "minecraft:random_selector",
+  "type": "regionesanomalae:weighted_selector",
   "config": {
-    "default": {
-      "feature": "regionesanomalae:underground_small_huge_lime_glowcap",
-      "placement": []
-    },
-    "features": [
+    "entries": [
       {
-        "chance": 0.0125,
         "feature": {
-          "feature": "regionesanomalae:underground_small_huge_pink_glowcap",
+          "feature": "regionesanomalae:underground_small_huge_lime_glowcap",
           "placement": []
-        }
+        },
+        "weight": 26
       },
       {
-        "chance": 0.1,
+        "feature": {
+          "feature": "regionesanomalae:underground_small_huge_lime_glowcap_2",
+          "placement": []
+        },
+        "weight": 26
+      },
+      {
         "feature": {
           "feature": "regionesanomalae:underground_small_huge_skyblue_glowcap",
           "placement": []
-        }
+        },
+        "weight": 7
+      },
+      {
+        "feature": {
+          "feature": "regionesanomalae:underground_small_huge_skyblue_glowcap_2",
+          "placement": []
+        },
+        "weight": 7
+      },
+      {
+        "feature": {
+          "feature": "regionesanomalae:underground_small_huge_pink_glowcap",
+          "placement": []
+        },
+        "weight": 2
+      },
+      {
+        "feature": {
+          "feature": "regionesanomalae:underground_small_huge_pink_glowcap_2",
+          "placement": []
+        },
+        "weight": 2
       }
     ]
   }

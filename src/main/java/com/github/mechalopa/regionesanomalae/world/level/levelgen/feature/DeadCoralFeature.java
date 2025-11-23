@@ -17,9 +17,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.BaseCoralWallFanBlock;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.feature.FeaturePlaceContext;
 
@@ -185,27 +183,13 @@ public class DeadCoralFeature extends Feature<DeadCoralConfiguration>
 
 	private void placeRandomDeadCoral(LevelAccessor level, RandomSource random, BlockPos pos)
 	{
-		BuiltInRegistries.BLOCK.getRandomElementOf(ModTags.BlockTags.GENERATABLE_DEAD_CORALS, random).map(Holder::value).ifPresent(p -> {
-			BlockState blockstate = p.defaultBlockState();
-
-			if (blockstate.hasProperty(BlockStateProperties.WATERLOGGED) && !level.getBlockState(pos).is(Blocks.WATER))
-			{
-				blockstate = blockstate.setValue(BlockStateProperties.WATERLOGGED, Boolean.valueOf(false));
-			}
-
-			level.setBlock(pos, blockstate, 2);
-		});
+		BuiltInRegistries.BLOCK.getRandomElementOf(ModTags.BlockTags.GENERATABLE_DEAD_CORALS, random).map(Holder::value).ifPresent(p -> level.setBlock(pos, ModUtils.tryWaterlogged(level, pos, p.defaultBlockState()), 2));
 	}
 
 	private void placeRandomDeadWallCoral(LevelAccessor level, RandomSource random, BlockPos pos, Direction direction)
 	{
 		BuiltInRegistries.BLOCK.getRandomElementOf(ModTags.BlockTags.GENERATABLE_DEAD_WALL_CORALS, random).map(Holder::value).ifPresent(p -> {
-			BlockState blockstate = p.defaultBlockState();
-
-			if (blockstate.hasProperty(BlockStateProperties.WATERLOGGED) && !level.getBlockState(pos).is(Blocks.WATER))
-			{
-				blockstate = blockstate.setValue(BlockStateProperties.WATERLOGGED, Boolean.valueOf(false));
-			}
+			BlockState blockstate = ModUtils.tryWaterlogged(level, pos, p.defaultBlockState());
 
 			if (blockstate.hasProperty(BaseCoralWallFanBlock.FACING))
 			{

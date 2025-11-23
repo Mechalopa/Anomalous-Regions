@@ -10,7 +10,9 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.levelgen.feature.DripstoneUtils;
+import net.minecraft.world.level.material.Fluids;
 
 public class ModUtils
 {
@@ -29,6 +31,21 @@ public class ModUtils
 	public static boolean isEmptyOrWaterOrLava(LevelAccessor level, BlockPos pos)
 	{
 		return level.isStateAtPosition(pos, DripstoneUtils::isEmptyOrWaterOrLava);
+	}
+
+	public static BlockState tryWaterlogged(LevelAccessor level, BlockPos pos, BlockState state)
+	{
+		if (state.hasProperty(BlockStateProperties.WATERLOGGED))
+		{
+			boolean flag = level.getFluidState(pos).getType() == Fluids.WATER;
+
+			if (state.getValue(BlockStateProperties.WATERLOGGED).booleanValue() ^ flag)
+			{
+				return state.setValue(BlockStateProperties.WATERLOGGED, Boolean.valueOf(flag));
+			}
+		}
+
+		return state;
 	}
 
 	@SuppressWarnings("deprecation")

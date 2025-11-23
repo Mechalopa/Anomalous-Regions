@@ -6,6 +6,7 @@ import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfiguration;
 import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvider;
+import net.minecraft.world.level.levelgen.placement.CaveSurface;
 
 public class ModHugeMushroomConfiguration implements FeatureConfiguration
 {
@@ -17,7 +18,8 @@ public class ModHugeMushroomConfiguration implements FeatureConfiguration
 			Codec.BOOL.fieldOf("planted").orElse(false).forGetter(p1 -> p1.planted),
 			Codec.intRange(0, 32).fieldOf("stem_base_height").forGetter(p1 -> p1.stemBaseHeight),
 			Codec.intRange(0, 24).fieldOf("stem_height_rand").forGetter(p1 -> p1.stemHeightRand),
-			BlockStateProvider.CODEC.fieldOf("stem_provider").forGetter(p1 -> p1.stemProvider)
+			BlockStateProvider.CODEC.fieldOf("stem_provider").forGetter(p1 -> p1.stemProvider),
+            CaveSurface.CODEC.fieldOf("surface").orElse(CaveSurface.FLOOR).forGetter(p1 -> p1.surface)
 			).apply(p, ModHugeMushroomConfiguration::new));
 
 	private final BlockPredicate allowedPlacement;
@@ -28,8 +30,9 @@ public class ModHugeMushroomConfiguration implements FeatureConfiguration
 	private final int stemBaseHeight;
 	private final int stemHeightRand;
 	private final BlockStateProvider stemProvider;
+	private final CaveSurface surface;
 
-	public ModHugeMushroomConfiguration(BlockPredicate allowedPlacement, BlockStateProvider capProvider, float chanceOfTallerStem, int foliageRadius, boolean planted, int stemBaseHeight, int stemHeightRand, BlockStateProvider stemProvider)
+	public ModHugeMushroomConfiguration(BlockPredicate allowedPlacement, BlockStateProvider capProvider, float chanceOfTallerStem, int foliageRadius, boolean planted, int stemBaseHeight, int stemHeightRand, BlockStateProvider stemProvider, CaveSurface surface)
 	{
 		this.allowedPlacement = allowedPlacement;
 		this.capProvider = capProvider;
@@ -39,6 +42,7 @@ public class ModHugeMushroomConfiguration implements FeatureConfiguration
 		this.stemBaseHeight = stemBaseHeight;
 		this.stemHeightRand = stemHeightRand;
 		this.stemProvider = stemProvider;
+		this.surface = surface;
 	}
 
 	public BlockPredicate allowedPlacement()
@@ -79,5 +83,10 @@ public class ModHugeMushroomConfiguration implements FeatureConfiguration
 	public BlockStateProvider stemProvider()
 	{
 		return this.stemProvider;
+	}
+
+	public CaveSurface surface()
+	{
+		return this.surface;
 	}
 }

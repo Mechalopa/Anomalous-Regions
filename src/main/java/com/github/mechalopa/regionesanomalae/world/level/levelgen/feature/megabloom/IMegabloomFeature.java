@@ -111,7 +111,7 @@ public interface IMegabloomFeature
 
 	public default boolean isValidPosition(WorldGenLevel level, BlockPos pos, int stemHeight, BlockPos.MutableBlockPos mutablePos, IMegabloomConfiguration config)
 	{
-		int i = pos.getY();
+		final int i = pos.getY();
 		final int maxTotalHeight = stemHeight + this.getPetalHeight();
 
 		if (i >= level.getMinBuildHeight() + 1 && i + maxTotalHeight < level.getMaxBuildHeight())
