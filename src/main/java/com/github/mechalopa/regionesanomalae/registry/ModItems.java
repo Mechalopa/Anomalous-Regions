@@ -19,6 +19,8 @@ public class ModItems
 
 	public static final Supplier<Item> MYSTICAL_BIRCH_LEAVES = REGISTRY.register("mystical_birch_leaves", () -> new BlockItem(ModBlocks.MYSTICAL_BIRCH_LEAVES.get(), new Item.Properties()));
 	public static final Supplier<Item> MYSTICAL_BIRCH_SAPLING = REGISTRY.register("mystical_birch_sapling", () -> new BlockItem(ModBlocks.MYSTICAL_BIRCH_SAPLING.get(), new Item.Properties()));
+	public static final Supplier<Item> SPOOKY_SPRUCE_LOG = REGISTRY.register("spooky_spruce_log", () -> new BlockItem(ModBlocks.SPOOKY_SPRUCE_LOG.get(), new Item.Properties()));
+	public static final Supplier<Item> SPOOKY_SPRUCE_WOOD = REGISTRY.register("spooky_spruce_wood", () -> new BlockItem(ModBlocks.SPOOKY_SPRUCE_WOOD.get(), new Item.Properties()));
 	public static final Supplier<Item> SPOOKY_SPRUCE_LEAVES = REGISTRY.register("spooky_spruce_leaves", () -> new BlockItem(ModBlocks.SPOOKY_SPRUCE_LEAVES.get(), new Item.Properties()));
 	public static final Supplier<Item> SPOOKY_SPRUCE_SAPLING = REGISTRY.register("spooky_spruce_sapling", () -> new BlockItem(ModBlocks.SPOOKY_SPRUCE_SAPLING.get(), new Item.Properties()));
 	public static final Supplier<Item> MEGABLOOM_STEM = REGISTRY.register("megabloom_stem", () -> new BlockItem(ModBlocks.MEGABLOOM_STEM.get(), new Item.Properties()));

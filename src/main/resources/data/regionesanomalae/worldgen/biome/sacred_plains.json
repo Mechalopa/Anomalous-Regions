@@ -107,6 +107,12 @@
     "axolotls": [],
     "creature": [
       {
+        "type": "minecraft:fox",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 2
+      },
+      {
         "type": "minecraft:rabbit",
         "maxCount": 3,
         "minCount": 2,

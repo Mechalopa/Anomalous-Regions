@@ -17,6 +17,7 @@ import com.github.mechalopa.regionesanomalae.world.level.block.ModFlowerBedBlock
 import com.github.mechalopa.regionesanomalae.world.level.block.ModFlowerPotBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.ModLeavesBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.ModLichenBlock;
+import com.github.mechalopa.regionesanomalae.world.level.block.ModLogBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.ModSaplingBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.SoulLycorisBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.SpellflowerBlock;
@@ -44,6 +45,8 @@ public class ModBlocks
 
 	public static final Supplier<Block> MYSTICAL_BIRCH_LEAVES = REGISTRY.register("mystical_birch_leaves", () -> new ModLeavesBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_CYAN).sound(SoundType.GRASS)));
 	public static final Supplier<Block> MYSTICAL_BIRCH_SAPLING = REGISTRY.register("mystical_birch_sapling", () -> new ModSaplingBlock(ModTreeGrower.MYSTICAL_BIRCH));
+	public static final Supplier<Block> SPOOKY_SPRUCE_LOG = REGISTRY.register("spooky_spruce_log", () -> ModLogBlock.log(MapColor.PODZOL, MapColor.COLOR_BROWN));
+	public static final Supplier<Block> SPOOKY_SPRUCE_WOOD = REGISTRY.register("spooky_spruce_wood", () -> ModLogBlock.wood(MapColor.PODZOL));
 	public static final Supplier<Block> SPOOKY_SPRUCE_LEAVES = REGISTRY.register("spooky_spruce_leaves", () -> new ModLeavesBlock(BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BROWN).sound(SoundType.GRASS)));
 	public static final Supplier<Block> SPOOKY_SPRUCE_SAPLING = REGISTRY.register("spooky_spruce_sapling", () -> new ModSaplingBlock(ModTreeGrower.SPOOKY_SPRUCE));
 	public static final Supplier<Block> MEGABLOOM_STEM = REGISTRY.register("megabloom_stem", () -> new MegabloomStemBlock(BlockBehaviour.Properties.of().mapColor(p -> p.getValue(RotatedPillarBlock.AXIS) == Direction.Axis.Y ? MapColor.COLOR_LIGHT_GREEN : MapColor.PLANT)));

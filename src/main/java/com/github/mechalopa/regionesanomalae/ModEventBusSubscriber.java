@@ -1,13 +1,17 @@
 package com.github.mechalopa.regionesanomalae;
 
 import com.github.mechalopa.regionesanomalae.registry.ModBiomes;
+import com.github.mechalopa.regionesanomalae.registry.ModBlocks;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.ModOverworldSurfaceRule;
+import com.google.common.collect.Maps;
 import com.terraformersmc.biolith.api.biome.BiomePlacement;
 import com.terraformersmc.biolith.api.surface.SurfaceGeneration;
 
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.level.biome.Biomes;
 import net.minecraft.world.level.biome.Climate;
+import net.minecraft.world.level.block.Blocks;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
@@ -19,9 +23,17 @@ public class ModEventBusSubscriber
 	public static void setup(final FMLCommonSetupEvent event)
 	{
 		event.enqueueWork(() -> {
+			registerStrippables();
 			registerBiomePlacements();
 			registerSurfaceRules();
 		});
+	}
+
+	public static void registerStrippables()
+	{
+		AxeItem.STRIPPABLES = Maps.newHashMap(AxeItem.STRIPPABLES);
+		AxeItem.STRIPPABLES.put(ModBlocks.SPOOKY_SPRUCE_LOG.get(), Blocks.STRIPPED_SPRUCE_LOG);
+		AxeItem.STRIPPABLES.put(ModBlocks.SPOOKY_SPRUCE_WOOD.get(), Blocks.STRIPPED_SPRUCE_WOOD);
 	}
 
 	public static void registerBiomePlacements()

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "regionesanomalae:block/spooky_spruce_log",
+    "side": "regionesanomalae:block/spooky_spruce_log"
+  }
+}

@@ -11,9 +11,23 @@
         "feature": "regionesanomalae:wasteland_oak_bush"
       },
       {
-        "chance": 0.25,
+        "chance": 0.15,
         "feature": {
           "feature": "minecraft:fancy_oak",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.05,
+        "feature": {
+          "feature": "regionesanomalae:fancy_oak_cobwebs",
+          "placement": []
+        }
+      },
+      {
+        "chance": 0.1,
+        "feature": {
+          "feature": "regionesanomalae:oak_cobwebs",
           "placement": []
         }
       }
