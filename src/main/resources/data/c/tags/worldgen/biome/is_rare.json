@@ -1,13 +1,15 @@
 {
   "replace": false,
   "values": [
+    "regionesanomalae:abandoned_fields",
     "regionesanomalae:boneyard",
     "regionesanomalae:eldritch_valley",
     "regionesanomalae:haunted_woods",
     "regionesanomalae:insane_peaks",
     "regionesanomalae:magical_forest",
-    "regionesanomalae:megabloom_garden",
-    "regionesanomalae:pumpkin_fields",
+    "regionesanomalae:megablooming_garden",
+    "regionesanomalae:pumpkin_patches",
+    "regionesanomalae:sacred_plains",
     "regionesanomalae:volcanic_peaks"
   ]
 }

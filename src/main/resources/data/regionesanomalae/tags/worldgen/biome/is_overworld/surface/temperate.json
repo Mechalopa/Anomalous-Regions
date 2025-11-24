@@ -1,7 +1,8 @@
 {
   "replace": false,
   "values": [
+    "regionesanomalae:abandoned_fields",
     "regionesanomalae:magical_forest",
-    "regionesanomalae:megabloom_garden"
+    "regionesanomalae:megablooming_garden"
   ]
 }

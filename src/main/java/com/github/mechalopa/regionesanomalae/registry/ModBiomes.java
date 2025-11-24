@@ -9,14 +9,16 @@ import net.minecraft.world.level.biome.Biome;
 
 public class ModBiomes
 {
+	public static final ResourceKey<Biome> ABANDONED_FIELDS = createKey("abandoned_fields");
 	public static final ResourceKey<Biome> BONEYARD = createKey("boneyard");
 	public static final ResourceKey<Biome> ELDRITCH_VALLEY = createKey("eldritch_valley");
 	public static final ResourceKey<Biome> GLOWCAP_GROTTO = createKey("glowcap_grotto");
 	public static final ResourceKey<Biome> HAUNTED_WOODS = createKey("haunted_woods");
 	public static final ResourceKey<Biome> INSANE_PEAKS = createKey("insane_peaks");
 	public static final ResourceKey<Biome> MAGICAL_FOREST = createKey("magical_forest");
-	public static final ResourceKey<Biome> MEGABLOOM_GARDEN = createKey("megabloom_garden");
-	public static final ResourceKey<Biome> PUMPKIN_FIELDS = createKey("pumpkin_fields");
+	public static final ResourceKey<Biome> MEGABLOOMING_GARDEN = createKey("megablooming_garden");
+	public static final ResourceKey<Biome> PUMPKIN_PATCHES = createKey("pumpkin_patches");
+	public static final ResourceKey<Biome> SACRED_PLAINS = createKey("sacred_plains");
 	public static final ResourceKey<Biome> SPIKY_REEFS = createKey("spiky_reefs");
 	public static final ResourceKey<Biome> VOLCANIC_PEAKS = createKey("volcanic_peaks");
 

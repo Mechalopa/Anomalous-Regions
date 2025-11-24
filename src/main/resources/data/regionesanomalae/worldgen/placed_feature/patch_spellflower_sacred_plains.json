@@ -1,6 +1,10 @@
 {
-  "feature": "regionesanomalae:pumpkin_fields_flowers",
+  "feature": "regionesanomalae:patch_spellflower_sacred_plains",
   "placement": [
+    {
+      "type": "minecraft:rarity_filter",
+      "chance": 24
+    },
     {
       "type": "minecraft:count",
       "count": {
@@ -10,15 +14,11 @@
       }
     },
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 9
-    },
-    {
       "type": "minecraft:in_square"
     },
     {
       "type": "minecraft:heightmap",
-      "heightmap": "MOTION_BLOCKING"
+      "heightmap": "WORLD_SURFACE_WG"
     },
     {
       "type": "minecraft:biome"

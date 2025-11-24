@@ -1,0 +1,62 @@
+{
+  "type": "regionesanomalae:spike",
+  "config": {
+    "allowed_placement": {
+      "type": "minecraft:any_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:packed_ice",
+            "minecraft:snow_block"
+          ]
+        },
+        {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:dirt"
+        }
+      ]
+    },
+    "chance_of_taller_spike": 0.012,
+    "height": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 10,
+      "min_inclusive": 7
+    },
+    "state_provider": {
+      "type": "minecraft:simple_state_provider",
+      "state": {
+        "Name": "minecraft:packed_ice"
+      }
+    },
+    "taller_spike_additional_height": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 39,
+      "min_inclusive": 10
+    },
+    "target": {
+      "type": "minecraft:any_of",
+      "predicates": [
+        {
+          "type": "minecraft:matching_blocks",
+          "blocks": [
+            "minecraft:air",
+            "minecraft:ice",
+            "minecraft:packed_ice",
+            "minecraft:snow_block"
+          ]
+        },
+        {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:dirt"
+        }
+      ]
+    },
+    "width_element_a": 4,
+    "width_element_b": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 1,
+      "min_inclusive": 0
+    }
+  }
+}

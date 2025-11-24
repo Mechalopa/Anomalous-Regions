@@ -6,24 +6,19 @@
       "minecraft:canyon"
     ]
   },
-  "downfall": 0.8,
+  "creature_spawn_probability": 0.07,
+  "downfall": 0.5,
   "effects": {
-    "fog_color": 12638463,
-    "foliage_color": 11239482,
-    "grass_color": 13218116,
+    "fog_color": 10728631,
+    "foliage_color": 6859398,
+    "grass_color": 14872039,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
       "sound": "minecraft:ambient.cave",
       "tick_delay": 6000
     },
-    "music": {
-      "max_delay": 24000,
-      "min_delay": 12000,
-      "replace_current_music": false,
-      "sound": "minecraft:music.overworld.old_growth_taiga"
-    },
-    "sky_color": 11568009,
+    "sky_color": 14739947,
     "water_color": 4159204,
     "water_fog_color": 329011
   },
@@ -34,14 +29,17 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:amethyst_geode",
-      "regionesanomalae:pumpkin_fields_rock"
+      "minecraft:amethyst_geode"
     ],
     [
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
-    [],
+    [
+      "regionesanomalae:snow_patch_sacred_plains",
+      "regionesanomalae:ice_spike_sacred_plains",
+      "regionesanomalae:ice_patch_sacred_plains"
+    ],
     [],
     [
       "minecraft:ore_dirt",
@@ -81,18 +79,15 @@
     ],
     [
       "minecraft:glow_lichen",
-      "regionesanomalae:patch_tall_grass_pumpkin_fields",
-      "regionesanomalae:trees_pumpkin_fields",
-      "regionesanomalae:pumpkin_fields_flowers",
-      "regionesanomalae:patch_grass_pumpkin_fields",
-      "regionesanomalae:patch_twisting_dead_bush",
-      "regionesanomalae:patch_dead_bush_pumpkin_fields",
-      "minecraft:brown_mushroom_taiga",
-      "minecraft:red_mushroom_taiga",
+      "regionesanomalae:stone_bricks_totem_sacred_plains",
+      "regionesanomalae:trees_sacred_plains",
+      "regionesanomalae:sacred_plains_flowers",
+      "regionesanomalae:patch_spellflower_sacred_plains",
+      "regionesanomalae:patch_grass_sacred_plains",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
-      "regionesanomalae:patch_carved_pumpkin_pumpkin_fields",
-      "minecraft:patch_berry_rare",
-      "regionesanomalae:pumpkin_totem"
+      "minecraft:patch_pumpkin"
     ],
     [
       "minecraft:freeze_top_layer"
@@ -112,40 +107,16 @@
     "axolotls": [],
     "creature": [
       {
-        "type": "minecraft:sheep",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 12
-      },
-      {
-        "type": "minecraft:pig",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 10
-      },
-      {
-        "type": "minecraft:chicken",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 10
-      },
-      {
-        "type": "minecraft:cow",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 8
-      },
-      {
-        "type": "minecraft:fox",
-        "maxCount": 2,
-        "minCount": 1,
-        "weight": 4
-      },
-      {
         "type": "minecraft:rabbit",
         "maxCount": 3,
         "minCount": 2,
-        "weight": 4
+        "weight": 10
+      },
+      {
+        "type": "minecraft:polar_bear",
+        "maxCount": 2,
+        "minCount": 1,
+        "weight": 1
       }
     ],
     "misc": [],
@@ -172,7 +143,7 @@
         "type": "minecraft:skeleton",
         "maxCount": 4,
         "minCount": 4,
-        "weight": 100
+        "weight": 20
       },
       {
         "type": "minecraft:creeper",
@@ -197,6 +168,12 @@
         "maxCount": 1,
         "minCount": 1,
         "weight": 5
+      },
+      {
+        "type": "minecraft:stray",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 80
       }
     ],
     "underground_water_creature": [
@@ -210,5 +187,5 @@
     "water_ambient": [],
     "water_creature": []
   },
-  "temperature": 0.3
+  "temperature": 0.0
 }

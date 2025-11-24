@@ -12,8 +12,11 @@
     "regionesanomalae:insane_peaks": {
       "villager_type": "minecraft:snow"
     },
-    "regionesanomalae:pumpkin_fields": {
+    "regionesanomalae:pumpkin_patches": {
       "villager_type": "minecraft:taiga"
+    },
+    "regionesanomalae:sacred_plains": {
+      "villager_type": "minecraft:snow"
     },
     "regionesanomalae:volcanic_peaks": {
       "villager_type": "minecraft:savanna"

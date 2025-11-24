@@ -1,7 +1,8 @@
 {
   "replace": false,
   "values": [
-    "regionesanomalae:megabloom_garden",
-    "regionesanomalae:pumpkin_fields"
+    "regionesanomalae:abandoned_fields",
+    "regionesanomalae:megablooming_garden",
+    "regionesanomalae:pumpkin_patches"
   ]
 }

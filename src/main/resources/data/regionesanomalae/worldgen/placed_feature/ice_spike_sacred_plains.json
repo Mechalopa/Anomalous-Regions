@@ -1,16 +1,21 @@
 {
-  "feature": "regionesanomalae:patch_carved_pumpkin_pumpkin_fields",
+  "feature": "regionesanomalae:ice_spike_sacred_plains",
   "placement": [
     {
       "type": "minecraft:rarity_filter",
-      "chance": 3
+      "chance": 9
     },
     {
       "type": "minecraft:count",
       "count": {
-        "type": "minecraft:uniform",
-        "max_inclusive": 3,
-        "min_inclusive": 2
+        "type": "minecraft:clamped",
+        "max_inclusive": 2,
+        "min_inclusive": 1,
+        "source": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 2,
+          "min_inclusive": 0
+        }
       }
     },
     {

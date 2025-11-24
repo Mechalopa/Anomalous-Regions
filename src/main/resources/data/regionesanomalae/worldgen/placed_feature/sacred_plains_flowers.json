@@ -1,15 +1,9 @@
 {
-  "feature": "regionesanomalae:patch_tall_grass_pumpkin_fields",
+  "feature": "regionesanomalae:sacred_plains_flowers",
   "placement": [
     {
-      "type": "minecraft:noise_threshold_count",
-      "above_noise": 7,
-      "below_noise": 0,
-      "noise_level": -0.8
-    },
-    {
       "type": "minecraft:rarity_filter",
-      "chance": 16
+      "chance": 11
     },
     {
       "type": "minecraft:in_square"

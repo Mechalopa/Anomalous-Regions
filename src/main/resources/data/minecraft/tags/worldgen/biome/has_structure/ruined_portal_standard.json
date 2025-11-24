@@ -1,8 +1,10 @@
 {
   "replace": false,
   "values": [
+    "regionesanomalae:abandoned_fields",
     "regionesanomalae:glowcap_grotto",
-    "regionesanomalae:megabloom_garden",
-    "regionesanomalae:pumpkin_fields"
+    "regionesanomalae:megablooming_garden",
+    "regionesanomalae:pumpkin_patches",
+    "regionesanomalae:sacred_plains"
   ]
 }

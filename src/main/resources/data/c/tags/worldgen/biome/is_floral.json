@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "regionesanomalae:megabloom_garden"
+    "regionesanomalae:megablooming_garden",
+    "regionesanomalae:sacred_plains"
   ]
 }

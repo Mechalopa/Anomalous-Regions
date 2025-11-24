@@ -1,5 +1,5 @@
 {
-  "feature": "regionesanomalae:trees_pumpkin_fields",
+  "feature": "regionesanomalae:megablooming_garden_megablooms",
   "placement": [
     {
       "type": "minecraft:count",
@@ -8,14 +8,14 @@
         "distribution": [
           {
             "data": 0,
-            "weight": 3
+            "weight": 4
           },
           {
             "data": 1,
-            "weight": 2
+            "weight": 19
           },
           {
-            "data": 3,
+            "data": 2,
             "weight": 1
           }
         ]
@@ -26,7 +26,7 @@
     },
     {
       "type": "minecraft:surface_water_depth_filter",
-      "max_water_depth": 0
+      "max_water_depth": 2
     },
     {
       "type": "minecraft:heightmap",

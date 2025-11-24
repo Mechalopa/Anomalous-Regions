@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "regionesanomalae:abandoned_fields",
     "regionesanomalae:boneyard"
   ]
 }

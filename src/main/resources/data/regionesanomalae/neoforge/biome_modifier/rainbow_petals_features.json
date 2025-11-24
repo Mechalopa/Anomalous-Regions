@@ -1,6 +1,6 @@
 {
   "type": "neoforge:add_features",
-  "biomes": "minecraft:flower_forest",
+  "biomes": "#regionesanomalae:has_rainbow_petals",
   "features": "regionesanomalae:patch_rainbow_petals",
   "step": "vegetal_decoration"
 }
