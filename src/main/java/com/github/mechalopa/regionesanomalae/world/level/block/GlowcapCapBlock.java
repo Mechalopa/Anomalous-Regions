@@ -7,17 +7,19 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HalfTransparentBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
+import net.minecraft.world.level.material.MapColor;
 
 public class GlowcapCapBlock extends HalfTransparentBlock
 {
 	public GlowcapCapBlock(BlockBehaviour.Properties properties)
 	{
-		super(properties.noOcclusion().instrument(NoteBlockInstrument.BASS).strength(0.2F).sound(SoundType.WOOD).ignitedByLava().isRedstoneConductor((state, getter, pos) -> false));
+		super(properties);
 	}
 
 	@Override
@@ -38,5 +40,10 @@ public class GlowcapCapBlock extends HalfTransparentBlock
 				level.addParticle(new BlockParticleOption(ModParticleTypes.FALLING_GLOWCAP_DRIP.get(), state), d0, d1, d2, 0.0D, 0.0D, 0.0D);
 			}
 		}
+	}
+
+	public static Block create(MapColor mapColor)
+	{
+		return new GlowcapCapBlock(BlockBehaviour.Properties.of().mapColor(mapColor).noOcclusion().instrument(NoteBlockInstrument.BASS).strength(0.2F).sound(SoundType.WOOD).lightLevel(p -> 10).ignitedByLava().isRedstoneConductor((state, getter, pos) -> false));
 	}
 }

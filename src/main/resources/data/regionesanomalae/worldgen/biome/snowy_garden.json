@@ -10,7 +10,7 @@
   "downfall": 0.5,
   "effects": {
     "fog_color": 10728631,
-    "foliage_color": 6859398,
+    "foliage_color": 13691099,
     "grass_color": 14872039,
     "mood_sound": {
       "block_search_extent": 8,
@@ -36,9 +36,8 @@
       "minecraft:monster_room_deep"
     ],
     [
-      "regionesanomalae:snow_patch_sacred_plains",
-      "regionesanomalae:ice_spike_sacred_plains",
-      "regionesanomalae:ice_patch_sacred_plains"
+      "regionesanomalae:snow_patch_snowy_garden",
+      "regionesanomalae:ice_patch_snowy_garden"
     ],
     [],
     [
@@ -79,11 +78,11 @@
     ],
     [
       "minecraft:glow_lichen",
-      "regionesanomalae:stone_bricks_totem_sacred_plains",
-      "regionesanomalae:trees_sacred_plains",
-      "regionesanomalae:sacred_plains_flowers",
-      "regionesanomalae:patch_spellflower_sacred_plains",
-      "regionesanomalae:patch_grass_sacred_plains",
+      "regionesanomalae:stone_bricks_totem_snowy_garden",
+      "regionesanomalae:trees_snowy_garden",
+      "regionesanomalae:snowy_garden_flowers",
+      "regionesanomalae:patch_spellflower_snowy_garden",
+      "regionesanomalae:patch_grass_snowy_garden",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "regionesanomalae:oak_bush_on_snow",
+    "features": [
+      {
+        "chance": 0.625,
+        "feature": "regionesanomalae:spruce_bush_on_snow"
+      }
+    ]
+  }
+}

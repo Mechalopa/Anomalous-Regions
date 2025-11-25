@@ -236,23 +236,13 @@
             },
             {
               "data": {
-                "Name": "minecraft:weathered_copper_bulb",
+                "Name": "minecraft:waxed_weathered_copper_bulb",
                 "Properties": {
                   "lit": false,
                   "powered": false
                 }
               },
-              "weight": 5
-            },
-            {
-              "data": {
-                "Name": "minecraft:oxidized_copper_bulb",
-                "Properties": {
-                  "lit": false,
-                  "powered": false
-                }
-              },
-              "weight": 3
+              "weight": 8
             }
           ]
         }

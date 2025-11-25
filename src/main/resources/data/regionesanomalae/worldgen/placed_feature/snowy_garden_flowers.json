@@ -1,9 +1,9 @@
 {
-  "feature": "regionesanomalae:sacred_plains_flowers",
+  "feature": "regionesanomalae:snowy_garden_flowers",
   "placement": [
     {
       "type": "minecraft:rarity_filter",
-      "chance": 11
+      "chance": 8
     },
     {
       "type": "minecraft:in_square"

@@ -2,7 +2,8 @@
   "replace": false,
   "values": [
     "regionesanomalae:abandoned_fields",
-    "regionesanomalae:pumpkin_patches"
+    "regionesanomalae:pumpkin_patches",
+    "regionesanomalae:snowy_garden"
   ],
   "remove": [
     "regionesanomalae:eldritch_valley",

@@ -36,12 +36,12 @@ public class ModLogBlock extends RotatedPillarBlock
 		return 5;
 	}
 
-	public static Block log(MapColor topMapColor, MapColor sideMapColor)
+	public static Block create(MapColor topMapColor, MapColor sideMapColor)
 	{
 		return new ModLogBlock(BlockBehaviour.Properties.of().mapColor(p -> p.getValue(RotatedPillarBlock.AXIS) == Direction.Axis.Y ? topMapColor : sideMapColor).instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD).ignitedByLava());
 	}
 
-	public static Block wood(MapColor mapColor)
+	public static Block createWood(MapColor mapColor)
 	{
 		return new ModLogBlock(BlockBehaviour.Properties.of().mapColor(mapColor).instrument(NoteBlockInstrument.BASS).strength(2.0F).sound(SoundType.WOOD).ignitedByLava());
 	}

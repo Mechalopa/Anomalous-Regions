@@ -12,13 +12,14 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
 public class MegabloomPetalBlock extends Block
 {
 	public MegabloomPetalBlock(BlockBehaviour.Properties properties)
 	{
-		super(properties.strength(0.2F).sound(SoundType.FLOWERING_AZALEA).noOcclusion().isValidSpawn(Blocks::never).ignitedByLava().pushReaction(PushReaction.DESTROY).isRedstoneConductor((state, getter, pos) -> false));
+		super(properties);
 	}
 
 	@Override
@@ -61,5 +62,10 @@ public class MegabloomPetalBlock extends Block
 	public int getFireSpreadSpeed(BlockState state, BlockGetter getter, BlockPos pos, Direction direction)
 	{
 		return 30;
+	}
+
+	public static Block create(MapColor mapColor)
+	{
+		return new MegabloomPetalBlock(BlockBehaviour.Properties.of().mapColor(mapColor).strength(0.2F).sound(SoundType.FLOWERING_AZALEA).noOcclusion().isValidSpawn(Blocks::never).ignitedByLava().pushReaction(PushReaction.DESTROY).isRedstoneConductor((state, getter, pos) -> false));
 	}
 }

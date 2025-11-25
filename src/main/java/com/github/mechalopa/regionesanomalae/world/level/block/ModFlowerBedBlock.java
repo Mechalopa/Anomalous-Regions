@@ -3,6 +3,7 @@ package com.github.mechalopa.regionesanomalae.world.level.block;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.level.BlockGetter;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.PinkPetalsBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -12,9 +13,9 @@ import net.minecraft.world.level.material.PushReaction;
 
 public class ModFlowerBedBlock extends PinkPetalsBlock
 {
-	public ModFlowerBedBlock()
+	public ModFlowerBedBlock(BlockBehaviour.Properties properties)
 	{
-		super(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollission().sound(SoundType.PINK_PETALS).pushReaction(PushReaction.DESTROY));
+		super(properties);
 	}
 
 	@Override
@@ -33,5 +34,10 @@ public class ModFlowerBedBlock extends PinkPetalsBlock
 	public int getFireSpreadSpeed(BlockState state, BlockGetter getter, BlockPos pos, Direction direction)
 	{
 		return 60;
+	}
+
+	public static Block create()
+	{
+		return new ModFlowerBedBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).noCollission().sound(SoundType.PINK_PETALS).pushReaction(PushReaction.DESTROY));
 	}
 }

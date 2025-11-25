@@ -18,6 +18,7 @@ import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.MultifaceBlock;
 import net.minecraft.world.level.block.MultifaceSpreader;
 import net.minecraft.world.level.block.SimpleWaterloggedBlock;
+import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -25,6 +26,7 @@ import net.minecraft.world.level.block.state.properties.BlockStateProperties;
 import net.minecraft.world.level.block.state.properties.BooleanProperty;
 import net.minecraft.world.level.material.FluidState;
 import net.minecraft.world.level.material.Fluids;
+import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 
 public class ModLichenBlock extends MultifaceBlock implements BonemealableBlock, SimpleWaterloggedBlock
@@ -35,7 +37,7 @@ public class ModLichenBlock extends MultifaceBlock implements BonemealableBlock,
 
 	public ModLichenBlock(BlockBehaviour.Properties properties)
 	{
-		super(properties.replaceable().noCollission().strength(0.2F).ignitedByLava().pushReaction(PushReaction.DESTROY));
+		super(properties);
 		this.registerDefaultState(this.defaultBlockState().setValue(WATERLOGGED, Boolean.valueOf(false)));
 	}
 
@@ -126,5 +128,10 @@ public class ModLichenBlock extends MultifaceBlock implements BonemealableBlock,
 	public int getFireSpreadSpeed(BlockState state, BlockGetter getter, BlockPos pos, Direction direction)
 	{
 		return 15;
+	}
+
+	public static Block create(MapColor mapColor, SoundType soundType, int lightLevel)
+	{
+		return new ModLichenBlock(BlockBehaviour.Properties.of().mapColor(mapColor).replaceable().noCollission().strength(0.2F).sound(soundType).lightLevel(emission(lightLevel)).ignitedByLava().pushReaction(PushReaction.DESTROY));
 	}
 }

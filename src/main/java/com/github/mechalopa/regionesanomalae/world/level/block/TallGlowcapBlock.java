@@ -16,17 +16,21 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.LevelReader;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.BonemealableBlock;
 import net.minecraft.world.level.block.DoublePlantBlock;
+import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.properties.DoubleBlockHalf;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
+import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.material.PushReaction;
 import net.neoforged.neoforge.common.IShearable;
 import net.neoforged.neoforge.event.EventHooks;
 import net.neoforged.neoforge.event.level.BlockGrowFeatureEvent;
 
-public class TallGlowcapBlock extends TallMushroomBlock implements BonemealableBlock, IShearable
+public class TallGlowcapBlock extends DoublePlantBlock implements BonemealableBlock, IShearable
 {
 	public static final MapCodec<TallGlowcapBlock> CODEC = RecordCodecBuilder.mapCodec(p -> p.group(ResourceKey.codec(Registries.CONFIGURED_FEATURE).fieldOf("feature").forGetter(p1 -> p1.feature), propertiesCodec()).apply(p, TallGlowcapBlock::new));
 	private final ResourceKey<ConfiguredFeature<?, ?>> feature;
@@ -46,7 +50,7 @@ public class TallGlowcapBlock extends TallMushroomBlock implements BonemealableB
 	@Override
 	protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos)
 	{
-		return state.is(ModTags.BlockTags.GLOWCAP_BLOCKS) || state.is(ModTags.BlockTags.GLOWCAP_STEMS) || super.mayPlaceOn(state, level, pos);
+		return state.isSolidRender(level, pos) || state.is(ModTags.BlockTags.GLOWCAP_BLOCKS) || state.is(ModTags.BlockTags.GLOWCAP_STEMS) || super.mayPlaceOn(state, level, pos);
 	}
 
 	public boolean growGlowcap(ServerLevel level, BlockPos pos, BlockState state, RandomSource random)
@@ -114,5 +118,10 @@ public class TallGlowcapBlock extends TallMushroomBlock implements BonemealableB
 			BlockPos blockpos = pos.below();
 			this.performBonemeal(level, random, blockpos, level.getBlockState(blockpos));
 		}
+	}
+
+	public static Block create(ResourceKey<ConfiguredFeature<?, ?>> feature, MapColor mapColor)
+	{
+		return new TallGlowcapBlock(feature, BlockBehaviour.Properties.of().mapColor(mapColor).noCollission().instabreak().sound(SoundType.GRASS).lightLevel(p -> 7).pushReaction(PushReaction.DESTROY));
 	}
 }

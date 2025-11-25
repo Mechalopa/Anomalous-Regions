@@ -18,7 +18,7 @@ public class ModBiomes
 	public static final ResourceKey<Biome> MAGICAL_FOREST = createKey("magical_forest");
 	public static final ResourceKey<Biome> MEGABLOOMING_GARDEN = createKey("megablooming_garden");
 	public static final ResourceKey<Biome> PUMPKIN_PATCHES = createKey("pumpkin_patches");
-	public static final ResourceKey<Biome> SACRED_PLAINS = createKey("sacred_plains");
+	public static final ResourceKey<Biome> SNOWY_GARDEN = createKey("snowy_garden");
 	public static final ResourceKey<Biome> SPIKY_REEFS = createKey("spiky_reefs");
 	public static final ResourceKey<Biome> VOLCANIC_PEAKS = createKey("volcanic_peaks");
 
