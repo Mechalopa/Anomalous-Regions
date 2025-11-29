@@ -4,7 +4,6 @@ import java.util.function.Supplier;
 
 import com.github.mechalopa.regionesanomalae.RegionesAnomalae;
 import com.github.mechalopa.regionesanomalae.world.level.block.BuriedBoneBlock;
-import com.github.mechalopa.regionesanomalae.world.level.block.CurlyGrassBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.FumaroleBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.GlowcapBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.GlowcapCapBlock;
@@ -19,6 +18,7 @@ import com.github.mechalopa.regionesanomalae.world.level.block.ModLeavesBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.ModLichenBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.ModLogBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.ModSaplingBlock;
+import com.github.mechalopa.regionesanomalae.world.level.block.ModTallGrassBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.SoulLycorisBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.SpellflowerBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.TallGlowcapBlock;
@@ -53,8 +53,8 @@ public class ModBlocks
 	public static final Supplier<Block> YELLOW_MEGABLOOM_PETAL = REGISTRY.register("yellow_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_YELLOW));
 	public static final Supplier<Block> BLUE_MEGABLOOM_PETAL = REGISTRY.register("blue_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_BLUE));
 	public static final Supplier<Block> MAGENTA_MEGABLOOM_PETAL = REGISTRY.register("magenta_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_MAGENTA));
-	public static final Supplier<Block> CURLY_GRASS = REGISTRY.register("curly_grass", () -> new CurlyGrassBlock());
-	public static final Supplier<Block> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> new ModDoublePlantBlock());
+	public static final Supplier<Block> CURLY_GRASS = REGISTRY.register("curly_grass", () -> ModTallGrassBlock.create());
+	public static final Supplier<Block> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> ModDoublePlantBlock.createGrass());
 	public static final Supplier<Block> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> new TwistingDeadBushBlock());
 	public static final Supplier<Block> SPELLFLOWER = REGISTRY.register("spellflower", () -> new SpellflowerBlock(MobEffects.REGENERATION, 8.0F));
 	public static final Supplier<Block> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new SoulLycorisBlock(MobEffects.INVISIBILITY, 8.0F));
