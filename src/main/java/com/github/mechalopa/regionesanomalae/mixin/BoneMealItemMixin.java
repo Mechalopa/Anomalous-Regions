@@ -5,7 +5,6 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-import com.github.mechalopa.regionesanomalae.ModConfigs;
 import com.github.mechalopa.regionesanomalae.world.item.MegabloomingFertilizerItem;
 
 import net.minecraft.core.BlockPos;
@@ -24,7 +23,7 @@ public abstract class BoneMealItemMixin
 	{
 		BlockState blockstate = level.getBlockState(pos);
 
-		if (!(blockstate.getBlock() instanceof BonemealableBlock) && ModConfigs.cachedServer.MEGABLOOM_GROW_CHANCE > 0.0D && MegabloomingFertilizerItem.growableToMegabloom(blockstate))
+		if (!(blockstate.getBlock() instanceof BonemealableBlock) && MegabloomingFertilizerItem.growableToMegabloom(blockstate))
 		{
 			ParticleUtils.spawnParticleInBlock(level, pos, count, ParticleTypes.HAPPY_VILLAGER);
 			info.cancel();

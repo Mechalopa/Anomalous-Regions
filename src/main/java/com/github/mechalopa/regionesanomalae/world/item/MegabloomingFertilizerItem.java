@@ -4,11 +4,9 @@ import java.util.Optional;
 
 import javax.annotation.Nullable;
 
-import com.github.mechalopa.regionesanomalae.ModConfigs;
-import com.github.mechalopa.regionesanomalae.registry.ModConfiguredFeatures;
+import com.github.mechalopa.regionesanomalae.registry.ModDataMaps;
 import com.github.mechalopa.regionesanomalae.util.ModTags;
-import com.google.common.collect.ImmutableList;
-import com.mojang.datafixers.util.Pair;
+import com.github.mechalopa.regionesanomalae.util.datamaps.MegabloomingFlower;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Holder;
@@ -17,7 +15,6 @@ import net.minecraft.core.dispenser.OptionalDispenseItemBehavior;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerLevel;
-import net.minecraft.tags.TagKey;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.player.Player;
@@ -35,13 +32,6 @@ import net.neoforged.neoforge.event.level.BlockGrowFeatureEvent;
 
 public class MegabloomingFertilizerItem extends Item
 {
-	public static final ImmutableList<Pair<TagKey<Block>, ResourceKey<ConfiguredFeature<?, ?>>>> MEGABLOOM_FEATURE_KEY_FROM_BLOCK_TAGS = ImmutableList.of(
-			Pair.of(ModTags.BlockTags.GROWABLE_TO_DANDELION_MEGABLOOM, ModConfiguredFeatures.DANDELION_MEGABLOOM),
-			Pair.of(ModTags.BlockTags.GROWABLE_TO_POPPY_MEGABLOOM, ModConfiguredFeatures.POPPY_MEGABLOOM),
-			Pair.of(ModTags.BlockTags.GROWABLE_TO_ALLIUM_MEGABLOOM, ModConfiguredFeatures.ALLIUM_MEGABLOOM),
-			Pair.of(ModTags.BlockTags.GROWABLE_TO_DAISY_MEGABLOOM, ModConfiguredFeatures.DAISY_MEGABLOOM),
-			Pair.of(ModTags.BlockTags.GROWABLE_TO_CORNFLOWER_MEGABLOOM, ModConfiguredFeatures.CORNFLOWER_MEGABLOOM));
-
 	public MegabloomingFertilizerItem(Item.Properties properties)
 	{
 		super(properties);
@@ -100,15 +90,16 @@ public class MegabloomingFertilizerItem extends Item
 
 		if (blockstate1.is(ModTags.BlockTags.MEGABLOOMING_SOILS))
 		{
-			ResourceKey<ConfiguredFeature<?, ?>> megabloomfeaturekey = getMegabloomFeatureKey(blockstate);
+			Holder<Block> holder = blockstate.getBlockHolder();
+			MegabloomingFlower data = holder.getData(ModDataMaps.MEGABLOOMING_FLOWERS);
 
-			if (megabloomfeaturekey != null)
+			if (data != null && data.megabloomFeature() != null && data.chance() > 0.0F)
 			{
 				if (level instanceof ServerLevel)
 				{
-					if (level.getRandom().nextDouble() < ModConfigs.cachedServer.MEGABLOOM_GROW_CHANCE)
+					if (level.getRandom().nextDouble() < data.chance())
 					{
-						growFeature((ServerLevel)level, pos, blockstate, level.getRandom(), megabloomfeaturekey);
+						growFeature((ServerLevel)level, pos, blockstate, level.getRandom(), data.megabloomFeature());
 					}
 
 					stack.shrink(1);
@@ -153,30 +144,10 @@ public class MegabloomingFertilizerItem extends Item
 		}
 	}
 
-	@Nullable
-	public static ResourceKey<ConfiguredFeature<?, ?>> getMegabloomFeatureKey(BlockState state)
-	{
-		for (Pair<TagKey<Block>, ResourceKey<ConfiguredFeature<?, ?>>> pair : MEGABLOOM_FEATURE_KEY_FROM_BLOCK_TAGS)
-		{
-			if (state.is(pair.getFirst()))
-			{
-				return pair.getSecond();
-			}
-		}
-
-		return null;
-	}
-
 	public static boolean growableToMegabloom(BlockState state)
 	{
-		for (Pair<TagKey<Block>, ResourceKey<ConfiguredFeature<?, ?>>> pair : MEGABLOOM_FEATURE_KEY_FROM_BLOCK_TAGS)
-		{
-			if (state.is(pair.getFirst()))
-			{
-				return true;
-			}
-		}
-
-		return false;
+		Holder<Block> holder = state.getBlockHolder();
+		MegabloomingFlower data = holder.getData(ModDataMaps.MEGABLOOMING_FLOWERS);
+		return data != null && data.megabloomFeature() != null && data.chance() > 0.0F;
 	}
 }

@@ -11,7 +11,6 @@ public class ModConfigs
 
 	public static ModConfigSpec.BooleanValue ADDITIONAL_WANDERER_TRADES;
 	public static ModConfigSpec.DoubleValue GLOWCAP_GROW_CHANCE;
-	public static ModConfigSpec.DoubleValue MEGABLOOM_GROW_CHANCE;
 	public static ModConfigSpec.DoubleValue TALL_GLOWCAP_GROW_CHANCE;
 
 	static
@@ -20,7 +19,6 @@ public class ModConfigs
 
 		ADDITIONAL_WANDERER_TRADES = SERVER_BUILDER.define("additionalWandererTrades", true);
 		GLOWCAP_GROW_CHANCE = SERVER_BUILDER.defineInRange("glowcapGrowChance", 0.6D, 0.0D, 1.0D);
-		MEGABLOOM_GROW_CHANCE = SERVER_BUILDER.defineInRange("megabloomGrowChance", 0.45D, 0.0D, 1.0D);
 		TALL_GLOWCAP_GROW_CHANCE = SERVER_BUILDER.defineInRange("tallGlowcapGrowChance", 0.4D, 0.0D, 1.0D);
 
 		SERVER_BUILDER.pop();
@@ -32,14 +30,12 @@ public class ModConfigs
 	{
 		public static boolean ADDITIONAL_WANDERER_TRADES;
 		public static double GLOWCAP_GROW_CHANCE;
-		public static double MEGABLOOM_GROW_CHANCE;
 		public static double TALL_GLOWCAP_GROW_CHANCE;
 
 		public static void refresh()
 		{
 			ADDITIONAL_WANDERER_TRADES = ModConfigs.ADDITIONAL_WANDERER_TRADES.get();
 			GLOWCAP_GROW_CHANCE = ModConfigs.GLOWCAP_GROW_CHANCE.get();
-			MEGABLOOM_GROW_CHANCE = ModConfigs.MEGABLOOM_GROW_CHANCE.get();
 			TALL_GLOWCAP_GROW_CHANCE = ModConfigs.TALL_GLOWCAP_GROW_CHANCE.get();
 		}
 	}

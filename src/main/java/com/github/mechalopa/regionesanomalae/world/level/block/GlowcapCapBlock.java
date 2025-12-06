@@ -27,7 +27,7 @@ public class GlowcapCapBlock extends HalfTransparentBlock
 	{
 		super.animateTick(state, level, pos, random);
 
-		if (random.nextInt(12) == 0)
+		if (random.nextInt(16) == 0)
 		{
 			BlockPos blockpos = pos.below();
 			BlockState blockstate = level.getBlockState(blockpos);

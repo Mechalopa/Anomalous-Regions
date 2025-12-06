@@ -218,7 +218,6 @@ public class ModOverworldSurfaceRule
 			SurfaceRules.ifTrue(SurfaceRules.stoneDepthCheck(0, true, 12, CaveSurface.FLOOR), SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS), SurfaceRules.ifTrue(waterBlockCheckCondition2, BLUE_ICE))),
 			SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.INSANE_PEAKS), STONE))
 		);
-		SurfaceRules.RuleSource surfaceRule = SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), biomeRule3);
-		return surfaceRule;
+		return SurfaceRules.ifTrue(SurfaceRules.abovePreliminarySurface(), biomeRule3);
 	}
 }

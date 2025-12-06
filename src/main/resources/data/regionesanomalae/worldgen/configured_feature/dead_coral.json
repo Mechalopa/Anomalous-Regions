@@ -5,6 +5,8 @@
     "chance_of_dead_coral_on_tree": 0.25,
     "chance_of_dead_wall_coral_on_tree": 0.2,
     "chance_of_place_dead_coral_block": 0.5,
+    "coral_block_tag": "#regionesanomalae:generatable_dead_coral_blocks",
+    "coral_tag": "#regionesanomalae:generatable_dead_corals",
     "disk_half_height": 1,
     "disk_radius": {
       "type": "minecraft:uniform",
@@ -43,6 +45,7 @@
         }
       ]
     },
-    "tree_chance": 0.175
+    "tree_chance": 0.175,
+    "wall_coral_tag": "#regionesanomalae:generatable_dead_wall_corals"
   }
 }

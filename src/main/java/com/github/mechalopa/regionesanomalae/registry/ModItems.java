@@ -54,6 +54,7 @@ public class ModItems
 	public static final Supplier<Item> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> createBlockItem(ModBlocks.BASALTIC_FUMAROLE.get()));
 
 	public static final Supplier<Item> MEGABLOOMING_FERTILIZER = REGISTRY.register("megablooming_fertilizer", () -> new MegabloomingFertilizerItem(new Item.Properties()));
+	public static final Supplier<Item> RAINBOW_ESSENCE = REGISTRY.register("rainbow_essence", () -> new Item(new Item.Properties()));
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)

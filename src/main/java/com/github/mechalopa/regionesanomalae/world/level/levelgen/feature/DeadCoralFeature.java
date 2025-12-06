@@ -3,7 +3,6 @@ package com.github.mechalopa.regionesanomalae.world.level.levelgen.feature;
 import java.util.List;
 import java.util.Optional;
 
-import com.github.mechalopa.regionesanomalae.util.ModTags;
 import com.github.mechalopa.regionesanomalae.util.ModUtils;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.DeadCoralConfiguration;
 import com.mojang.serialization.Codec;
@@ -39,7 +38,7 @@ public class DeadCoralFeature extends Feature<DeadCoralConfiguration>
 		int j = i + config.diskHalfHeight();
 		int k = i - config.diskHalfHeight() - 1;
 		int l = config.diskRadius().sample(random);
-		Optional<Block> optional = this.getRandomDeadCoralBlock(random);
+		Optional<Block> optional = this.getRandomDeadCoralBlock(random, config);
 
 		if(!optional.isEmpty())
 		{
@@ -62,7 +61,7 @@ public class DeadCoralFeature extends Feature<DeadCoralConfiguration>
 
 			if (random.nextFloat() < config.treeChance())
 			{
-				Optional<Block> optional1 = this.getRandomDeadCoralBlock(random);
+				Optional<Block> optional1 = this.getRandomDeadCoralBlock(random, config);
 				flag1 = optional1.isEmpty() ? false : this.placeTree(config, worldgenlevel, random, blockpos, optional1.get().defaultBlockState());
 			}
 
@@ -91,7 +90,7 @@ public class DeadCoralFeature extends Feature<DeadCoralConfiguration>
 
 				if (flag1 && ModUtils.isEmptyOrWater(level, blockpos) && random.nextFloat() < config.chanceOfDeadCoralOnDisk())
 				{
-					this.placeRandomDeadCoral(level, random, blockpos);
+					this.placeRandomDeadCoral(level, random, blockpos, config);
 				}
 			}
 		}
@@ -146,13 +145,13 @@ public class DeadCoralFeature extends Feature<DeadCoralConfiguration>
 		BlockPos blockpos = pos.above();
 		BlockState blockstate = level.getBlockState(pos);
 
-		if ((ModUtils.isEmptyOrWater(level, pos) || blockstate.is(ModTags.BlockTags.GENERATABLE_DEAD_CORALS)) && ModUtils.isEmptyOrWater(level, blockpos))
+		if ((ModUtils.isEmptyOrWater(level, pos) || blockstate.is(config.coralTag())) && ModUtils.isEmptyOrWater(level, blockpos))
 		{
 			level.setBlock(pos, state, 3);
 
 			if (random.nextFloat() < config.chanceOfDeadCoralOnTree())
 			{
-				this.placeRandomDeadCoral(level, random, blockpos);
+				this.placeRandomDeadCoral(level, random, blockpos, config);
 			}
 
 			for (Direction direction : Direction.Plane.HORIZONTAL)
@@ -163,7 +162,7 @@ public class DeadCoralFeature extends Feature<DeadCoralConfiguration>
 
 					if (ModUtils.isEmptyOrWater(level, blockpos1))
 					{
-						this.placeRandomDeadWallCoral(level, random, blockpos1, direction);
+						this.placeRandomDeadWallCoral(level, random, blockpos1, direction, config);
 					}
 				}
 			}
@@ -176,19 +175,19 @@ public class DeadCoralFeature extends Feature<DeadCoralConfiguration>
 		}
 	}
 
-	private Optional<Block> getRandomDeadCoralBlock(RandomSource random)
+	private Optional<Block> getRandomDeadCoralBlock(RandomSource random, DeadCoralConfiguration config)
 	{
-		return BuiltInRegistries.BLOCK.getRandomElementOf(ModTags.BlockTags.GENERATABLE_DEAD_CORAL_BLOCKS, random).map(Holder::value);
+		return BuiltInRegistries.BLOCK.getRandomElementOf(config.coralBlockTag(), random).map(Holder::value);
 	}
 
-	private void placeRandomDeadCoral(LevelAccessor level, RandomSource random, BlockPos pos)
+	private void placeRandomDeadCoral(LevelAccessor level, RandomSource random, BlockPos pos, DeadCoralConfiguration config)
 	{
-		BuiltInRegistries.BLOCK.getRandomElementOf(ModTags.BlockTags.GENERATABLE_DEAD_CORALS, random).map(Holder::value).ifPresent(p -> level.setBlock(pos, ModUtils.tryWaterlogged(level, pos, p.defaultBlockState()), 2));
+		BuiltInRegistries.BLOCK.getRandomElementOf(config.coralTag(), random).map(Holder::value).ifPresent(p -> level.setBlock(pos, ModUtils.tryWaterlogged(level, pos, p.defaultBlockState()), 2));
 	}
 
-	private void placeRandomDeadWallCoral(LevelAccessor level, RandomSource random, BlockPos pos, Direction direction)
+	private void placeRandomDeadWallCoral(LevelAccessor level, RandomSource random, BlockPos pos, Direction direction, DeadCoralConfiguration config)
 	{
-		BuiltInRegistries.BLOCK.getRandomElementOf(ModTags.BlockTags.GENERATABLE_DEAD_WALL_CORALS, random).map(Holder::value).ifPresent(p -> {
+		BuiltInRegistries.BLOCK.getRandomElementOf(config.wallCoralTag(), random).map(Holder::value).ifPresent(p -> {
 			BlockState blockstate = ModUtils.tryWaterlogged(level, pos, p.defaultBlockState());
 
 			if (blockstate.hasProperty(BaseCoralWallFanBlock.FACING))

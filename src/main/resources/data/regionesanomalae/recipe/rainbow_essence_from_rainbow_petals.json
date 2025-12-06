@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "regionesanomalae:rainbow_petals"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "regionesanomalae:rainbow_essence"
+  }
+}

@@ -6,6 +6,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.entity.EntityType;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.level.biome.Biome;
 import net.minecraft.world.level.block.Block;
 
@@ -45,6 +46,11 @@ public class ModTags
 		public static final TagKey<EntityType<?>> CAN_SPAWN_EQUIPPED_WITH_CARVED_PUMPKIN = createEntityTypeTag("can_spawn_equipped_with_carved_pumpkin");
 	}
 
+	public static final class ItemTags
+	{
+		public static final TagKey<Item> DYE_DUPLICATION_INGREDIENTS = createItemTag("dye_duplication_ingredients");
+	}
+
 	private static TagKey<Block> createBlockTag(String name)
 	{
 		return TagKey.create(Registries.BLOCK, ResourceLocation.fromNamespaceAndPath(RegionesAnomalae.MODID, name));
@@ -58,5 +64,10 @@ public class ModTags
 	private static TagKey<EntityType<?>> createEntityTypeTag(String name)
 	{
 		return TagKey.create(Registries.ENTITY_TYPE, ResourceLocation.fromNamespaceAndPath(RegionesAnomalae.MODID, name));
+	}
+
+	private static TagKey<Item> createItemTag(String name)
+	{
+		return TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath(RegionesAnomalae.MODID, name));
 	}
 }
