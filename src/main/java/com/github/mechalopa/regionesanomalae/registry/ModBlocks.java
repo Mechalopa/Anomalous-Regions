@@ -3,6 +3,7 @@ package com.github.mechalopa.regionesanomalae.registry;
 import java.util.function.Supplier;
 
 import com.github.mechalopa.regionesanomalae.RegionesAnomalae;
+import com.github.mechalopa.regionesanomalae.util.ModUtils;
 import com.github.mechalopa.regionesanomalae.world.level.block.BuriedBoneBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.FumaroleBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.GlowcapBlock;
@@ -21,8 +22,8 @@ import com.github.mechalopa.regionesanomalae.world.level.block.ModSaplingBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.ModTallGrassBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.SoulLycorisBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.SpellflowerBlock;
+import com.github.mechalopa.regionesanomalae.world.level.block.TallDeadBushBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.TallGlowcapBlock;
-import com.github.mechalopa.regionesanomalae.world.level.block.TwistingDeadBushBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.grower.ModTreeGrower;
 
 import net.minecraft.core.registries.Registries;
@@ -50,12 +51,14 @@ public class ModBlocks
 	public static final Supplier<Block> MEGABLOOM_STEM = REGISTRY.register("megabloom_stem", () -> MegabloomStemBlock.create(MapColor.COLOR_LIGHT_GREEN, MapColor.PLANT));
 	public static final Supplier<Block> WHITE_MEGABLOOM_PETAL = REGISTRY.register("white_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.QUARTZ));
 	public static final Supplier<Block> RED_MEGABLOOM_PETAL = REGISTRY.register("red_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_RED));
+	public static final Supplier<Block> ORANGE_MEGABLOOM_PETAL = REGISTRY.register("orange_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_ORANGE));
 	public static final Supplier<Block> YELLOW_MEGABLOOM_PETAL = REGISTRY.register("yellow_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_YELLOW));
 	public static final Supplier<Block> BLUE_MEGABLOOM_PETAL = REGISTRY.register("blue_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_BLUE));
 	public static final Supplier<Block> MAGENTA_MEGABLOOM_PETAL = REGISTRY.register("magenta_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_MAGENTA));
+	public static final Supplier<Block> PINK_MEGABLOOM_PETAL = REGISTRY.register("pink_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_PINK));
 	public static final Supplier<Block> CURLY_GRASS = REGISTRY.register("curly_grass", () -> ModTallGrassBlock.create());
 	public static final Supplier<Block> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> ModDoublePlantBlock.createGrass());
-	public static final Supplier<Block> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> new TwistingDeadBushBlock());
+	public static final Supplier<Block> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> TallDeadBushBlock.create());
 	public static final Supplier<Block> SPELLFLOWER = REGISTRY.register("spellflower", () -> new SpellflowerBlock(MobEffects.REGENERATION, 8.0F));
 	public static final Supplier<Block> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new SoulLycorisBlock(MobEffects.INVISIBILITY, 8.0F));
 	public static final Supplier<Block> GRIM_IRIS = REGISTRY.register("grim_iris", () -> new GrimIrisBlock());
@@ -81,7 +84,7 @@ public class ModBlocks
 	public static final Supplier<Block> POTTED_LIME_GLOWCAP = REGISTRY.register("potted_lime_glowcap", () -> ModFlowerPotBlock.create(LIME_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_SKYBLUE_GLOWCAP = REGISTRY.register("potted_skyblue_glowcap", () -> ModFlowerPotBlock.create(SKYBLUE_GLOWCAP.get()));
 	public static final Supplier<Block> POTTED_PINK_GLOWCAP = REGISTRY.register("potted_pink_glowcap", () -> ModFlowerPotBlock.create(PINK_GLOWCAP.get()));
-	public static final Supplier<Block> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> new FumaroleBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).forceSolidOn().strength(1.25F, 4.2F).lightLevel(p -> FumaroleBlock.isActive(p) ? 1 : 0).sound(SoundType.BASALT).hasPostProcess((state, getter, pos) -> true)));
+	public static final Supplier<Block> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> new FumaroleBlock(BlockBehaviour.Properties.of().mapColor(MapColor.NETHER).instrument(NoteBlockInstrument.BASEDRUM).forceSolidOn().strength(1.25F, 4.2F).lightLevel(p -> FumaroleBlock.isActive(p) ? 1 : 0).sound(SoundType.BASALT).hasPostProcess(ModUtils::always)));
 	public static final Supplier<Block> BURIED_BONE = REGISTRY.register("buried_bone", () -> new BuriedBoneBlock(BlockBehaviour.Properties.of().mapColor(MapColor.SAND).noCollission().strength(0.1F).sound(SoundType.BONE_BLOCK).pushReaction(PushReaction.DESTROY)));
 
 	@SubscribeEvent

@@ -1,5 +1,7 @@
 package com.github.mechalopa.regionesanomalae.world.level.block;
 
+import com.github.mechalopa.regionesanomalae.util.ModUtils;
+
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.ParticleTypes;
@@ -66,6 +68,6 @@ public class MegabloomPetalBlock extends Block
 
 	public static Block create(MapColor mapColor)
 	{
-		return new MegabloomPetalBlock(BlockBehaviour.Properties.of().mapColor(mapColor).strength(0.2F).sound(SoundType.FLOWERING_AZALEA).noOcclusion().isValidSpawn(Blocks::never).ignitedByLava().pushReaction(PushReaction.DESTROY).isRedstoneConductor((state, getter, pos) -> false));
+		return new MegabloomPetalBlock(BlockBehaviour.Properties.of().mapColor(mapColor).strength(0.2F).sound(SoundType.FLOWERING_AZALEA).noOcclusion().isValidSpawn(Blocks::never).ignitedByLava().pushReaction(PushReaction.DESTROY).isRedstoneConductor(ModUtils::never));
 	}
 }

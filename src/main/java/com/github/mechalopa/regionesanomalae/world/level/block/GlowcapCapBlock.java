@@ -1,6 +1,7 @@
 package com.github.mechalopa.regionesanomalae.world.level.block;
 
 import com.github.mechalopa.regionesanomalae.registry.ModParticleTypes;
+import com.github.mechalopa.regionesanomalae.util.ModUtils;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
@@ -44,6 +45,6 @@ public class GlowcapCapBlock extends HalfTransparentBlock
 
 	public static Block create(MapColor mapColor)
 	{
-		return new GlowcapCapBlock(BlockBehaviour.Properties.of().mapColor(mapColor).noOcclusion().instrument(NoteBlockInstrument.BASS).strength(0.2F).sound(SoundType.WOOD).lightLevel(p -> 10).ignitedByLava().isRedstoneConductor((state, getter, pos) -> false));
+		return new GlowcapCapBlock(BlockBehaviour.Properties.of().mapColor(mapColor).noOcclusion().instrument(NoteBlockInstrument.BASS).strength(0.2F).sound(SoundType.WOOD).lightLevel(p -> 10).ignitedByLava().isRedstoneConductor(ModUtils::never));
 	}
 }

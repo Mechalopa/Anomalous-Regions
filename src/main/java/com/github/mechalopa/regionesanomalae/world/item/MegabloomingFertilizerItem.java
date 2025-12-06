@@ -93,13 +93,13 @@ public class MegabloomingFertilizerItem extends Item
 			Holder<Block> holder = blockstate.getBlockHolder();
 			MegabloomingFlower data = holder.getData(ModDataMaps.MEGABLOOMING_FLOWERS);
 
-			if (data != null && data.megabloomFeature() != null && data.chance() > 0.0F)
+			if (data != null && data.feature() != null && data.chance() > 0.0F)
 			{
 				if (level instanceof ServerLevel)
 				{
 					if (level.getRandom().nextDouble() < data.chance())
 					{
-						growFeature((ServerLevel)level, pos, blockstate, level.getRandom(), data.megabloomFeature());
+						growFeature((ServerLevel)level, pos, blockstate, level.getRandom(), data.feature());
 					}
 
 					stack.shrink(1);
@@ -148,6 +148,6 @@ public class MegabloomingFertilizerItem extends Item
 	{
 		Holder<Block> holder = state.getBlockHolder();
 		MegabloomingFlower data = holder.getData(ModDataMaps.MEGABLOOMING_FLOWERS);
-		return data != null && data.megabloomFeature() != null && data.chance() > 0.0F;
+		return data != null && data.feature() != null && data.chance() > 0.0F;
 	}
 }

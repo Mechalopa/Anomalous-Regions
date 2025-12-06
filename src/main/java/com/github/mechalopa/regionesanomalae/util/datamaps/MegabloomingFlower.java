@@ -7,10 +7,10 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
 
-public record MegabloomingFlower(float chance, ResourceKey<ConfiguredFeature<?, ?>> megabloomFeature)
+public record MegabloomingFlower(float chance, ResourceKey<ConfiguredFeature<?, ?>> feature)
 {
 	public static final Codec<MegabloomingFlower> CODEC = RecordCodecBuilder.create(p -> p.group(
 			Codec.floatRange(0.0F, 1.0F).fieldOf("chance").forGetter(MegabloomingFlower::chance),
-			ResourceKey.codec(Registries.CONFIGURED_FEATURE).fieldOf("megabloom_feature").forGetter(MegabloomingFlower::megabloomFeature)
+			ResourceKey.codec(Registries.CONFIGURED_FEATURE).fieldOf("feature").forGetter(MegabloomingFlower::feature)
 			).apply(p, MegabloomingFlower::new));
 }

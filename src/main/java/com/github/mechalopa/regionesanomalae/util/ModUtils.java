@@ -6,6 +6,7 @@ import java.util.Optional;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.util.RandomSource;
+import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.biome.Biome;
@@ -52,6 +53,16 @@ public class ModUtils
 	public static int getSeaLevel(LevelReader level)
 	{
 		return level.getSeaLevel();
+	}
+
+	public static boolean always(BlockState state, BlockGetter level, BlockPos pos)
+	{
+		return true;
+	}
+
+	public static boolean never(BlockState state, BlockGetter level, BlockPos pos)
+	{
+		return false;
 	}
 
 	@Deprecated

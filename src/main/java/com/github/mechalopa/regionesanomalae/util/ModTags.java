@@ -14,17 +14,10 @@ public class ModTags
 {
 	public static final class BlockTags
 	{
-		public static final TagKey<Block> GENERATABLE_DEAD_CORAL_BLOCKS = createBlockTag("generatable_dead_coral_blocks");
-		public static final TagKey<Block> GENERATABLE_DEAD_CORALS = createBlockTag("generatable_dead_corals");
-		public static final TagKey<Block> GENERATABLE_DEAD_WALL_CORALS = createBlockTag("generatable_dead_wall_corals");
+		public static final TagKey<Block> FARMLANDS = createBlockTag("farmlands");
 		public static final TagKey<Block> GLOWCAP_BLOCKS = createBlockTag("glowcap_blocks");
 		public static final TagKey<Block> GLOWCAP_STEMS = createBlockTag("glowcap_stems");
 		public static final TagKey<Block> GRIM_IRIS_PLANTABLE_ON = createBlockTag("grim_iris_plantable_on");
-		public static final TagKey<Block> GROWABLE_TO_ALLIUM_MEGABLOOM = createBlockTag("growable_to_allium_megabloom");
-		public static final TagKey<Block> GROWABLE_TO_CORNFLOWER_MEGABLOOM = createBlockTag("growable_to_cornflower_megabloom");
-		public static final TagKey<Block> GROWABLE_TO_DAISY_MEGABLOOM = createBlockTag("growable_to_daisy_megabloom");
-		public static final TagKey<Block> GROWABLE_TO_DANDELION_MEGABLOOM = createBlockTag("growable_to_dandelion_megabloom");
-		public static final TagKey<Block> GROWABLE_TO_POPPY_MEGABLOOM = createBlockTag("growable_to_poppy_megabloom");
 		public static final TagKey<Block> LICHEN = createBlockTag("lichen");
 		public static final TagKey<Block> MEGABLOOMING_SOILS = createBlockTag("megablooming_soils");
 		public static final TagKey<Block> MEGABLOOM_PETALS = createBlockTag("megabloom_petals");

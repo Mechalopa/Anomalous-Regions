@@ -3,8 +3,10 @@
   "values": [
     "regionesanomalae:white_megabloom_petal",
     "regionesanomalae:red_megabloom_petal",
+    "regionesanomalae:orange_megabloom_petal",
     "regionesanomalae:yellow_megabloom_petal",
     "regionesanomalae:blue_megabloom_petal",
-    "regionesanomalae:magenta_megabloom_petal"
+    "regionesanomalae:magenta_megabloom_petal",
+    "regionesanomalae:pink_megabloom_petal"
   ]
 }

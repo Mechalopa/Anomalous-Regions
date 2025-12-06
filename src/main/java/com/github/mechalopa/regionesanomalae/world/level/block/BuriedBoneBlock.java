@@ -2,6 +2,7 @@ package com.github.mechalopa.regionesanomalae.world.level.block;
 
 import javax.annotation.Nullable;
 
+import com.github.mechalopa.regionesanomalae.util.ModTags;
 import com.mojang.serialization.MapCodec;
 
 import net.minecraft.core.BlockPos;
@@ -129,7 +130,7 @@ public class BuriedBoneBlock extends DirectionalBlock implements SimpleWaterlogg
 	{
 		BlockPos blockpos = pos.relative(direction);
 		BlockState state = level.getBlockState(blockpos);
-		return state.getBlock() instanceof PowderSnowBlock || ((state.getBlock() instanceof FarmBlock || state.getBlock() instanceof DirtPathBlock) && Block.canSupportCenter(level, blockpos, direction.getOpposite())) || state.isFaceSturdy(level, blockpos, direction.getOpposite());
+		return state.getBlock() instanceof PowderSnowBlock || (direction.getAxis().isHorizontal() && (state.is(ModTags.BlockTags.FARMLANDS) || state.getBlock() instanceof FarmBlock || state.getBlock() instanceof DirtPathBlock) && Block.canSupportCenter(level, blockpos, direction.getOpposite())) || state.isFaceSturdy(level, blockpos, direction.getOpposite());
 	}
 
 	@Override

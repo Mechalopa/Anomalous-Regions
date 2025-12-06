@@ -29,6 +29,7 @@ import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.megabl
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.megabloom.DaisyMegabloomFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.megabloom.DandelionMegabloomFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.megabloom.PoppyMegabloomFeature;
+import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.megabloom.TulipMegabloomFeature;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.level.levelgen.feature.Feature;
@@ -55,6 +56,7 @@ public class ModBiomeFeatures
 	public static final Supplier<Feature<BicolorMegabloomConfiguration>> DAISY_MEGABLOOM = REGISTRY.register("daisy_megabloom", () -> new DaisyMegabloomFeature(BicolorMegabloomConfiguration.CODEC));
 	public static final Supplier<Feature<UnicolorMegabloomConfiguration>> DANDELION_MEGABLOOM = REGISTRY.register("dandelion_megabloom", () -> new DandelionMegabloomFeature(UnicolorMegabloomConfiguration.CODEC));
 	public static final Supplier<Feature<UnicolorMegabloomConfiguration>> POPPY_MEGABLOOM = REGISTRY.register("poppy_megabloom", () -> new PoppyMegabloomFeature(UnicolorMegabloomConfiguration.CODEC));
+	public static final Supplier<Feature<UnicolorMegabloomConfiguration>> TULIP_MEGABLOOM = REGISTRY.register("tulip_megabloom", () -> new TulipMegabloomFeature(UnicolorMegabloomConfiguration.CODEC));
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)
