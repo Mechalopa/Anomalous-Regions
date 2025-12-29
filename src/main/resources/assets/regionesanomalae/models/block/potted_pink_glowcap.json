@@ -1,6 +1,6 @@
 {
-  "parent": "regionesanomalae:block/flower_pot_translucent_cross",
-  "render_type": "minecraft:translucent",
+  "parent": "minecraft:block/flower_pot_cross",
+  "render_type": "minecraft:cutout",
   "textures": {
     "plant": "regionesanomalae:block/pink_glowcap"
   }

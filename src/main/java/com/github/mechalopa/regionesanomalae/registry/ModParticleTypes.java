@@ -22,7 +22,7 @@ public class ModParticleTypes
 	private static final DeferredRegister<ParticleType<?>> REGISTRY = DeferredRegister.create(Registries.PARTICLE_TYPE, RegionesAnomalae.MODID);
 
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> ENCHANTMENT_PORTAL = REGISTRY.register("enchantment_portal", () -> new SimpleParticleType(false));
-	public static final DeferredHolder<ParticleType<?>, ParticleType<BlockParticleOption>> FALLING_GLOWCAP_DRIP = REGISTRY.register("falling_glowcap_drip", () -> create(false, BlockParticleOption::codec, BlockParticleOption::streamCodec));
+	public static final DeferredHolder<ParticleType<?>, ParticleType<BlockParticleOption>> GLOWCAP_AIR = REGISTRY.register("glowcap_air", () -> create(false, BlockParticleOption::codec, BlockParticleOption::streamCodec));
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)

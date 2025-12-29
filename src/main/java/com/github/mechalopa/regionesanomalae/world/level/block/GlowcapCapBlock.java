@@ -6,6 +6,7 @@ import com.github.mechalopa.regionesanomalae.util.ModUtils;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.particles.BlockParticleOption;
+import net.minecraft.util.Mth;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
@@ -27,18 +28,15 @@ public class GlowcapCapBlock extends HalfTransparentBlock
 	public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random)
 	{
 		super.animateTick(state, level, pos, random);
+		BlockPos pos1 = pos.below();
 
-		if (random.nextInt(16) == 0)
+		if (!isFaceFull(level.getBlockState(pos1).getCollisionShape(level, pos1), Direction.UP))
 		{
-			BlockPos blockpos = pos.below();
-			BlockState blockstate = level.getBlockState(blockpos);
+			BlockPos pos2 = new BlockPos(pos.getX() + Mth.nextInt(random, -10, 10), pos.getY() - random.nextInt(10), pos.getZ() + Mth.nextInt(random, -10, 10));
 
-			if (!isFaceFull(blockstate.getCollisionShape(level, blockpos), Direction.UP))
+			if (!level.getBlockState(pos2).isCollisionShapeFullBlock(level, pos2))
 			{
-				double d0 = pos.getX() + random.nextDouble();
-				double d1 = pos.getY() - 0.1D;
-				double d2 = pos.getZ() + random.nextDouble();
-				level.addParticle(new BlockParticleOption(ModParticleTypes.FALLING_GLOWCAP_DRIP.get(), state), d0, d1, d2, 0.0D, 0.0D, 0.0D);
+				level.addParticle(new BlockParticleOption(ModParticleTypes.GLOWCAP_AIR.get(), state), pos2.getX() + random.nextDouble(), pos2.getY() + random.nextDouble(), pos2.getZ() + random.nextDouble(), 0.0D, 0.0D, 0.0D);
 			}
 		}
 	}

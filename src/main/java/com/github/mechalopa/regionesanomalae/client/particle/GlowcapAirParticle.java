@@ -1,37 +1,54 @@
 package com.github.mechalopa.regionesanomalae.client.particle;
 
+import java.util.Optional;
+
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
-import net.minecraft.client.particle.DripParticle;
 import net.minecraft.client.particle.Particle;
 import net.minecraft.client.particle.ParticleProvider;
 import net.minecraft.client.particle.ParticleRenderType;
 import net.minecraft.client.particle.SpriteSet;
+import net.minecraft.client.particle.TextureSheetParticle;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.BlockParticleOption;
+import net.minecraft.core.particles.ParticleGroup;
 import net.minecraft.world.level.block.FallingBlock;
 import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.material.Fluids;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.api.distmarker.OnlyIn;
 
 @OnlyIn(Dist.CLIENT)
-public class FallingGlowcapDripParticle extends DripParticle
+public class GlowcapAirParticle extends TextureSheetParticle
 {
-	protected FallingGlowcapDripParticle(ClientLevel level, double x, double y, double z, int lifetime, float red, float green, float blue)
+	protected GlowcapAirParticle(ClientLevel level, double x, double y, double z, double xSpeed, double ySpeed, double zSpeed)
 	{
-		super(level, x, y, z, Fluids.EMPTY);
-		this.lifetime = lifetime;
-		this.rCol = red;
-		this.gCol = green;
-		this.bCol = blue;
+		super(level, x, y, z, xSpeed, ySpeed, zSpeed);
+		this.setSize(0.02F, 0.02F);
+		this.quadSize = this.quadSize * (this.random.nextFloat() * 0.6F + 0.5F);
+		this.lifetime = (int)(16.0D / (Math.random() * 0.8D + 0.2D));
+		this.hasPhysics = false;
+		this.friction = 0.985F;
+		this.gravity = 0.0F;
+		this.setAlpha(0.75F);
+	}
+
+	@Override
+	public Optional<ParticleGroup> getParticleGroup()
+	{
+		return Optional.of(ParticleGroup.SPORE_BLOSSOM);
 	}
 
 	@Override
 	public ParticleRenderType getRenderType()
 	{
 		return ParticleRenderType.PARTICLE_SHEET_TRANSLUCENT;
+	}
+
+	@Override
+	public int getLightColor(float partialTick)
+	{
+		return 240;
 	}
 
 	@OnlyIn(Dist.CLIENT)
@@ -66,12 +83,9 @@ public class FallingGlowcapDripParticle extends DripParticle
 				float red = (i >> 16 & 0xFF) / 255.0F;
 				float green = (i >> 8 & 0xFF) / 255.0F;
 				float blue = (i & 0xFF) / 255.0F;
-				int j = (int)(64.0D / (Math.random() * 0.8D + 0.2D));
-				FallingGlowcapDripParticle particle = new FallingGlowcapDripParticle(level, x, y, z, j, red, green, blue);
+				GlowcapAirParticle particle = new GlowcapAirParticle(level, x, y, z, 0.0, -0.8F, 0.0);
 				particle.pickSprite(this.sprite);
-				particle.gravity = 0.01F;
-				particle.isGlowing = true;
-				particle.setAlpha(0.55F);
+				particle.setColor(red, green, blue);
 				return particle;
 			}
 		}

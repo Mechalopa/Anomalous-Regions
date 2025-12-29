@@ -6,7 +6,7 @@ import javax.annotation.Nullable;
 
 import com.github.mechalopa.regionesanomalae.RegionesAnomalae;
 import com.github.mechalopa.regionesanomalae.client.particle.EnchantmentPortalParticle;
-import com.github.mechalopa.regionesanomalae.client.particle.FallingGlowcapDripParticle;
+import com.github.mechalopa.regionesanomalae.client.particle.GlowcapAirParticle;
 import com.github.mechalopa.regionesanomalae.registry.ModBlocks;
 import com.github.mechalopa.regionesanomalae.registry.ModParticleTypes;
 
@@ -128,6 +128,6 @@ public class ModClientEventBusSubscriber
 	public static void registerParticleProviders(final RegisterParticleProvidersEvent event)
 	{
 		event.registerSpriteSet(ModParticleTypes.ENCHANTMENT_PORTAL.get(), EnchantmentPortalParticle.Provider::new);
-		event.registerSpriteSet(ModParticleTypes.FALLING_GLOWCAP_DRIP.get(), FallingGlowcapDripParticle.Provider::new);
+		event.registerSpriteSet(ModParticleTypes.GLOWCAP_AIR.get(), GlowcapAirParticle.Provider::new);
 	}
 }
