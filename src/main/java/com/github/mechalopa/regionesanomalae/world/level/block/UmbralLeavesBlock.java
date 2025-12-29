@@ -43,23 +43,6 @@ public class UmbralLeavesBlock extends ModLeavesBlock
 		return level.getMaxLightLevel();
 	}
 
-//	@Override
-//	public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random)
-//	{
-//		super.animateTick(state, level, pos, random);
-//
-//		if (random.nextInt(10) == 0)
-//		{
-//			BlockPos blockpos = pos.below();
-//			BlockState blockstate = level.getBlockState(blockpos);
-//
-//			if (!isFaceFull(blockstate.getCollisionShape(level, blockpos), Direction.UP))
-//			{
-//				ParticleUtils.spawnParticleBelow(level, pos, random, ParticleTypes.CHERRY_LEAVES);
-//			}
-//		}
-//	}
-
 	@Override
 	public int getFlammability(BlockState state, BlockGetter getter, BlockPos pos, Direction direction)
 	{

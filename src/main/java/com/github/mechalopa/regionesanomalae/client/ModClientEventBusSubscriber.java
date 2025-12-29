@@ -5,10 +5,11 @@ import java.awt.Color;
 import javax.annotation.Nullable;
 
 import com.github.mechalopa.regionesanomalae.RegionesAnomalae;
+import com.github.mechalopa.regionesanomalae.client.particle.AirParticle;
 import com.github.mechalopa.regionesanomalae.client.particle.EnchantmentPortalParticle;
-import com.github.mechalopa.regionesanomalae.client.particle.GlowcapAirParticle;
 import com.github.mechalopa.regionesanomalae.registry.ModBlocks;
 import com.github.mechalopa.regionesanomalae.registry.ModParticleTypes;
+import com.github.mechalopa.regionesanomalae.util.ModUtils;
 
 import net.minecraft.client.renderer.BiomeColors;
 import net.minecraft.core.BlockPos;
@@ -42,7 +43,7 @@ public class ModClientEventBusSubscriber
 	{
 		event.register((blockstate, getter, pos, tintIndex) -> getMysticalBirchColor(getter, pos), ModBlocks.MYSTICAL_BIRCH_LEAVES.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getSpookySpruceColor(getter, pos), ModBlocks.SPOOKY_SPRUCE_LEAVES.get());
-		event.register((blockstate, getter, pos, tintIndex) -> getUmbralColor(), ModBlocks.UMBRAL_LEAVES.get());
+		event.register((blockstate, getter, pos, tintIndex) -> ModUtils.getUmbralColor(), ModBlocks.UMBRAL_LEAVES.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, pos) : GrassColor.getDefaultColor(), ModBlocks.CURLY_GRASS.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, blockstate.getValue(DoublePlantBlock.HALF) == DoubleBlockHalf.UPPER ? pos.below() : pos) : GrassColor.getDefaultColor(), ModBlocks.TALL_CURLY_GRASS.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getRainbowPetalsColor(blockstate, getter, pos, tintIndex), ModBlocks.RAINBOW_PETALS.get());
@@ -66,11 +67,6 @@ public class ModClientEventBusSubscriber
 	public static int getSpookySpruceColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
 		return calculateColor(getter, pos, 8814946, 6513734, 8, 0.4F);
-	}
-
-	public static int getUmbralColor()
-	{
-		return 5985635;
 	}
 
 	@SuppressWarnings("deprecation")
@@ -128,6 +124,7 @@ public class ModClientEventBusSubscriber
 	public static void registerParticleProviders(final RegisterParticleProvidersEvent event)
 	{
 		event.registerSpriteSet(ModParticleTypes.ENCHANTMENT_PORTAL.get(), EnchantmentPortalParticle.Provider::new);
-		event.registerSpriteSet(ModParticleTypes.GLOWCAP_AIR.get(), GlowcapAirParticle.Provider::new);
+		event.registerSpriteSet(ModParticleTypes.GLOWCAP_AIR.get(), AirParticle.GlowcapAirParticleProvider::new);
+		event.registerSpriteSet(ModParticleTypes.UMBRAFFLESIA_AIR.get(), AirParticle.UmbrafflesiaAirProvider::new);
 	}
 }

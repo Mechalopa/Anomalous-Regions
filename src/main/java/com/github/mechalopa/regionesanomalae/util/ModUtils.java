@@ -24,6 +24,11 @@ public class ModUtils
 		return d0 < 0.05D ? 5233023 : 6470055;
 	}
 
+	public static int getUmbralColor()
+	{
+		return 5985635;
+	}
+
 	public static boolean isEmptyOrWater(LevelAccessor level, BlockPos pos)
 	{
 		return level.isStateAtPosition(pos, DripstoneUtils::isEmptyOrWater);

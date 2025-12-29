@@ -42,6 +42,7 @@ public class ModItems
 	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> createBlockItem(ModBlocks.SOUL_LYCORIS.get()));
 	public static final Supplier<Item> GRIM_IRIS = REGISTRY.register("grim_iris", () -> createDoubleHighBlockItem(ModBlocks.GRIM_IRIS.get()));
 	public static final Supplier<Item> RAINBOW_PETALS = REGISTRY.register("rainbow_petals", () -> createBlockItem(ModBlocks.RAINBOW_PETALS.get()));
+	public static final Supplier<Item> UMBRAFFLESIA = REGISTRY.register("umbrafflesia", () -> createBlockItem(ModBlocks.UMBRAFFLESIA.get()));
 	public static final Supplier<Item> LIME_GLOWCAP_STEM = REGISTRY.register("lime_glowcap_stem", () -> createBlockItem(ModBlocks.LIME_GLOWCAP_STEM.get()));
 	public static final Supplier<Item> LIME_GLOWCAP_BLOCK = REGISTRY.register("lime_glowcap_block", () -> createBlockItem(ModBlocks.LIME_GLOWCAP_BLOCK.get()));
 	public static final Supplier<Item> LIME_GLOWCAP = REGISTRY.register("lime_glowcap", () -> createBlockItem(ModBlocks.LIME_GLOWCAP.get()));

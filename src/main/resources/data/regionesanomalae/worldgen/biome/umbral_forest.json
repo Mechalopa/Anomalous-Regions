@@ -9,7 +9,7 @@
   "creature_spawn_probability": 0.07,
   "downfall": 0.8,
   "effects": {
-    "fog_color": 8484720,
+    "fog_color": 9009532,
     "foliage_color": 5989977,
     "grass_color": 6908015,
     "mood_sound": {
@@ -24,7 +24,7 @@
       "replace_current_music": false,
       "sound": "minecraft:music.overworld.forest"
     },
-    "sky_color": 12171705,
+    "sky_color": 11839412,
     "water_color": 3832426,
     "water_fog_color": 5077600
   },
@@ -84,6 +84,7 @@
       "minecraft:glow_lichen",
       "regionesanomalae:deepslate_totem_umbral_forest",
       "regionesanomalae:umbral_forest_vegetation",
+      "regionesanomalae:umbrafflesia",
       "regionesanomalae:patch_grass_umbral_forest",
       "regionesanomalae:patch_scary_dead_bush_umbral_forest",
       "regionesanomalae:patch_dead_bush_umbral_forest",

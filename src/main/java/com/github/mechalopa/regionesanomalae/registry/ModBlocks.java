@@ -24,6 +24,7 @@ import com.github.mechalopa.regionesanomalae.world.level.block.SoulLycorisBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.SpellflowerBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.TallDeadBushBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.TallGlowcapBlock;
+import com.github.mechalopa.regionesanomalae.world.level.block.UmbrafflesiaBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.UmbralLeavesBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.grower.ModTreeGrower;
 
@@ -67,6 +68,7 @@ public class ModBlocks
 	public static final Supplier<Block> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new SoulLycorisBlock(MobEffects.INVISIBILITY, 8.0F));
 	public static final Supplier<Block> GRIM_IRIS = REGISTRY.register("grim_iris", () -> new GrimIrisBlock());
 	public static final Supplier<Block> RAINBOW_PETALS = REGISTRY.register("rainbow_petals", () -> ModFlowerBedBlock.create());
+	public static final Supplier<Block> UMBRAFFLESIA = REGISTRY.register("umbrafflesia", () -> UmbrafflesiaBlock.create());
 	public static final Supplier<Block> LIME_GLOWCAP_STEM = REGISTRY.register("lime_glowcap_stem", () -> GlowcapStemBlock.create(MapColor.COLOR_LIGHT_GREEN));
 	public static final Supplier<Block> LIME_GLOWCAP_BLOCK = REGISTRY.register("lime_glowcap_block", () -> GlowcapCapBlock.create(MapColor.COLOR_LIGHT_GREEN));
 	public static final Supplier<Block> LIME_GLOWCAP = REGISTRY.register("lime_glowcap", () -> GlowcapBlock.create(MapColor.COLOR_LIGHT_GREEN));

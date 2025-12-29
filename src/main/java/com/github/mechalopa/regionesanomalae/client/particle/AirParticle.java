@@ -12,6 +12,8 @@ import net.minecraft.client.particle.TextureSheetParticle;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.particles.BlockParticleOption;
 import net.minecraft.core.particles.ParticleGroup;
+import net.minecraft.core.particles.SimpleParticleType;
+import net.minecraft.util.Mth;
 import net.minecraft.world.level.block.FallingBlock;
 import net.minecraft.world.level.block.RenderShape;
 import net.minecraft.world.level.block.state.BlockState;
@@ -19,18 +21,19 @@ import net.neoforged.api.distmarker.Dist;
 import net.neoforged.api.distmarker.OnlyIn;
 
 @OnlyIn(Dist.CLIENT)
-public class GlowcapAirParticle extends TextureSheetParticle
+public class AirParticle extends TextureSheetParticle
 {
-	protected GlowcapAirParticle(ClientLevel level, double x, double y, double z, double xSpeed, double ySpeed, double zSpeed)
+	protected boolean isGlowing;
+
+	protected AirParticle(ClientLevel level, SpriteSet sprites, float quadSizeFactor, double x, double y, double z, double xSpeed, double ySpeed, double zSpeed)
 	{
 		super(level, x, y, z, xSpeed, ySpeed, zSpeed);
-		this.setSize(0.02F, 0.02F);
-		this.quadSize = this.quadSize * (this.random.nextFloat() * 0.6F + 0.5F);
-		this.lifetime = (int)(16.0D / (Math.random() * 0.8D + 0.2D));
+		this.setSize(0.01F, 0.01F);
+		this.pickSprite(sprites);
+		this.quadSize = this.quadSize * (this.random.nextFloat() * 0.6F + quadSizeFactor);
+		this.lifetime = Mth.randomBetweenInclusive(level.random, 500, 1000);
 		this.hasPhysics = false;
-		this.friction = 0.985F;
-		this.gravity = 0.0F;
-		this.setAlpha(0.75F);
+		this.gravity = 0.01F;
 	}
 
 	@Override
@@ -48,15 +51,15 @@ public class GlowcapAirParticle extends TextureSheetParticle
 	@Override
 	public int getLightColor(float partialTick)
 	{
-		return 240;
+		return this.isGlowing ? 240 : super.getLightColor(partialTick);
 	}
 
 	@OnlyIn(Dist.CLIENT)
-	public static class Provider implements ParticleProvider<BlockParticleOption>
+	public static class GlowcapAirParticleProvider implements ParticleProvider<BlockParticleOption>
 	{
 		private final SpriteSet sprite;
 
-		public Provider(SpriteSet sprite)
+		public GlowcapAirParticleProvider(SpriteSet sprite)
 		{
 			this.sprite = sprite;
 		}
@@ -83,11 +86,36 @@ public class GlowcapAirParticle extends TextureSheetParticle
 				float red = (i >> 16 & 0xFF) / 255.0F;
 				float green = (i >> 8 & 0xFF) / 255.0F;
 				float blue = (i & 0xFF) / 255.0F;
-				GlowcapAirParticle particle = new GlowcapAirParticle(level, x, y, z, 0.0, -0.8F, 0.0);
-				particle.pickSprite(this.sprite);
+				AirParticle particle = new AirParticle(level, this.sprite, 0.5F, x, y, z, 0.0D, -0.8D, 0.0D);
+				particle.setSize(0.02F, 0.02F);
 				particle.setColor(red, green, blue);
+				particle.setAlpha(0.75F);
+				particle.isGlowing = true;
+				particle.friction = 0.985F;
 				return particle;
 			}
+		}
+	}
+
+	@OnlyIn(Dist.CLIENT)
+	public static class UmbrafflesiaAirProvider implements ParticleProvider<SimpleParticleType>
+	{
+		private final SpriteSet sprite;
+
+		public UmbrafflesiaAirProvider(SpriteSet sprite)
+		{
+			this.sprite = sprite;
+		}
+
+		@Override
+		public Particle createParticle(SimpleParticleType type, ClientLevel level, double x, double y, double z, double xSpeed, double ySpeed, double zSpeed)
+		{
+			AirParticle particle = new AirParticle(level, this.sprite, 0.2F, x, y - 0.125D, z, 0.0D, -0.8D, 0.0D);
+			float f = particle.random.nextFloat() * 0.1F + 0.2F;
+			particle.setColor(f, f, f);
+			particle.setAlpha(0.95F);
+			particle.friction = 0.99F;
+			return particle;
 		}
 	}
 }

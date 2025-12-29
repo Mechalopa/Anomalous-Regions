@@ -19,6 +19,9 @@ import net.minecraft.world.level.material.MapColor;
 
 public class GlowcapCapBlock extends HalfTransparentBlock
 {
+	private static final int PARTICLE_XZ_RADIUS = 10;
+	private static final int PARTICLE_Y_MAX = 10;
+
 	public GlowcapCapBlock(BlockBehaviour.Properties properties)
 	{
 		super(properties);
@@ -32,7 +35,7 @@ public class GlowcapCapBlock extends HalfTransparentBlock
 
 		if (!isFaceFull(level.getBlockState(pos1).getCollisionShape(level, pos1), Direction.UP))
 		{
-			BlockPos pos2 = new BlockPos(pos.getX() + Mth.nextInt(random, -10, 10), pos.getY() - random.nextInt(10), pos.getZ() + Mth.nextInt(random, -10, 10));
+			BlockPos pos2 = new BlockPos(pos.getX() + Mth.nextInt(random, -PARTICLE_XZ_RADIUS, PARTICLE_XZ_RADIUS), pos.getY() - random.nextInt(PARTICLE_Y_MAX), pos.getZ() + Mth.nextInt(random, -PARTICLE_XZ_RADIUS, PARTICLE_XZ_RADIUS));
 
 			if (!level.getBlockState(pos2).isCollisionShapeFullBlock(level, pos2))
 			{
