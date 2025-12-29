@@ -20,6 +20,7 @@ public class ModBiomes
 	public static final ResourceKey<Biome> PUMPKIN_PATCHES = createKey("pumpkin_patches");
 	public static final ResourceKey<Biome> SNOWY_GARDEN = createKey("snowy_garden");
 	public static final ResourceKey<Biome> SPIKY_REEFS = createKey("spiky_reefs");
+	public static final ResourceKey<Biome> UMBRAL_FOREST = createKey("umbral_forest");
 	public static final ResourceKey<Biome> VOLCANIC_PEAKS = createKey("volcanic_peaks");
 
 	private static ResourceKey<Biome> createKey(String name)

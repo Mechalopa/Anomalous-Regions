@@ -24,6 +24,7 @@ public class ModTags
 		public static final TagKey<Block> REPLACEABLE_BY_HUGE_GLOWCAPS = createBlockTag("replaceable_by_huge_glowcaps");
 		public static final TagKey<Block> REPLACEABLE_BY_MEGABLOOMS = createBlockTag("replaceable_by_megablooms");
 		public static final TagKey<Block> REPLACEABLE_BY_PLANTED_HUGE_GLOWCAPS = createBlockTag("replaceable_by_planted_huge_glowcaps");
+		public static final TagKey<Block> SCARY_DEAD_BUSH_MAY_PLACE_ON = createBlockTag("scary_dead_bush_may_place_on");
 		public static final TagKey<Block> SOUL_LYCORIS_PLANTABLE_ON = createBlockTag("soul_lycoris_plantable_on");
 		public static final TagKey<Block> SPELLFLOWER_PLANTABLE_ON = createBlockTag("spellflower_plantable_on");
 		public static final TagKey<Block> TWISTING_DEAD_BUSH_MAY_PLACE_ON = createBlockTag("twisting_dead_bush_may_place_on");
@@ -42,6 +43,7 @@ public class ModTags
 	public static final class ItemTags
 	{
 		public static final TagKey<Item> DYE_DUPLICATION_INGREDIENTS = createItemTag("dye_duplication_ingredients");
+		public static final TagKey<Item> NOT_DUPLICATABLE_DYES = createItemTag("not_duplicatable_dyes");
 	}
 
 	private static TagKey<Block> createBlockTag(String name)

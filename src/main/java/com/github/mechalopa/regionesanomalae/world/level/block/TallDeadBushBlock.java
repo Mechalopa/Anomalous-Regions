@@ -24,7 +24,7 @@ public class TallDeadBushBlock extends ModDoublePlantBlock implements IShearable
 	@Override
 	protected boolean mayPlaceOn(BlockState state, BlockGetter level, BlockPos pos)
 	{
-		return this == ModBlocks.TWISTING_DEAD_BUSH.get() ? state.is(ModTags.BlockTags.TWISTING_DEAD_BUSH_MAY_PLACE_ON) : state.is(BlockTags.DEAD_BUSH_MAY_PLACE_ON);
+		return this == ModBlocks.SCARY_DEAD_BUSH.get() ? state.is(ModTags.BlockTags.SCARY_DEAD_BUSH_MAY_PLACE_ON) : (this == ModBlocks.TWISTING_DEAD_BUSH.get() ? state.is(ModTags.BlockTags.TWISTING_DEAD_BUSH_MAY_PLACE_ON) : state.is(BlockTags.DEAD_BUSH_MAY_PLACE_ON));
 	}
 
 	public static Block create()

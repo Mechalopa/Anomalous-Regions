@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cross": "regionesanomalae:block/scary_dead_bush_bottom"
+  }
+}

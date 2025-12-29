@@ -47,9 +47,7 @@
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
-    [
-      "regionesanomalae:sandstone_columns_boneyard"
-    ],
+    [],
     [],
     [
       "minecraft:ore_dirt",
@@ -92,8 +90,7 @@
       "minecraft:glow_lichen",
       "regionesanomalae:dead_coral_boneyard",
       "regionesanomalae:patch_buried_bone_boneyard",
-      "regionesanomalae:patch_bone_block_boneyard",
-      "regionesanomalae:patch_twisting_dead_bush_boneyard",
+      "regionesanomalae:patch_scary_dead_bush_boneyard",
       "regionesanomalae:patch_dead_bush_boneyard",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",

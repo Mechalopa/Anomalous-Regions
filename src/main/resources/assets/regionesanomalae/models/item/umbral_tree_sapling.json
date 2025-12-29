@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "regionesanomalae:item/rainbow_essence"
+    "layer0": "regionesanomalae:block/umbral_tree_sapling"
   }
 }

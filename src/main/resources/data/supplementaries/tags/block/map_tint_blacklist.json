@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "regionesanomalae:scary_dead_bush",
     "regionesanomalae:twisting_dead_bush"
   ]
 }

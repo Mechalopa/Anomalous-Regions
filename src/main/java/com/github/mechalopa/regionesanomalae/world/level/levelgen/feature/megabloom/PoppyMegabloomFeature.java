@@ -13,7 +13,7 @@ public class PoppyMegabloomFeature extends AbstractUnicolorMegabloomFeature
 	@Override
 	public boolean isPetalPlaceable(int petalRadius, int stemHeight, int x, int y, int z)
 	{
-		final boolean flag = y == stemHeight && x >= -1 && x <= 1 && z >= -1 && z <= 1;
+		final boolean flag = y == stemHeight && Math.abs(x) <= 1 && Math.abs(z) <= 1;
 		final boolean flag1 = y == stemHeight + 1 && (((x == -petalRadius || x == petalRadius || z == -petalRadius || z == petalRadius) && x != z && x != -z) || (x == 0 && z == 0));
 		return flag || flag1;
 	}

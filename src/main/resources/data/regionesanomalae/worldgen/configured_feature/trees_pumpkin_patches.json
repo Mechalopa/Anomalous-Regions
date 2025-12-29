@@ -1,31 +1,57 @@
 {
   "type": "minecraft:random_selector",
   "config": {
-    "default": "regionesanomalae:oak_cobwebs",
+    "default": {
+      "feature": {
+        "type": "regionesanomalae:weighted_selector",
+        "config": {
+          "entries": [
+            {
+              "feature": "minecraft:oak_checked",
+              "weight": 1
+            },
+            {
+              "feature": "regionesanomalae:oak_cobwebs",
+              "weight": 2
+            }
+          ]
+        }
+      },
+      "placement": []
+    },
     "features": [
       {
-        "chance": 0.333,
-        "feature": "regionesanomalae:spruce_cobwebs"
-      },
-      {
-        "chance": 0.111,
-        "feature": "regionesanomalae:spooky_spruce_cobwebs"
-      },
-      {
-        "chance": 0.1665,
-        "feature": "minecraft:spruce_checked"
-      },
-      {
-        "chance": 0.0555,
-        "feature": "regionesanomalae:spooky_spruce_checked"
+        "chance": 0.666,
+        "feature": {
+          "feature": {
+            "type": "regionesanomalae:weighted_selector",
+            "config": {
+              "entries": [
+                {
+                  "feature": "minecraft:spruce_checked",
+                  "weight": 3
+                },
+                {
+                  "feature": "regionesanomalae:spruce_cobwebs",
+                  "weight": 6
+                },
+                {
+                  "feature": "regionesanomalae:spooky_spruce_checked",
+                  "weight": 1
+                },
+                {
+                  "feature": "regionesanomalae:spooky_spruce_cobwebs",
+                  "weight": 2
+                }
+              ]
+            }
+          },
+          "placement": []
+        }
       },
       {
         "chance": 0.05,
         "feature": "regionesanomalae:fancy_oak_cobwebs"
-      },
-      {
-        "chance": 0.05,
-        "feature": "minecraft:oak_checked"
       }
     ]
   }

@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "regionesanomalae:block/scary_dead_bush_bottom"
+    },
+    "half=upper": {
+      "model": "regionesanomalae:block/scary_dead_bush_top"
+    }
+  }
+}

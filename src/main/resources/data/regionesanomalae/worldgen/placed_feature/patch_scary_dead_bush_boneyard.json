@@ -1,13 +1,9 @@
 {
-  "feature": "regionesanomalae:patch_twisting_dead_bush",
+  "feature": "regionesanomalae:patch_scary_dead_bush",
   "placement": [
     {
-      "type": "minecraft:count",
-      "count": {
-        "type": "minecraft:uniform",
-        "max_inclusive": 3,
-        "min_inclusive": 1
-      }
+      "type": "minecraft:rarity_filter",
+      "chance": 4
     },
     {
       "type": "minecraft:in_square"

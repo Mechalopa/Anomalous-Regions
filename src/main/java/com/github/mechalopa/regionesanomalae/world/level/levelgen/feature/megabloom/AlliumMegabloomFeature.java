@@ -13,7 +13,7 @@ public class AlliumMegabloomFeature extends AbstractUnicolorMegabloomFeature
 	@Override
 	public boolean isPetalPlaceable(int petalRadius, int stemHeight, int x, int y, int z)
 	{
-		final boolean flag = (y == stemHeight || y == stemHeight + 3) && x >= -1 && x <= 1 && z >= -1 && z <= 1;
+		final boolean flag = (y == stemHeight || y == stemHeight + 3) && Math.abs(x) <= 1 && Math.abs(z) <= 1;
 		final boolean flag1 = (y == stemHeight + 1 || y == stemHeight + 2) && Math.abs(x) + Math.abs(z) <= 3;
 		return flag || flag1;
 	}

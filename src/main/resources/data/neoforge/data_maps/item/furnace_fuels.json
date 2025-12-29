@@ -3,6 +3,9 @@
     "#regionesanomalae:megabloom_stems": {
       "burn_time": 300
     },
+    "regionesanomalae:scary_dead_bush": {
+      "burn_time": 200
+    },
     "regionesanomalae:twisting_dead_bush": {
       "burn_time": 200
     }

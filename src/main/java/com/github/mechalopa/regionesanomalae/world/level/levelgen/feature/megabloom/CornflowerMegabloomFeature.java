@@ -13,8 +13,8 @@ public class CornflowerMegabloomFeature extends AbstractUnicolorMegabloomFeature
 	@Override
 	public boolean isPetalPlaceable(int petalRadius, int stemHeight, int x, int y, int z)
 	{
-		final boolean flag = y == stemHeight && ((x >= -2 && x <= 2 && z >= -2 && z <= 2) || Math.abs(x) == 1 || Math.abs(z) == 1);
-		final boolean flag1 = y == stemHeight + 1 && x >= -2 && x <= 2 && z >= -2 && z <= 2 && (Math.abs(x) + Math.abs(z) == 2 || Math.abs(x) + Math.abs(z) == 4);
+		final boolean flag = y == stemHeight && ((Math.abs(x) <= 2 && Math.abs(z) <= 2) || Math.abs(x) == 1 || Math.abs(z) == 1);
+		final boolean flag1 = y == stemHeight + 1 && Math.abs(x) <= 2 && Math.abs(z) <= 2 && (Math.abs(x) + Math.abs(z) == 2 || Math.abs(x) + Math.abs(z) == 4);
 		return flag || flag1;
 	}
 

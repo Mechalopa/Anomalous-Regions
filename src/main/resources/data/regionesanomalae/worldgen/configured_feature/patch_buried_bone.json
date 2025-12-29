@@ -19,10 +19,10 @@
               "minecraft:clay",
               "minecraft:snow_block",
               "minecraft:soul_sand",
-              "minecraft:soul_soil"
+              "minecraft:soul_soil",
+              "minecraft:light_gray_terracotta"
             ]
-          },
-          "chance_of_bone_block": 0.4
+          }
         }
       },
       "placement": [

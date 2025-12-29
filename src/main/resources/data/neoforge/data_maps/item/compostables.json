@@ -1,7 +1,13 @@
 {
   "values": {
-    "#regionesanomalae:leaves": {
+    "regionesanomalae:mystical_birch_leaves": {
       "chance": 0.3
+    },
+    "regionesanomalae:spooky_spruce_leaves": {
+      "chance": 0.3
+    },
+    "regionesanomalae:umbral_leaves": {
+      "chance": 0.65
     },
     "#regionesanomalae:lichen": {
       "chance": 0.5

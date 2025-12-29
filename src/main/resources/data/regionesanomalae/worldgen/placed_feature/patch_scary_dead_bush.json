@@ -1,16 +1,12 @@
 {
-  "feature": "regionesanomalae:patch_bone_block_boneyard",
+  "feature": "regionesanomalae:patch_scary_dead_bush",
   "placement": [
-    {
-      "type": "minecraft:rarity_filter",
-      "chance": 2
-    },
     {
       "type": "minecraft:count",
       "count": {
         "type": "minecraft:uniform",
         "max_inclusive": 3,
-        "min_inclusive": 2
+        "min_inclusive": 1
       }
     },
     {
@@ -18,7 +14,7 @@
     },
     {
       "type": "minecraft:heightmap",
-      "heightmap": "OCEAN_FLOOR_WG"
+      "heightmap": "WORLD_SURFACE_WG"
     },
     {
       "type": "minecraft:biome"

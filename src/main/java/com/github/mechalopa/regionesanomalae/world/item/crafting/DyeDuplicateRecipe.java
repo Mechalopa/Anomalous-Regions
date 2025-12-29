@@ -39,7 +39,7 @@ public class DyeDuplicateRecipe extends CustomRecipe
 				}
 				else
 				{
-					if (!(stack1.getItem() instanceof DyeItem) || !stack.isEmpty())
+					if (!isDuplicatableDyes(stack1) || !stack.isEmpty())
 					{
 						return false;
 					}
@@ -51,6 +51,11 @@ public class DyeDuplicateRecipe extends CustomRecipe
 		}
 
 		return flag && !stack.isEmpty() && i >= 2 && i <= Math.min(9, stack.getItem().getDefaultMaxStackSize());
+	}
+
+	public static boolean isDuplicatableDyes(ItemStack stack)
+	{
+		return stack.getItem() instanceof DyeItem && !stack.is(ModTags.ItemTags.NOT_DUPLICATABLE_DYES);
 	}
 
 	@Override
@@ -69,7 +74,7 @@ public class DyeDuplicateRecipe extends CustomRecipe
 				{
 					i++;
 				}
-				else if (stack1.getItem() instanceof DyeItem && stack.isEmpty())
+				else if (isDuplicatableDyes(stack1) && stack.isEmpty())
 				{
 					stack = stack1;
 					i++;

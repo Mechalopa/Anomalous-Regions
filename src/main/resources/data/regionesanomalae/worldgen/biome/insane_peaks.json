@@ -8,6 +8,10 @@
   },
   "downfall": 0.9,
   "effects": {
+    "additions_sound": {
+      "sound": "minecraft:ambient.warped_forest.additions",
+      "tick_chance": 0.00555
+    },
     "fog_color": 10518688,
     "foliage_color": 6841712,
     "grass_color": 9210731,

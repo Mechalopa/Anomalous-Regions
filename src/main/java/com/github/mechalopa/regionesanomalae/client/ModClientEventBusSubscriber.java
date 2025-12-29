@@ -42,6 +42,7 @@ public class ModClientEventBusSubscriber
 	{
 		event.register((blockstate, getter, pos, tintIndex) -> getMysticalBirchColor(getter, pos), ModBlocks.MYSTICAL_BIRCH_LEAVES.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getSpookySpruceColor(getter, pos), ModBlocks.SPOOKY_SPRUCE_LEAVES.get());
+		event.register((blockstate, getter, pos, tintIndex) -> getUmbralColor(), ModBlocks.UMBRAL_LEAVES.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, pos) : GrassColor.getDefaultColor(), ModBlocks.CURLY_GRASS.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getter != null && pos != null ? BiomeColors.getAverageGrassColor(getter, blockstate.getValue(DoublePlantBlock.HALF) == DoubleBlockHalf.UPPER ? pos.below() : pos) : GrassColor.getDefaultColor(), ModBlocks.TALL_CURLY_GRASS.get());
 		event.register((blockstate, getter, pos, tintIndex) -> getRainbowPetalsColor(blockstate, getter, pos, tintIndex), ModBlocks.RAINBOW_PETALS.get());
@@ -53,7 +54,7 @@ public class ModClientEventBusSubscriber
 		event.register((stack, tintIndex) -> {
 			BlockState blockstate = ((BlockItem)stack.getItem()).getBlock().defaultBlockState();
 			return event.getBlockColors().getColor(blockstate, null, null, tintIndex);
-		}, ModBlocks.MYSTICAL_BIRCH_LEAVES.get(), ModBlocks.SPOOKY_SPRUCE_LEAVES.get(), ModBlocks.CURLY_GRASS.get());
+		}, ModBlocks.MYSTICAL_BIRCH_LEAVES.get(), ModBlocks.SPOOKY_SPRUCE_LEAVES.get(), ModBlocks.UMBRAL_LEAVES.get(), ModBlocks.CURLY_GRASS.get());
 		event.register((stack, tintIndex) -> GrassColor.get(0.5D, 1.0D), ModBlocks.TALL_CURLY_GRASS.get());
 	}
 
@@ -65,6 +66,11 @@ public class ModClientEventBusSubscriber
 	public static int getSpookySpruceColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
 		return calculateColor(getter, pos, 8814946, 6513734, 8, 0.4F);
+	}
+
+	public static int getUmbralColor()
+	{
+		return 5985635;
 	}
 
 	@SuppressWarnings("deprecation")

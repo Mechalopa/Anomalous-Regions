@@ -7,42 +7,42 @@
           "feature": "regionesanomalae:underground_small_huge_lime_glowcap",
           "placement": []
         },
-        "weight": 26
+        "weight": 25
       },
       {
         "feature": {
           "feature": "regionesanomalae:underground_small_huge_lime_glowcap_2",
           "placement": []
         },
-        "weight": 26
+        "weight": 25
       },
       {
         "feature": {
           "feature": "regionesanomalae:underground_small_huge_skyblue_glowcap",
           "placement": []
         },
-        "weight": 7
+        "weight": 8
       },
       {
         "feature": {
           "feature": "regionesanomalae:underground_small_huge_skyblue_glowcap_2",
           "placement": []
         },
-        "weight": 7
+        "weight": 8
       },
       {
         "feature": {
           "feature": "regionesanomalae:underground_small_huge_pink_glowcap",
           "placement": []
         },
-        "weight": 2
+        "weight": 3
       },
       {
         "feature": {
           "feature": "regionesanomalae:underground_small_huge_pink_glowcap_2",
           "placement": []
         },
-        "weight": 2
+        "weight": 3
       }
     ]
   }

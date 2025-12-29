@@ -13,6 +13,7 @@ public class ModConfiguredFeatures
 	public static final ResourceKey<ConfiguredFeature<?, ?>> MYSTICAL_BIRCH_BEES_005 = createKey("mystical_birch_bees_005");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> SPOOKY_SPRUCE = createKey("spooky_spruce");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> MEGA_SPOOKY_SPRUCE = createKey("mega_spooky_spruce");
+	public static final ResourceKey<ConfiguredFeature<?, ?>> UMBRAL_TREE = createKey("umbral_tree");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_LIME_GLOWCAP_PLANTED = createKey("huge_lime_glowcap_planted");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_SKYBLUE_GLOWCAP_PLANTED = createKey("huge_skyblue_glowcap_planted");
 	public static final ResourceKey<ConfiguredFeature<?, ?>> HUGE_PINK_GLOWCAP_PLANTED = createKey("huge_pink_glowcap_planted");

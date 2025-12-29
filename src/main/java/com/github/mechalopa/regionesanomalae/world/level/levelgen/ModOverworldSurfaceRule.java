@@ -63,7 +63,8 @@ public class ModOverworldSurfaceRule
 		SurfaceRules.ConditionSource surfaceNoiseCondition = SurfaceRules.noiseCondition(Noises.SURFACE, -0.909D, -0.5454D);
 		SurfaceRules.ConditionSource surfaceNoiseCondition1 = SurfaceRules.noiseCondition(Noises.SURFACE, -0.1818D, 0.1818D);
 		SurfaceRules.ConditionSource surfaceNoiseCondition2 = SurfaceRules.noiseCondition(Noises.SURFACE, 0.5454D, 0.909D);
-		SurfaceRules.ConditionSource secondarySurfaceNoiseCondition = SurfaceRules.noiseCondition(Noises.SURFACE_SECONDARY, 0.1818D, 0.5454D);
+		SurfaceRules.ConditionSource secondarySurfaceNoiseCondition = SurfaceRules.noiseCondition(Noises.SURFACE_SECONDARY, -0.5454D, -0.1818D);
+		SurfaceRules.ConditionSource secondarySurfaceNoiseCondition1 = SurfaceRules.noiseCondition(Noises.SURFACE_SECONDARY, 0.1818D, 0.5454D);
 		SurfaceRules.ConditionSource steepCondition = SurfaceRules.steep();
         SurfaceRules.RuleSource grassBlockRule = SurfaceRules.sequence(SurfaceRules.ifTrue(waterBlockCheckCondition, GRASS_BLOCK), DIRT);
 		SurfaceRules.RuleSource sandRule = SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, SANDSTONE), SAND);
@@ -72,12 +73,26 @@ public class ModOverworldSurfaceRule
 		SurfaceRules.RuleSource packedMudRule = SurfaceRules.ifTrue(waterBlockCheckCondition, PACKED_MUD);
 		SurfaceRules.RuleSource biomeRule = SurfaceRules.sequence(
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.VOLCANIC_PEAKS),
-			SurfaceRules.sequence(
-				SurfaceRules.ifTrue(surfaceNoiseCondition, BLACKSTONE),
-				SurfaceRules.ifTrue(surfaceNoiseCondition1, BASALT),
-				SurfaceRules.ifTrue(surfaceNoiseCondition2, BASALT),
-				SMOOTH_BASALT
-			)),
+				SurfaceRules.sequence(
+					SurfaceRules.ifTrue(surfaceNoiseCondition, BLACKSTONE),
+					SurfaceRules.ifTrue(surfaceNoiseCondition1, BASALT),
+					SurfaceRules.ifTrue(surfaceNoiseCondition2, BASALT),
+					SMOOTH_BASALT
+				)
+			),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.BONEYARD),
+				SurfaceRules.sequence(
+					SurfaceRules.ifTrue(surfaceNoiseCondition, gravelRule),
+					SurfaceRules.ifTrue(surfaceNoiseCondition1,
+						SurfaceRules.sequence(
+							SurfaceRules.ifTrue(secondarySurfaceNoiseCondition1, SANDSTONE),
+							sandRule
+						)
+					),
+					SurfaceRules.ifTrue(surfaceNoiseCondition2, gravelRule),
+					LIGHT_GRAY_TERRACOTTA
+				)
+			),
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.SPIKY_REEFS), STONE)
 		);
 		SurfaceRules.RuleSource biomeRule1 = SurfaceRules.sequence(
@@ -93,16 +108,8 @@ public class ModOverworldSurfaceRule
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.ABANDONED_FIELDS),
 				SurfaceRules.sequence(
 					SurfaceRules.ifTrue(surfaceNoiseCondition1, DIRT),
-					SurfaceRules.ifTrue(secondarySurfaceNoiseCondition, packedMudRule),
+					SurfaceRules.ifTrue(secondarySurfaceNoiseCondition1, packedMudRule),
 					DIRT
-				)
-			),
-			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.BONEYARD),
-				SurfaceRules.sequence(
-					SurfaceRules.ifTrue(surfaceNoiseCondition, gravelRule),
-					SurfaceRules.ifTrue(surfaceNoiseCondition1, sandRule),
-					SurfaceRules.ifTrue(surfaceNoiseCondition2, gravelRule),
-					SANDSTONE
 				)
 			),
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS), SurfaceRules.ifTrue(waterBlockCheckCondition,
@@ -132,17 +139,17 @@ public class ModOverworldSurfaceRule
 						)
 					),
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0125D, 0.025D), COARSE_DIRT),
-					SurfaceRules.ifTrue(secondarySurfaceNoiseCondition, packedMudRule),
+					SurfaceRules.ifTrue(secondarySurfaceNoiseCondition1, packedMudRule),
 					grassBlockRule
 				)
 			),
-			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.BONEYARD),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.UMBRAL_FOREST),
 				SurfaceRules.sequence(
-					SurfaceRules.ifTrue(surfaceNoiseCondition, gravelRule),
-					SurfaceRules.ifTrue(surfaceNoiseCondition1, sandRule),
-					SurfaceRules.ifTrue(surfaceNoiseCondition2, gravelRule),
-					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, 0.0D, 0.0025D), sandRule),
-					SANDSTONE
+					SurfaceRules.ifTrue(surfaceNoiseCondition, COARSE_DIRT),
+					SurfaceRules.ifTrue(surfaceNoiseCondition2, COARSE_DIRT),
+					SurfaceRules.ifTrue(secondarySurfaceNoiseCondition, COARSE_DIRT),
+					SurfaceRules.ifTrue(secondarySurfaceNoiseCondition1, COARSE_DIRT),
+					grassBlockRule
 				)
 			),
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS),
@@ -207,8 +214,9 @@ public class ModOverworldSurfaceRule
 							SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.BONEYARD),
 								SurfaceRules.sequence(
 									SurfaceRules.ifTrue(surfaceNoiseCondition, STONE),
+									SurfaceRules.ifTrue(surfaceNoiseCondition1, SANDSTONE),
 									SurfaceRules.ifTrue(surfaceNoiseCondition2, STONE),
-									SANDSTONE
+									LIGHT_GRAY_TERRACOTTA
 								)
 							)
 						)

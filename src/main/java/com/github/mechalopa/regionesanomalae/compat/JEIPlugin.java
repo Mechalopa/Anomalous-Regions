@@ -15,7 +15,6 @@ import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.core.NonNullList;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.world.item.DyeItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.crafting.CraftingBookCategory;
@@ -50,7 +49,7 @@ public class JEIPlugin implements IModPlugin
 				{
 					int i = 0;
 					Iterable<ItemStack> stacks = registration.getIngredientManager().getAllItemStacks().stream().filter(p -> {
-						return !p.isEmpty() && p.getItem() != null && p.getItem() instanceof DyeItem && p.getItem().getDefaultMaxStackSize() >= 2;
+						return !p.isEmpty() && p.getItem() != null && DyeDuplicateRecipe.isDuplicatableDyes(p) && p.getItem().getDefaultMaxStackSize() >= 2;
 					}).toList();
 
 					for (ItemStack stack : stacks)

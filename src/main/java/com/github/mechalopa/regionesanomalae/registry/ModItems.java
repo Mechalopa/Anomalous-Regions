@@ -24,6 +24,8 @@ public class ModItems
 	public static final Supplier<Item> SPOOKY_SPRUCE_WOOD = REGISTRY.register("spooky_spruce_wood", () -> createBlockItem(ModBlocks.SPOOKY_SPRUCE_WOOD.get()));
 	public static final Supplier<Item> SPOOKY_SPRUCE_LEAVES = REGISTRY.register("spooky_spruce_leaves", () -> createBlockItem(ModBlocks.SPOOKY_SPRUCE_LEAVES.get()));
 	public static final Supplier<Item> SPOOKY_SPRUCE_SAPLING = REGISTRY.register("spooky_spruce_sapling", () -> createBlockItem(ModBlocks.SPOOKY_SPRUCE_SAPLING.get()));
+	public static final Supplier<Item> UMBRAL_LEAVES = REGISTRY.register("umbral_leaves", () -> createBlockItem(ModBlocks.UMBRAL_LEAVES.get()));
+	public static final Supplier<Item> UMBRAL_TREE_SAPLING = REGISTRY.register("umbral_tree_sapling", () -> createBlockItem(ModBlocks.UMBRAL_TREE_SAPLING.get()));
 	public static final Supplier<Item> MEGABLOOM_STEM = REGISTRY.register("megabloom_stem", () -> createBlockItem(ModBlocks.MEGABLOOM_STEM.get()));
 	public static final Supplier<Item> WHITE_MEGABLOOM_PETAL = REGISTRY.register("white_megabloom_petal", () -> createBlockItem(ModBlocks.WHITE_MEGABLOOM_PETAL.get()));
 	public static final Supplier<Item> RED_MEGABLOOM_PETAL = REGISTRY.register("red_megabloom_petal", () -> createBlockItem(ModBlocks.RED_MEGABLOOM_PETAL.get()));
@@ -34,6 +36,7 @@ public class ModItems
 	public static final Supplier<Item> PINK_MEGABLOOM_PETAL = REGISTRY.register("pink_megabloom_petal", () -> createBlockItem(ModBlocks.PINK_MEGABLOOM_PETAL.get()));
 	public static final Supplier<Item> CURLY_GRASS = REGISTRY.register("curly_grass", () -> createBlockItem(ModBlocks.CURLY_GRASS.get()));
 	public static final Supplier<Item> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> createDoubleHighBlockItem(ModBlocks.TALL_CURLY_GRASS.get()));
+	public static final Supplier<Item> SCARY_DEAD_BUSH = REGISTRY.register("scary_dead_bush", () -> createDoubleHighBlockItem(ModBlocks.SCARY_DEAD_BUSH.get()));
 	public static final Supplier<Item> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> createDoubleHighBlockItem(ModBlocks.TWISTING_DEAD_BUSH.get()));
 	public static final Supplier<Item> SPELLFLOWER = REGISTRY.register("spellflower", () -> createBlockItem(ModBlocks.SPELLFLOWER.get()));
 	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> createBlockItem(ModBlocks.SOUL_LYCORIS.get()));
@@ -56,7 +59,7 @@ public class ModItems
 	public static final Supplier<Item> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> createBlockItem(ModBlocks.BASALTIC_FUMAROLE.get()));
 
 	public static final Supplier<Item> MEGABLOOMING_FERTILIZER = REGISTRY.register("megablooming_fertilizer", () -> new MegabloomingFertilizerItem(new Item.Properties()));
-	public static final Supplier<Item> RAINBOW_ESSENCE = REGISTRY.register("rainbow_essence", () -> new Item(new Item.Properties()));
+	public static final Supplier<Item> CHROMATIC_ESSENCE = REGISTRY.register("chromatic_essence", () -> new Item(new Item.Properties()));
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)

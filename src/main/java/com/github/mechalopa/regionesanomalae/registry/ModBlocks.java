@@ -24,6 +24,7 @@ import com.github.mechalopa.regionesanomalae.world.level.block.SoulLycorisBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.SpellflowerBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.TallDeadBushBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.TallGlowcapBlock;
+import com.github.mechalopa.regionesanomalae.world.level.block.UmbralLeavesBlock;
 import com.github.mechalopa.regionesanomalae.world.level.block.grower.ModTreeGrower;
 
 import net.minecraft.core.registries.Registries;
@@ -48,6 +49,8 @@ public class ModBlocks
 	public static final Supplier<Block> SPOOKY_SPRUCE_WOOD = REGISTRY.register("spooky_spruce_wood", () -> ModLogBlock.createWood(MapColor.PODZOL));
 	public static final Supplier<Block> SPOOKY_SPRUCE_LEAVES = REGISTRY.register("spooky_spruce_leaves", () -> ModLeavesBlock.create(MapColor.COLOR_BROWN, SoundType.GRASS));
 	public static final Supplier<Block> SPOOKY_SPRUCE_SAPLING = REGISTRY.register("spooky_spruce_sapling", () -> ModSaplingBlock.create(ModTreeGrower.SPOOKY_SPRUCE));
+	public static final Supplier<Block> UMBRAL_LEAVES = REGISTRY.register("umbral_leaves", () -> UmbralLeavesBlock.create(MapColor.COLOR_GREEN, SoundType.GRASS));
+	public static final Supplier<Block> UMBRAL_TREE_SAPLING = REGISTRY.register("umbral_tree_sapling", () -> ModSaplingBlock.create(ModTreeGrower.UMBRAL_TREE));
 	public static final Supplier<Block> MEGABLOOM_STEM = REGISTRY.register("megabloom_stem", () -> MegabloomStemBlock.create(MapColor.COLOR_LIGHT_GREEN, MapColor.PLANT));
 	public static final Supplier<Block> WHITE_MEGABLOOM_PETAL = REGISTRY.register("white_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.QUARTZ));
 	public static final Supplier<Block> RED_MEGABLOOM_PETAL = REGISTRY.register("red_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_RED));
@@ -58,6 +61,7 @@ public class ModBlocks
 	public static final Supplier<Block> PINK_MEGABLOOM_PETAL = REGISTRY.register("pink_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_PINK));
 	public static final Supplier<Block> CURLY_GRASS = REGISTRY.register("curly_grass", () -> ModTallGrassBlock.create());
 	public static final Supplier<Block> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> ModDoublePlantBlock.createGrass());
+	public static final Supplier<Block> SCARY_DEAD_BUSH = REGISTRY.register("scary_dead_bush", () -> TallDeadBushBlock.create());
 	public static final Supplier<Block> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> TallDeadBushBlock.create());
 	public static final Supplier<Block> SPELLFLOWER = REGISTRY.register("spellflower", () -> new SpellflowerBlock(MobEffects.REGENERATION, 8.0F));
 	public static final Supplier<Block> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> new SoulLycorisBlock(MobEffects.INVISIBILITY, 8.0F));
@@ -79,6 +83,7 @@ public class ModBlocks
 	public static final Supplier<Block> STARING_LICHEN = REGISTRY.register("staring_lichen", () -> ModLichenBlock.create(MapColor.COLOR_PURPLE, SoundType.ROOTS, 7));
 	public static final Supplier<Block> POTTED_MYSTICAL_BIRCH_SAPLING = REGISTRY.register("potted_mystical_birch_sapling", () -> ModFlowerPotBlock.create(MYSTICAL_BIRCH_SAPLING.get()));
 	public static final Supplier<Block> POTTED_SPOOKY_SPRUCE_SAPLING = REGISTRY.register("potted_spooky_spruce_sapling", () -> ModFlowerPotBlock.create(SPOOKY_SPRUCE_SAPLING.get()));
+	public static final Supplier<Block> POTTED_UMBRAL_TREE_SAPLING = REGISTRY.register("potted_umbral_tree_sapling", () -> ModFlowerPotBlock.create(UMBRAL_TREE_SAPLING.get()));
 	public static final Supplier<Block> POTTED_SPELLFLOWER = REGISTRY.register("potted_spellflower", () -> ModFlowerPotBlock.create(SPELLFLOWER.get()));
 	public static final Supplier<Block> POTTED_SOUL_LYCORIS = REGISTRY.register("potted_soul_lycoris", () -> ModFlowerPotBlock.create(SOUL_LYCORIS.get()));
 	public static final Supplier<Block> POTTED_LIME_GLOWCAP = REGISTRY.register("potted_lime_glowcap", () -> ModFlowerPotBlock.create(LIME_GLOWCAP.get()));

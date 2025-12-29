@@ -97,11 +97,9 @@
       "minecraft:glow_lichen",
       "regionesanomalae:patch_tall_grass_haunted_woods",
       "regionesanomalae:trees_haunted_woods",
-      "regionesanomalae:patch_grim_iris",
-      "regionesanomalae:patch_soul_lycoris",
       "regionesanomalae:patch_buried_bone_haunted_woods",
       "regionesanomalae:patch_grass_haunted_woods",
-      "regionesanomalae:patch_twisting_dead_bush",
+      "regionesanomalae:patch_scary_dead_bush",
       "regionesanomalae:patch_dead_bush_haunted_woods",
       "minecraft:brown_mushroom_old_growth",
       "minecraft:red_mushroom_old_growth",
@@ -109,8 +107,7 @@
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
       "regionesanomalae:patch_carved_pumpkin_haunted_woods",
-      "regionesanomalae:skull_pole_haunted_woods",
-      "regionesanomalae:ghost_lichen"
+      "regionesanomalae:skull_pole_haunted_woods"
     ],
     [
       "minecraft:freeze_top_layer"
