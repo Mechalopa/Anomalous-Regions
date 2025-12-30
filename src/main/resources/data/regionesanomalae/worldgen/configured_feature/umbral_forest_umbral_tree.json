@@ -7,31 +7,6 @@
         "block_provider": {
           "type": "minecraft:simple_state_provider",
           "state": {
-            "Name": "regionesanomalae:umbral_leaves",
-            "Properties": {
-              "distance": "7",
-              "persistent": "true",
-              "waterlogged": "false"
-            }
-          }
-        },
-        "directions": [
-          "down",
-          "north",
-          "south",
-          "west",
-          "east"
-        ],
-        "exclusion_radius_xz": 0,
-        "exclusion_radius_y": 0,
-        "probability": 0.75,
-        "required_empty_blocks": 1
-      },
-      {
-        "type": "minecraft:attached_to_leaves",
-        "block_provider": {
-          "type": "minecraft:simple_state_provider",
-          "state": {
             "Name": "minecraft:cobweb"
           }
         },
@@ -51,9 +26,9 @@
       }
     },
     "foliage_placer": {
-      "type": "minecraft:dark_oak_foliage_placer",
+      "type": "regionesanomalae:umbral_tree_foliage_placer",
       "offset": 0,
-      "radius": 2
+      "radius": 0
     },
     "foliage_provider": {
       "type": "minecraft:simple_state_provider",
@@ -61,12 +36,12 @@
         "Name": "regionesanomalae:umbral_leaves",
         "Properties": {
           "distance": "7",
-          "persistent": "true",
+          "persistent": "false",
           "waterlogged": "false"
         }
       }
     },
-    "force_dirt": true,
+    "force_dirt": false,
     "ignore_vines": true,
     "minimum_size": {
       "type": "minecraft:two_layers_feature_size",
@@ -76,10 +51,10 @@
       "upper_size": 1
     },
     "trunk_placer": {
-      "type": "minecraft:dark_oak_trunk_placer",
+      "type": "regionesanomalae:umbral_tree_trunk_placer",
       "base_height": 6,
-      "height_rand_a": 2,
-      "height_rand_b": 2
+      "height_rand_a": 3,
+      "height_rand_b": 1
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",

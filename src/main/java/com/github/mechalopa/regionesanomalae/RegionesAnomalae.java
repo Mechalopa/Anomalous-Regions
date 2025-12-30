@@ -6,11 +6,13 @@ import com.github.mechalopa.regionesanomalae.registry.ModAttachmentTypes;
 import com.github.mechalopa.regionesanomalae.registry.ModBiomeFeatures;
 import com.github.mechalopa.regionesanomalae.registry.ModBlocks;
 import com.github.mechalopa.regionesanomalae.registry.ModCreativeModeTabs;
+import com.github.mechalopa.regionesanomalae.registry.ModFoliagePlacerTypes;
 import com.github.mechalopa.regionesanomalae.registry.ModItems;
 import com.github.mechalopa.regionesanomalae.registry.ModParticleTypes;
 import com.github.mechalopa.regionesanomalae.registry.ModRecipes;
 import com.github.mechalopa.regionesanomalae.registry.ModStructurePieceTypes;
 import com.github.mechalopa.regionesanomalae.registry.ModStructureTypes;
+import com.github.mechalopa.regionesanomalae.registry.ModTrunkPlacerTypes;
 import com.mojang.logging.LogUtils;
 
 import net.neoforged.api.distmarker.Dist;
@@ -42,10 +44,12 @@ public class RegionesAnomalae
 		ModBlocks.register(modEventBus);
 		ModBiomeFeatures.register(modEventBus);
 		ModCreativeModeTabs.register(modEventBus);
+		ModFoliagePlacerTypes.register(modEventBus);
 		ModItems.register(modEventBus);
 		ModParticleTypes.register(modEventBus);
 		ModRecipes.register(modEventBus);
 		ModStructurePieceTypes.register(modEventBus);
 		ModStructureTypes.register(modEventBus);
+		ModTrunkPlacerTypes.register(modEventBus);
 	}
 }
