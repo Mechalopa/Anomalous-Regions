@@ -15,6 +15,7 @@ public class ModTags
 	public static final class BlockTags
 	{
 		public static final TagKey<Block> FARMLANDS = createBlockTag("farmlands");
+		public static final TagKey<Block> GHOSTLY_ARUM_PLANTABLE_ON = createBlockTag("ghostly_arum_plantable_on");
 		public static final TagKey<Block> GLOWCAP_BLOCKS = createBlockTag("glowcap_blocks");
 		public static final TagKey<Block> GLOWCAP_STEMS = createBlockTag("glowcap_stems");
 		public static final TagKey<Block> GRIM_IRIS_PLANTABLE_ON = createBlockTag("grim_iris_plantable_on");

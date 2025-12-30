@@ -39,8 +39,9 @@ public class ModItems
 	public static final Supplier<Item> SCARY_DEAD_BUSH = REGISTRY.register("scary_dead_bush", () -> createDoubleHighBlockItem(ModBlocks.SCARY_DEAD_BUSH.get()));
 	public static final Supplier<Item> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> createDoubleHighBlockItem(ModBlocks.TWISTING_DEAD_BUSH.get()));
 	public static final Supplier<Item> SPELLFLOWER = REGISTRY.register("spellflower", () -> createBlockItem(ModBlocks.SPELLFLOWER.get()));
-	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> createBlockItem(ModBlocks.SOUL_LYCORIS.get()));
-	public static final Supplier<Item> GRIM_IRIS = REGISTRY.register("grim_iris", () -> createDoubleHighBlockItem(ModBlocks.GRIM_IRIS.get()));
+	public static final Supplier<Item> GHOSTLY_ARUM = REGISTRY.register("ghostly_arum", () -> createBlockItem(ModBlocks.GHOSTLY_ARUM.get()));
+	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> createBlockItem(ModBlocks.SOUL_LYCORIS.get())); //kesu
+	public static final Supplier<Item> GRIM_IRIS = REGISTRY.register("grim_iris", () -> createDoubleHighBlockItem(ModBlocks.GRIM_IRIS.get())); //kesu
 	public static final Supplier<Item> RAINBOW_PETALS = REGISTRY.register("rainbow_petals", () -> createBlockItem(ModBlocks.RAINBOW_PETALS.get()));
 	public static final Supplier<Item> UMBRAFFLESIA = REGISTRY.register("umbrafflesia", () -> createBlockItem(ModBlocks.UMBRAFFLESIA.get()));
 	public static final Supplier<Item> LIME_GLOWCAP_STEM = REGISTRY.register("lime_glowcap_stem", () -> createBlockItem(ModBlocks.LIME_GLOWCAP_STEM.get()));
@@ -55,7 +56,7 @@ public class ModItems
 	public static final Supplier<Item> PINK_GLOWCAP_BLOCK = REGISTRY.register("pink_glowcap_block", () -> createBlockItem(ModBlocks.PINK_GLOWCAP_BLOCK.get()));
 	public static final Supplier<Item> PINK_GLOWCAP = REGISTRY.register("pink_glowcap", () -> createBlockItem(ModBlocks.PINK_GLOWCAP.get()));
 	public static final Supplier<Item> TALL_PINK_GLOWCAP = REGISTRY.register("tall_pink_glowcap", () -> createDoubleHighBlockItem(ModBlocks.TALL_PINK_GLOWCAP.get()));
-	public static final Supplier<Item> GHOST_LICHEN = REGISTRY.register("ghost_lichen", () -> createBlockItem(ModBlocks.GHOST_LICHEN.get()));
+	public static final Supplier<Item> GHOST_LICHEN = REGISTRY.register("ghost_lichen", () -> createBlockItem(ModBlocks.GHOST_LICHEN.get())); //kesu
 	public static final Supplier<Item> STARING_LICHEN = REGISTRY.register("staring_lichen", () -> createBlockItem(ModBlocks.STARING_LICHEN.get()));
 	public static final Supplier<Item> BASALTIC_FUMAROLE = REGISTRY.register("basaltic_fumarole", () -> createBlockItem(ModBlocks.BASALTIC_FUMAROLE.get()));
 

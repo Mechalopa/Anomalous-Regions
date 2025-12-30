@@ -124,6 +124,7 @@ public class ModEvents
 			genericTrades.add(new BasicItemListing(5, new ItemStack(ModItems.SPOOKY_SPRUCE_SAPLING.get()), 8, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(5, new ItemStack(ModItems.UMBRAL_TREE_SAPLING.get()), 8, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(2, new ItemStack(ModItems.SPELLFLOWER.get()), 8, 1, 0.05F));
+			genericTrades.add(new BasicItemListing(2, new ItemStack(ModItems.GHOSTLY_ARUM.get()), 8, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(5, new ItemStack(ModItems.UMBRAFFLESIA.get()), 5, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(2, new ItemStack(ModItems.LIME_GLOWCAP.get(), 3), 4, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(2, new ItemStack(ModItems.SKYBLUE_GLOWCAP.get(), 3), 4, 1, 0.05F));
