@@ -1,7 +1,7 @@
 {
   "type": "regionesanomalae:huge_glowcap",
   "config": {
-    "allowed_placement": {
+    "allowed_soil": {
       "type": "minecraft:true"
     },
     "cap_provider": {

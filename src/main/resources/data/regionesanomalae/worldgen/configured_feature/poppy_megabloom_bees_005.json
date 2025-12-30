@@ -1,7 +1,7 @@
 {
   "type": "regionesanomalae:poppy_megabloom",
   "config": {
-    "allowed_placement": {
+    "allowed_soil": {
       "type": "minecraft:any_of",
       "predicates": [
         {

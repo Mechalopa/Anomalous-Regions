@@ -9,6 +9,7 @@ import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.HugeGl
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.HugeGlowcapFeature2;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.LichenPatchFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.ModColumnsFeature;
+import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.ModRockFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.ModSpikeFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.SingleCoralFeature;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.SkullPoleFeature;
@@ -19,6 +20,7 @@ import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.config
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.LichenPatchConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.ModColumnsConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.ModHugeMushroomConfiguration;
+import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.ModRockConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.ModSpikeConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.SingleCoralConfiguration;
 import com.github.mechalopa.regionesanomalae.world.level.levelgen.feature.configurations.SkullPoleConfiguration;
@@ -47,6 +49,7 @@ public class ModBiomeFeatures
 	public static final Supplier<Feature<ModHugeMushroomConfiguration>> HUGE_GLOWCAP = REGISTRY.register("huge_glowcap", () -> new HugeGlowcapFeature(ModHugeMushroomConfiguration.CODEC));
 	public static final Supplier<Feature<ModHugeMushroomConfiguration>> HUGE_GLOWCAP_2 = REGISTRY.register("huge_glowcap_2", () -> new HugeGlowcapFeature2(ModHugeMushroomConfiguration.CODEC));
 	public static final Supplier<Feature<LichenPatchConfiguration>> LICHEN_PATCH = REGISTRY.register("lichen_patch", () -> new LichenPatchFeature(LichenPatchConfiguration.CODEC));
+	public static final Supplier<Feature<ModRockConfiguration>> ROCK = REGISTRY.register("rock", () -> new ModRockFeature(ModRockConfiguration.CODEC));
 	public static final Supplier<Feature<SingleCoralConfiguration>> SINGLE_CORAL = REGISTRY.register("single_coral", () -> new SingleCoralFeature(SingleCoralConfiguration.CODEC));
 	public static final Supplier<Feature<SkullPoleConfiguration>> SKULL_POLE = REGISTRY.register("skull_pole", () -> new SkullPoleFeature(SkullPoleConfiguration.CODEC));
 	public static final Supplier<Feature<ModSpikeConfiguration>> SPIKE = REGISTRY.register("spike", () -> new ModSpikeFeature(ModSpikeConfiguration.CODEC));

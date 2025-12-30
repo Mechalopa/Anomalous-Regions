@@ -30,7 +30,7 @@ public class SingleCoralFeature extends Feature<SingleCoralConfiguration>
 		WorldGenLevel worldgenlevel = context.level();
 		RandomSource random = context.random();
 
-		if (random.nextFloat() >= config.probability() || !config.target().test(worldgenlevel, blockpos))
+		if (random.nextFloat() >= config.probability() || !config.allowedPlacement().test(worldgenlevel, blockpos))
 		{
 			return false;
 		}
@@ -42,7 +42,7 @@ public class SingleCoralFeature extends Feature<SingleCoralConfiguration>
 				{
 					BlockPos blockpos1 = blockpos.relative(direction);
 
-					if (config.allowedPlacement().test(worldgenlevel, blockpos1))
+					if (config.target().test(worldgenlevel, blockpos1))
 					{
 						if (direction.getAxis().getPlane() == Direction.Plane.HORIZONTAL)
 						{

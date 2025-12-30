@@ -93,7 +93,6 @@ public interface IMegabloomFeature
 								p.storeBee(BeehiveBlockEntity.Occupant.create(random.nextInt(599)));
 							}
 						});
-
 						flag = false;
 						break;
 					}
@@ -116,7 +115,7 @@ public interface IMegabloomFeature
 
 		if (i >= level.getMinBuildHeight() + 1 && i + maxTotalHeight < level.getMaxBuildHeight())
 		{
-			if (!config.allowedPlacement().test(level, pos.below()))
+			if (!config.allowedSoil().test(level, pos.below()))
 			{
 				return false;
 			}

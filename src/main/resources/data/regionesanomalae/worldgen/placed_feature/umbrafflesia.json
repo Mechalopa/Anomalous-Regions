@@ -3,7 +3,7 @@
   "placement": [
     {
       "type": "minecraft:count",
-      "count": 36
+      "count": 35
     },
     {
       "type": "minecraft:in_square"
@@ -38,10 +38,6 @@
             ]
           },
           {
-            "type": "minecraft:matching_block_tag",
-            "tag": "minecraft:dirt"
-          },
-          {
             "type": "minecraft:replaceable"
           }
         ]
@@ -68,66 +64,6 @@
             "type": "minecraft:replaceable",
             "offset": [
               0,
-              -1,
-              0
-            ]
-          },
-          {
-            "type": "minecraft:matching_blocks",
-            "blocks": [
-              "minecraft:air",
-              "minecraft:cobweb",
-              "minecraft:polished_deepslate_slab",
-              "minecraft:deepslate_brick_slab",
-              "minecraft:deepslate_tile_slab"
-            ],
-            "offset": [
-              -1,
-              -1,
-              0
-            ]
-          },
-          {
-            "type": "minecraft:matching_blocks",
-            "blocks": [
-              "minecraft:air",
-              "minecraft:cobweb",
-              "minecraft:polished_deepslate_slab",
-              "minecraft:deepslate_brick_slab",
-              "minecraft:deepslate_tile_slab"
-            ],
-            "offset": [
-              0,
-              -1,
-              -1
-            ]
-          },
-          {
-            "type": "minecraft:matching_blocks",
-            "blocks": [
-              "minecraft:air",
-              "minecraft:cobweb",
-              "minecraft:polished_deepslate_slab",
-              "minecraft:deepslate_brick_slab",
-              "minecraft:deepslate_tile_slab"
-            ],
-            "offset": [
-              0,
-              -1,
-              1
-            ]
-          },
-          {
-            "type": "minecraft:matching_blocks",
-            "blocks": [
-              "minecraft:air",
-              "minecraft:cobweb",
-              "minecraft:polished_deepslate_slab",
-              "minecraft:deepslate_brick_slab",
-              "minecraft:deepslate_tile_slab"
-            ],
-            "offset": [
-              1,
               -1,
               0
             ]

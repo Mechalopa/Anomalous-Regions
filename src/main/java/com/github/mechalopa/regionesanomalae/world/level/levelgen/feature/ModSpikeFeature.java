@@ -32,7 +32,7 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 			blockpos = blockpos.below();
 		}
 
-		if (!config.allowedPlacement().test(worldgenlevel, blockpos) || (config.checkSeaLevel() && blockpos.getY() >= ModUtils.getSeaLevel(worldgenlevel) - 2))
+		if (!config.target().test(worldgenlevel, blockpos) || (config.checkSeaLevel() && blockpos.getY() >= ModUtils.getSeaLevel(worldgenlevel) - 2))
 		{
 			return false;
 		}
@@ -142,7 +142,7 @@ public class ModSpikeFeature extends Feature<ModSpikeConfiguration>
 
 	private static boolean canReplace(WorldGenLevel worldgenlevel, BlockPos pos, ModSpikeConfiguration config)
 	{
-		return config.target().test(worldgenlevel, pos);
+		return config.allowedPlacement().test(worldgenlevel, pos);
 	}
 
 	private static void setBlock(LevelAccessor level, RandomSource random, BlockPos pos, ModSpikeConfiguration config)

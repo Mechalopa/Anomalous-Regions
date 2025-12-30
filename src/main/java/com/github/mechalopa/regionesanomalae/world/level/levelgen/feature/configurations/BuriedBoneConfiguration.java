@@ -8,20 +8,18 @@ import net.minecraft.world.level.levelgen.feature.configurations.FeatureConfigur
 
 public class BuriedBoneConfiguration implements FeatureConfiguration
 {
-	public static final Codec<BuriedBoneConfiguration> CODEC = RecordCodecBuilder.create(p -> p.group(
-			BlockPredicate.CODEC.fieldOf("allowed_placement").forGetter(p1 -> p1.allowedPlacement)
-			).apply(p, BuriedBoneConfiguration::new));
+	public static final Codec<BuriedBoneConfiguration> CODEC = RecordCodecBuilder.create(p -> p.group(BlockPredicate.CODEC.fieldOf("target").forGetter(p1 -> p1.target)).apply(p, BuriedBoneConfiguration::new));
 
-	private final BlockPredicate allowedPlacement;
+	private final BlockPredicate target;
 
-	public BuriedBoneConfiguration(BlockPredicate allowedPlacement)
+	public BuriedBoneConfiguration(BlockPredicate target)
 	{
 		super();
-		this.allowedPlacement = allowedPlacement;
+		this.target = target;
 	}
 
-	public BlockPredicate allowedPlacement()
+	public BlockPredicate target()
 	{
-		return this.allowedPlacement;
+		return this.target;
 	}
 }

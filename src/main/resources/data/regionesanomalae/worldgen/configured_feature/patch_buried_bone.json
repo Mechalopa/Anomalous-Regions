@@ -5,7 +5,7 @@
       "feature": {
         "type": "regionesanomalae:buried_bone",
         "config": {
-          "allowed_placement": {
+          "target": {
             "type": "minecraft:matching_blocks",
             "blocks": [
               "minecraft:dirt",

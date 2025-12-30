@@ -122,9 +122,12 @@ public class ModEvents
 			List<ItemListing> genericTrades = event.getGenericTrades();
 			genericTrades.add(new BasicItemListing(5, new ItemStack(ModItems.MYSTICAL_BIRCH_SAPLING.get()), 8, 1, 0.05F));
 			genericTrades.add(new BasicItemListing(5, new ItemStack(ModItems.SPOOKY_SPRUCE_SAPLING.get()), 8, 1, 0.05F));
-			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.LIME_GLOWCAP.get()), 12, 1, 0.05F));
-			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.SKYBLUE_GLOWCAP.get()), 12, 1, 0.05F));
-			genericTrades.add(new BasicItemListing(1, new ItemStack(ModItems.PINK_GLOWCAP.get()), 12, 1, 0.05F));
+			genericTrades.add(new BasicItemListing(5, new ItemStack(ModItems.UMBRAL_TREE_SAPLING.get()), 8, 1, 0.05F));
+			genericTrades.add(new BasicItemListing(2, new ItemStack(ModItems.SPELLFLOWER.get()), 8, 1, 0.05F));
+			genericTrades.add(new BasicItemListing(5, new ItemStack(ModItems.UMBRAFFLESIA.get()), 5, 1, 0.05F));
+			genericTrades.add(new BasicItemListing(2, new ItemStack(ModItems.LIME_GLOWCAP.get(), 3), 4, 1, 0.05F));
+			genericTrades.add(new BasicItemListing(2, new ItemStack(ModItems.SKYBLUE_GLOWCAP.get(), 3), 4, 1, 0.05F));
+			genericTrades.add(new BasicItemListing(2, new ItemStack(ModItems.PINK_GLOWCAP.get(), 3), 4, 1, 0.05F));
 		}
 	}
 }

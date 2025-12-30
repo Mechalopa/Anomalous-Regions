@@ -35,7 +35,7 @@ public class BuriedBoneFeature extends Feature<BuriedBoneConfiguration>
 		{
 			BlockPos blockpos1 = blockpos.relative(direction);
 
-			if (config.allowedPlacement().test(worldgenlevel, blockpos1))
+			if (config.target().test(worldgenlevel, blockpos1))
 			{
 				BlockState blockstate = ModBlocks.BURIED_BONE.get().defaultBlockState().setValue(BlockStateProperties.WATERLOGGED, Boolean.valueOf(fluidstate.is(Fluids.WATER))).setValue(BlockStateProperties.FACING, direction.getOpposite());
 

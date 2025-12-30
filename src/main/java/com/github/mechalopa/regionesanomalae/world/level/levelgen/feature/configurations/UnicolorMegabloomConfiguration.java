@@ -9,7 +9,7 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 public class UnicolorMegabloomConfiguration implements IMegabloomConfiguration
 {
 	public static final Codec<UnicolorMegabloomConfiguration> CODEC = RecordCodecBuilder.create(p -> p.group(
-			BlockPredicate.CODEC.fieldOf("allowed_placement").forGetter(p1 -> p1.allowedPlacement),
+			BlockPredicate.CODEC.fieldOf("allowed_soil").forGetter(p1 -> p1.allowedSoil),
 			Codec.floatRange(0.0F, 1.0F).fieldOf("beehive_probability").orElse(0.0F).forGetter(p1 -> p1.beehiveProbability),
 			BlockStateProvider.CODEC.fieldOf("petal_provider").forGetter(p1 -> p1.petalProvider),
 			Codec.intRange(0, 32).fieldOf("stem_base_height").forGetter(p1 -> p1.stemBaseHeight),
@@ -17,16 +17,16 @@ public class UnicolorMegabloomConfiguration implements IMegabloomConfiguration
 			BlockStateProvider.CODEC.fieldOf("stem_provider").forGetter(p1 -> p1.stemProvider)
 			).apply(p, UnicolorMegabloomConfiguration::new));
 
-	private final BlockPredicate allowedPlacement;
+	private final BlockPredicate allowedSoil;
 	private final float beehiveProbability;
 	private final BlockStateProvider petalProvider;
 	private final int stemBaseHeight;
 	private final int stemHeightRand;
 	private final BlockStateProvider stemProvider;
 
-	public UnicolorMegabloomConfiguration(BlockPredicate allowedPlacement, float beehiveProbability, BlockStateProvider petalProvider, int stemBaseHeight, int stemHeightRand, BlockStateProvider stemProvider)
+	public UnicolorMegabloomConfiguration(BlockPredicate allowedSoil, float beehiveProbability, BlockStateProvider petalProvider, int stemBaseHeight, int stemHeightRand, BlockStateProvider stemProvider)
 	{
-		this.allowedPlacement = allowedPlacement;
+		this.allowedSoil = allowedSoil;
 		this.beehiveProbability = beehiveProbability;
 		this.petalProvider = petalProvider;
 		this.stemBaseHeight = stemBaseHeight;
@@ -35,9 +35,9 @@ public class UnicolorMegabloomConfiguration implements IMegabloomConfiguration
 	}
 
 	@Override
-	public BlockPredicate allowedPlacement()
+	public BlockPredicate allowedSoil()
 	{
-		return this.allowedPlacement;
+		return this.allowedSoil;
 	}
 
 	@Override

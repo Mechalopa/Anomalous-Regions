@@ -40,7 +40,25 @@ public class SurfaceFossilPieces
 		createSurfaceFossilResourceLocation(11),
 		createSurfaceFossilResourceLocation(12),
 		createSurfaceFossilResourceLocation(13),
-		createSurfaceFossilResourceLocation(14)
+		createSurfaceFossilResourceLocation(14),
+		createSurfaceFossilResourceLocation(15),
+		createSurfaceFossilResourceLocation(16),
+		createSurfaceFossilResourceLocation(17),
+		createSurfaceFossilResourceLocation(18),
+		createSurfaceFossilResourceLocation(19),
+		createSurfaceFossilResourceLocation(20),
+		createSurfaceFossilResourceLocation(21),
+		createSurfaceFossilResourceLocation(22),
+		createSurfaceFossilResourceLocation(23),
+		createSurfaceFossilResourceLocation(24),
+		createSurfaceFossilResourceLocation(25),
+		createSurfaceFossilResourceLocation(26),
+		createSurfaceFossilResourceLocation(27),
+		createSurfaceFossilResourceLocation(28),
+		createSurfaceFossilResourceLocation(29),
+		createSurfaceFossilResourceLocation(30),
+		createSurfaceFossilResourceLocation(31),
+		createSurfaceFossilResourceLocation(32)
 	};
 
 	private static ResourceLocation createSurfaceFossilResourceLocation(int i)

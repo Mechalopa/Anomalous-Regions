@@ -7,6 +7,8 @@
         {
           "type": "minecraft:matching_blocks",
           "blocks": [
+            "minecraft:air",
+            "minecraft:ice",
             "minecraft:packed_ice",
             "minecraft:snow_block"
           ]
@@ -40,8 +42,6 @@
         {
           "type": "minecraft:matching_blocks",
           "blocks": [
-            "minecraft:air",
-            "minecraft:ice",
             "minecraft:packed_ice",
             "minecraft:snow_block"
           ]

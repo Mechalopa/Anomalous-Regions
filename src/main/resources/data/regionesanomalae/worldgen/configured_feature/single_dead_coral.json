@@ -2,6 +2,12 @@
   "type": "regionesanomalae:single_coral",
   "config": {
     "allowed_placement": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "minecraft:air"
+    },
+    "coral_tag": "#regionesanomalae:generatable_dead_corals",
+    "probability": 0.8,
+    "target": {
       "type": "minecraft:any_of",
       "predicates": [
         {
@@ -13,12 +19,6 @@
           "tag": "minecraft:base_stone_overworld"
         }
       ]
-    },
-    "coral_tag": "#regionesanomalae:generatable_dead_corals",
-    "probability": 0.8,
-    "target": {
-      "type": "minecraft:matching_blocks",
-      "blocks": "minecraft:air"
     },
     "wall_coral_tag": "#regionesanomalae:generatable_dead_wall_corals"
   }

@@ -2,6 +2,11 @@
   "type": "regionesanomalae:single_coral",
   "config": {
     "allowed_placement": {
+      "type": "minecraft:matching_blocks",
+      "blocks": "minecraft:water"
+    },
+    "coral_tag": "#minecraft:corals",
+    "target": {
       "type": "minecraft:any_of",
       "predicates": [
         {
@@ -13,11 +18,6 @@
           "tag": "minecraft:base_stone_overworld"
         }
       ]
-    },
-    "coral_tag": "#minecraft:corals",
-    "target": {
-      "type": "minecraft:matching_blocks",
-      "blocks": "minecraft:water"
     },
     "wall_coral_tag": "#minecraft:wall_corals"
   }

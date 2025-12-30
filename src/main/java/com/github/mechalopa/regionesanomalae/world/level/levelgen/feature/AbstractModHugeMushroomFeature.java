@@ -76,7 +76,7 @@ public abstract class AbstractModHugeMushroomFeature extends Feature<ModHugeMush
 
 		if (i + (maxTotalHeight * (j - 1)) >= level.getMinBuildHeight() + 1 && i + (maxTotalHeight * j) < level.getMaxBuildHeight())
 		{
-			if (!config.allowedPlacement().test(level, pos.above(config.surface().getY())))
+			if (!config.allowedSoil().test(level, pos.above(config.surface().getY())))
 			{
 				return false;
 			}

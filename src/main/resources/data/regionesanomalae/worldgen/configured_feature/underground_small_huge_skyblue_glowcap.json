@@ -1,7 +1,7 @@
 {
   "type": "regionesanomalae:huge_glowcap",
   "config": {
-    "allowed_placement": {
+    "allowed_soil": {
       "type": "minecraft:matching_block_tag",
       "tag": "regionesanomalae:underground_huge_glowcap_placeable_world_gen"
     },

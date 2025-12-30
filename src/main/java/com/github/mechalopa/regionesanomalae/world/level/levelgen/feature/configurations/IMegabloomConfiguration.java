@@ -6,7 +6,7 @@ import net.minecraft.world.level.levelgen.feature.stateproviders.BlockStateProvi
 
 public interface IMegabloomConfiguration extends FeatureConfiguration
 {
-	public BlockPredicate allowedPlacement();
+	public BlockPredicate allowedSoil();
 
 	public float beehiveProbability();
 
