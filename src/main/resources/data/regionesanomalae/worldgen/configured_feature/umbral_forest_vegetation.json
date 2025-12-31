@@ -31,7 +31,7 @@
         }
       },
       {
-        "chance": 0.5,
+        "chance": 0.45,
         "feature": "minecraft:dark_oak_checked"
       }
     ]

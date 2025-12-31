@@ -53,8 +53,9 @@
     "trunk_placer": {
       "type": "regionesanomalae:umbral_tree_trunk_placer",
       "base_height": 6,
-      "height_rand_a": 3,
-      "height_rand_b": 1
+      "height_rand_a": 2,
+      "height_rand_b": 1,
+      "ignore_dirt": true
     },
     "trunk_provider": {
       "type": "minecraft:simple_state_provider",
