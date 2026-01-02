@@ -6,10 +6,24 @@
         "type": "minecraft:simple_block",
         "config": {
           "to_place": {
-            "type": "minecraft:simple_state_provider",
-            "state": {
-              "Name": "regionesanomalae:lime_glowcap"
-            }
+            "type": "minecraft:weighted_state_provider",
+            "entries": [
+              {
+                "data": {
+                  "Name": "regionesanomalae:lime_glowcap"
+                },
+                "weight": 11
+              },
+              {
+                "data": {
+                  "Name": "regionesanomalae:tall_lime_glowcap",
+                  "Properties": {
+                    "half": "lower"
+                  }
+                },
+                "weight": 1
+              }
+            ]
           }
         }
       },

@@ -6,21 +6,29 @@
         "type": "regionesanomalae:buried_bone",
         "config": {
           "target": {
-            "type": "minecraft:matching_blocks",
-            "blocks": [
-              "minecraft:dirt",
-              "minecraft:coarse_dirt",
-              "minecraft:gravel",
-              "minecraft:sand",
-              "minecraft:red_sand",
-              "minecraft:sandstone",
-              "minecraft:red_sandstone",
-              "minecraft:mud",
-              "minecraft:clay",
-              "minecraft:snow_block",
-              "minecraft:soul_sand",
-              "minecraft:soul_soil",
-              "minecraft:light_gray_terracotta"
+            "type": "minecraft:any_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:dirt",
+                  "minecraft:coarse_dirt",
+                  "minecraft:gravel",
+                  "minecraft:sand",
+                  "minecraft:red_sand",
+                  "minecraft:sandstone",
+                  "minecraft:red_sandstone",
+                  "minecraft:mud",
+                  "minecraft:clay",
+                  "minecraft:snow_block",
+                  "minecraft:soul_sand",
+                  "minecraft:soul_soil"
+                ]
+              },
+              {
+                "type": "minecraft:matching_block_tag",
+                "tag": "minecraft:terracotta"
+              }
             ]
           }
         }

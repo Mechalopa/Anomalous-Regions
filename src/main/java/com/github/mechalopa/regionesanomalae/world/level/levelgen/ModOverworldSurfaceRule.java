@@ -12,10 +12,10 @@ import net.minecraft.world.level.levelgen.placement.CaveSurface;
 public class ModOverworldSurfaceRule
 {
 	private static final SurfaceRules.RuleSource WHITE_TERRACOTTA = makeStateRule(Blocks.WHITE_TERRACOTTA);
-	private static final SurfaceRules.RuleSource BLUE_TERRACOTTA = makeStateRule(Blocks.BLUE_TERRACOTTA);
+	private static final SurfaceRules.RuleSource LIGHT_GRAY_TERRACOTTA = makeStateRule(Blocks.LIGHT_GRAY_TERRACOTTA);
 	private static final SurfaceRules.RuleSource CYAN_TERRACOTTA = makeStateRule(Blocks.CYAN_TERRACOTTA);
 	private static final SurfaceRules.RuleSource LIGHT_BLUE_TERRACOTTA = makeStateRule(Blocks.LIGHT_BLUE_TERRACOTTA);
-	private static final SurfaceRules.RuleSource LIGHT_GRAY_TERRACOTTA = makeStateRule(Blocks.LIGHT_GRAY_TERRACOTTA);
+	private static final SurfaceRules.RuleSource BLUE_TERRACOTTA = makeStateRule(Blocks.BLUE_TERRACOTTA);
 	private static final SurfaceRules.RuleSource MAGENTA_TERRACOTTA = makeStateRule(Blocks.MAGENTA_TERRACOTTA);
 	private static final SurfaceRules.RuleSource GRASS_BLOCK = makeStateRule(Blocks.GRASS_BLOCK);
 	private static final SurfaceRules.RuleSource GRAVEL = makeStateRule(Blocks.GRAVEL);
@@ -48,13 +48,32 @@ public class ModOverworldSurfaceRule
 
 	public static SurfaceRules.RuleSource eldritchBandlands()
 	{
-		return ModRuleSources.EldritchBandlands.INSTANCE;
+		return ModSurfaceRules.EldritchBandlands.INSTANCE;
+	}
+
+	public static SurfaceRules.RuleSource rainbowBandlands()
+	{
+		return ModSurfaceRules.RainbowBandlands.INSTANCE;
+	}
+
+	private static SurfaceRules.RuleSource goodlandsGrassBlockRule(SurfaceRules.ConditionSource condition, SurfaceRules.ConditionSource condition1, SurfaceRules.ConditionSource condition2, SurfaceRules.ConditionSource condition3, SurfaceRules.ConditionSource condition4, SurfaceRules.RuleSource ruleSource)
+	{
+		return SurfaceRules.ifTrue(condition, SurfaceRules.ifTrue(SurfaceRules.not(condition1), SurfaceRules.sequence(SurfaceRules.ifTrue(condition2, ruleSource), SurfaceRules.ifTrue(condition3, ruleSource), SurfaceRules.ifTrue(condition4, ruleSource))));
 	}
 
 	public static SurfaceRules.RuleSource rules()
 	{
 		SurfaceRules.ConditionSource yBlockCheckCondition = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(256), 0);
 		SurfaceRules.ConditionSource yBlockCheckCondition1 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(63), 0);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(57), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition1 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(65), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition2 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(73), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition3 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(81), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition4 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(89), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition5 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(97), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition6 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(105), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition7 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(113), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition8 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(121), 2);
 		SurfaceRules.ConditionSource yStartCheckCondition = SurfaceRules.yStartCheck(VerticalAnchor.absolute(63), -1);
 		SurfaceRules.ConditionSource yStartCheckCondition1 = SurfaceRules.yStartCheck(VerticalAnchor.absolute(74), 1);
 		SurfaceRules.ConditionSource waterBlockCheckCondition = SurfaceRules.waterBlockCheck(0, 0);
@@ -202,6 +221,30 @@ public class ModOverworldSurfaceRule
 						)
 					),
 					SurfaceRules.ifTrue(SurfaceRules.UNDER_FLOOR, SurfaceRules.ifTrue(waterBlockCheckCondition2, WHITE_TERRACOTTA))
+				)
+			),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.GOODLANDS),
+				SurfaceRules.sequence(
+					SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR,
+						SurfaceRules.sequence(
+							goodlandsGrassBlockRule(goodlandsYBlockCheckCondition, goodlandsYBlockCheckCondition1, surfaceNoiseCondition, surfaceNoiseCondition1, surfaceNoiseCondition2, grassBlockRule),
+							goodlandsGrassBlockRule(goodlandsYBlockCheckCondition2, goodlandsYBlockCheckCondition3, surfaceNoiseCondition, surfaceNoiseCondition1, surfaceNoiseCondition2, grassBlockRule),
+							goodlandsGrassBlockRule(goodlandsYBlockCheckCondition4, goodlandsYBlockCheckCondition5, surfaceNoiseCondition, surfaceNoiseCondition1, surfaceNoiseCondition2, grassBlockRule),
+							goodlandsGrassBlockRule(goodlandsYBlockCheckCondition6, goodlandsYBlockCheckCondition7, surfaceNoiseCondition, surfaceNoiseCondition1, surfaceNoiseCondition2, grassBlockRule),
+							SurfaceRules.ifTrue(goodlandsYBlockCheckCondition8,
+								SurfaceRules.sequence(
+									SurfaceRules.ifTrue(surfaceNoiseCondition, grassBlockRule),
+									SurfaceRules.ifTrue(surfaceNoiseCondition1, grassBlockRule),
+									SurfaceRules.ifTrue(surfaceNoiseCondition2, grassBlockRule)
+								)
+							),
+							SurfaceRules.ifTrue(SurfaceRules.not(SurfaceRules.hole()), rainbowBandlands()),
+							SurfaceRules.ifTrue(waterBlockCheckCondition2, rainbowBandlands()),
+							gravelRule
+						)
+					),
+					SurfaceRules.ifTrue(yStartCheckCondition, rainbowBandlands()),
+					SurfaceRules.ifTrue(SurfaceRules.UNDER_FLOOR, SurfaceRules.ifTrue(waterBlockCheckCondition2, rainbowBandlands()))
 				)
 			),
 			SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, SurfaceRules.ifTrue(waterBlockCheckCondition1, biomeRule2)),
