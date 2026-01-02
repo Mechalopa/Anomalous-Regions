@@ -83,13 +83,16 @@
     [
       "minecraft:glow_lichen",
       "minecraft:patch_sunflower",
+      "regionesanomalae:patch_goodlupine",
+      "regionesanomalae:patch_bubblebud_goodlands",
       "regionesanomalae:trees_goodlands",
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
-      "regionesanomalae:patch_melon_goodlands"
+      "regionesanomalae:patch_melon_goodlands",
+      "regionesanomalae:patch_peaceful_cactus_goodlands"
     ],
     [
       "minecraft:freeze_top_layer"

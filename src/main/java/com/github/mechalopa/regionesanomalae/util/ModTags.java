@@ -14,14 +14,17 @@ public class ModTags
 {
 	public static final class BlockTags
 	{
+		public static final TagKey<Block> BUBBLEBUD_PLANTABLE_ON = createBlockTag("bubblebud_plantable_on");
 		public static final TagKey<Block> FARMLANDS = createBlockTag("farmlands");
 		public static final TagKey<Block> GHOSTLY_ARUM_PLANTABLE_ON = createBlockTag("ghostly_arum_plantable_on");
 		public static final TagKey<Block> GLOWCAP_BLOCKS = createBlockTag("glowcap_blocks");
+		public static final TagKey<Block> GOODLUPINE_PLANTABLE_ON = createBlockTag("goodlupine_plantable_on");
 		public static final TagKey<Block> GLOWCAP_STEMS = createBlockTag("glowcap_stems");
 		public static final TagKey<Block> GRIM_IRIS_PLANTABLE_ON = createBlockTag("grim_iris_plantable_on");
 		public static final TagKey<Block> LICHEN = createBlockTag("lichen");
 		public static final TagKey<Block> MEGABLOOMING_SOILS = createBlockTag("megablooming_soils");
 		public static final TagKey<Block> MEGABLOOM_PETALS = createBlockTag("megabloom_petals");
+		public static final TagKey<Block> PEACEFUL_CACTUS_PLANTABLE_ON = createBlockTag("peaceful_cactus_plantable_on");
 		public static final TagKey<Block> REPLACEABLE_BY_HUGE_GLOWCAPS = createBlockTag("replaceable_by_huge_glowcaps");
 		public static final TagKey<Block> REPLACEABLE_BY_MEGABLOOMS = createBlockTag("replaceable_by_megablooms");
 		public static final TagKey<Block> REPLACEABLE_BY_PLANTED_HUGE_GLOWCAPS = createBlockTag("replaceable_by_planted_huge_glowcaps");

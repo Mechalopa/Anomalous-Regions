@@ -2,16 +2,22 @@
   "replace": false,
   "values": [
     "#c:end_stones",
+    "#c:gravels",
     "#c:obsidians",
     "#c:sands",
     "#minecraft:azalea_grows_on",
     "#minecraft:big_dripleaf_placeable",
     "#minecraft:dead_bush_may_place_on",
+    "#minecraft:dirt",
     "#minecraft:mushroom_grow_block",
     "#minecraft:nylium",
+    "#minecraft:sand",
+    "#minecraft:terracotta",
     "#regionesanomalae:farmlands",
     "minecraft:packed_ice",
     "minecraft:blue_ice",
+    "minecraft:snow_block",
+    "minecraft:suspicious_gravel",
     {
       "id": "#forge:chorus_additionally_grows_on",
       "required": false

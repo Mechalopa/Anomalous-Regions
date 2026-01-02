@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    "#c:gravels",
+    "#c:sands",
+    "#minecraft:dirt",
+    "#minecraft:sand",
+    "#minecraft:terracotta",
+    "#regionesanomalae:farmlands",
+    "minecraft:snow_block",
+    "minecraft:suspicious_gravel"
+  ]
+}
