@@ -40,7 +40,6 @@ public class PeacefulCactusBlock extends CactusBlock
 		}
 
 		BlockState blockstate1 = level.getBlockState(pos.below());
-
 		TriState soilDecision = blockstate1.canSustainPlant(level, pos.below(), Direction.UP, state);
 
 		if (!soilDecision.isDefault())
