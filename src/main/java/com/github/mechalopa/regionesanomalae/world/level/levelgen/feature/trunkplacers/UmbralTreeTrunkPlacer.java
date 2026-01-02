@@ -24,7 +24,6 @@ import net.minecraft.world.level.levelgen.feature.trunkplacers.TrunkPlacerType;
 public class UmbralTreeTrunkPlacer extends TrunkPlacer
 {
 	public static final MapCodec<UmbralTreeTrunkPlacer> CODEC = RecordCodecBuilder.mapCodec(p -> trunkPlacerParts(p).and(Codec.BOOL.fieldOf("ignore_dirt").orElse(false).forGetter(p1 -> p1.ignoreDirt)).apply(p, UmbralTreeTrunkPlacer::new));
-
 	private final boolean ignoreDirt;
 
 	public UmbralTreeTrunkPlacer(int baseHeight, int heightRandA, int heightRandB, boolean ignoreDirt)

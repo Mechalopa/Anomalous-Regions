@@ -65,15 +65,15 @@ public class ModOverworldSurfaceRule
 	{
 		SurfaceRules.ConditionSource yBlockCheckCondition = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(256), 0);
 		SurfaceRules.ConditionSource yBlockCheckCondition1 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(63), 0);
-		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(57), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(61), 2);
 		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition1 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(65), 2);
-		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition2 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(73), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition2 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(77), 2);
 		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition3 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(81), 2);
-		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition4 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(89), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition4 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(93), 2);
 		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition5 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(97), 2);
-		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition6 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(105), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition6 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(109), 2);
 		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition7 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(113), 2);
-		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition8 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(121), 2);
+		SurfaceRules.ConditionSource goodlandsYBlockCheckCondition8 = SurfaceRules.yBlockCheck(VerticalAnchor.absolute(125), 2);
 		SurfaceRules.ConditionSource yStartCheckCondition = SurfaceRules.yStartCheck(VerticalAnchor.absolute(63), -1);
 		SurfaceRules.ConditionSource yStartCheckCondition1 = SurfaceRules.yStartCheck(VerticalAnchor.absolute(74), 1);
 		SurfaceRules.ConditionSource waterBlockCheckCondition = SurfaceRules.waterBlockCheck(0, 0);

@@ -106,7 +106,7 @@ public class ModSurfaceRules
 	private static final BlockState MAGENTA_TERRACOTTA = Blocks.MAGENTA_TERRACOTTA.defaultBlockState();
 	private static final BlockState PINK_TERRACOTTA = Blocks.PINK_TERRACOTTA.defaultBlockState();
 
-	private static final BlockState[] RAINBOW_TERRACOTTA = new BlockState[]{BLUE_TERRACOTTA, LIGHT_BLUE_TERRACOTTA, CYAN_TERRACOTTA, GREEN_TERRACOTTA, LIME_TERRACOTTA, YELLOW_TERRACOTTA, TERRACOTTA, ORANGE_TERRACOTTA, RED_TERRACOTTA, MAGENTA_TERRACOTTA, PURPLE_TERRACOTTA};
+	private static final BlockState[] RAINBOW_TERRACOTTA = new BlockState[]{RED_TERRACOTTA, ORANGE_TERRACOTTA, TERRACOTTA, YELLOW_TERRACOTTA, LIME_TERRACOTTA, GREEN_TERRACOTTA, CYAN_TERRACOTTA, LIGHT_BLUE_TERRACOTTA, BLUE_TERRACOTTA, PURPLE_TERRACOTTA, MAGENTA_TERRACOTTA};
 
 	public static BlockState[] generateEldritchBands(RandomSource random)
 	{
@@ -168,24 +168,32 @@ public class ModSurfaceRules
 	public static BlockState[] generateRainbowBands(RandomSource random)
 	{
 		List<BlockState> list = Lists.newArrayList();
+		final boolean flag = random.nextBoolean();
+		final int length = RAINBOW_TERRACOTTA.length;
+		final int i = random.nextInt(length);
 
-		for (int i = 0; i < 4; i++)
+		for (int j = 0; j < 5; j++)
 		{
-			int j = 0;
+			int k = 0;
 
-			while (j < RAINBOW_TERRACOTTA.length)
+			while (k < length)
 			{
-				int k = random.nextInt(4) == 0 ? 1 : 2;
-
-				for (int l = 0; l < k; l++)
+				if (k < length)
 				{
-					if (j < RAINBOW_TERRACOTTA.length)
+					int l = k + i;
+
+					if (l >= length)
 					{
-						list.add(RAINBOW_TERRACOTTA[j]);
+						l -= length;
+					}
+
+					for (int i1 = 2 - (random.nextInt(4) / 3); i1 > 0; i1--)
+					{
+						list.add(RAINBOW_TERRACOTTA[flag ? l : (length - l - 1)]);
 					}
 				}
 
-				j++;
+				k++;
 			}
 		}
 
