@@ -57,11 +57,11 @@ public class AirParticle extends TextureSheetParticle
 	@OnlyIn(Dist.CLIENT)
 	public static class GlowcapAirParticleProvider implements ParticleProvider<BlockParticleOption>
 	{
-		private final SpriteSet sprite;
+		private final SpriteSet sprites;
 
-		public GlowcapAirParticleProvider(SpriteSet sprite)
+		public GlowcapAirParticleProvider(SpriteSet sprites)
 		{
-			this.sprite = sprite;
+			this.sprites = sprites;
 		}
 
 		@Override
@@ -86,7 +86,7 @@ public class AirParticle extends TextureSheetParticle
 				float red = (i >> 16 & 0xFF) / 255.0F;
 				float green = (i >> 8 & 0xFF) / 255.0F;
 				float blue = (i & 0xFF) / 255.0F;
-				AirParticle particle = new AirParticle(level, this.sprite, 0.5F, x, y, z, 0.0D, -0.8D, 0.0D);
+				AirParticle particle = new AirParticle(level, this.sprites, 0.5F, x, y, z, 0.0D, -0.8D, 0.0D);
 				particle.setSize(0.02F, 0.02F);
 				particle.setColor(red, green, blue);
 				particle.setAlpha(0.75F);
@@ -98,19 +98,19 @@ public class AirParticle extends TextureSheetParticle
 	}
 
 	@OnlyIn(Dist.CLIENT)
-	public static class UmbrafflesiaAirProvider implements ParticleProvider<SimpleParticleType>
+	public static class UmbrafflesiaAirParticleProvider implements ParticleProvider<SimpleParticleType>
 	{
-		private final SpriteSet sprite;
+		private final SpriteSet sprites;
 
-		public UmbrafflesiaAirProvider(SpriteSet sprite)
+		public UmbrafflesiaAirParticleProvider(SpriteSet sprites)
 		{
-			this.sprite = sprite;
+			this.sprites = sprites;
 		}
 
 		@Override
 		public Particle createParticle(SimpleParticleType type, ClientLevel level, double x, double y, double z, double xSpeed, double ySpeed, double zSpeed)
 		{
-			AirParticle particle = new AirParticle(level, this.sprite, 0.2F, x, y - 0.125D, z, 0.0D, -0.8D, 0.0D);
+			AirParticle particle = new AirParticle(level, this.sprites, 0.2F, x, y - 0.125D, z, 0.0D, -0.8D, 0.0D);
 			float f = particle.random.nextFloat() * 0.1F + 0.2F;
 			particle.setColor(f, f, f);
 			particle.setAlpha(0.95F);

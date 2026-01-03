@@ -23,6 +23,7 @@ public class ModParticleTypes
 
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> ENCHANTMENT_PORTAL = REGISTRY.register("enchantment_portal", () -> new SimpleParticleType(false));
 	public static final DeferredHolder<ParticleType<?>, ParticleType<BlockParticleOption>> GLOWCAP_AIR = REGISTRY.register("glowcap_air", () -> create(false, BlockParticleOption::codec, BlockParticleOption::streamCodec));
+	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> RAINBOW_AIR_BUBBLE = REGISTRY.register("rainbow_air_bubble", () -> new SimpleParticleType(false));
 	public static final DeferredHolder<ParticleType<?>, SimpleParticleType> UMBRAFFLESIA_AIR = REGISTRY.register("umbrafflesia_air", () -> new SimpleParticleType(false));
 
 	@SubscribeEvent

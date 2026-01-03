@@ -105,18 +105,18 @@ public class EnchantmentPortalParticle extends TextureSheetParticle
 	@OnlyIn(Dist.CLIENT)
 	public static class Provider implements ParticleProvider<SimpleParticleType>
 	{
-		private final SpriteSet sprite;
+		private final SpriteSet sprites;
 
-		public Provider(SpriteSet sprite)
+		public Provider(SpriteSet sprites)
 		{
-			this.sprite = sprite;
+			this.sprites = sprites;
 		}
 
 		@Override
 		public Particle createParticle(SimpleParticleType type, ClientLevel level, double x, double y, double z, double xSpeed, double ySpeed, double zSpeed)
 		{
 			EnchantmentPortalParticle particle = new EnchantmentPortalParticle(level, x, y, z, xSpeed, ySpeed, zSpeed);
-			particle.pickSprite(this.sprite);
+			particle.pickSprite(this.sprites);
 			return particle;
 		}
 	}

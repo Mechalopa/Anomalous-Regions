@@ -44,7 +44,7 @@ public class ModEventBusSubscriber
 		BiomePlacement.replaceOverworld(Biomes.DESERT, ModBiomes.BONEYARD, 0.15D);
 		BiomePlacement.replaceOverworld(Biomes.BADLANDS, ModBiomes.ELDRITCH_VALLEY, 0.2D);
 		BiomePlacement.addOverworld(ModBiomes.GLOWCAP_GROTTO, new Climate.ParameterPoint(Climate.Parameter.span(-0.9F, 0.55F), Climate.Parameter.span(0.1F, 0.7F), Climate.Parameter.span(0.03F, 0.7F), Climate.Parameter.span(-0.2225F, 0.55F), Climate.Parameter.span(0.2F, 0.9F), Climate.Parameter.span(-1.0F, -0.7F), 0L));
-		BiomePlacement.replaceOverworld(Biomes.SAVANNA_PLATEAU, ModBiomes.GOODLANDS, 0.3D);
+		BiomePlacement.replaceOverworld(Biomes.SAVANNA_PLATEAU, ModBiomes.GOODLANDS, 0.35D);
 		BiomePlacement.replaceOverworld(Biomes.OLD_GROWTH_SPRUCE_TAIGA, ModBiomes.HAUNTED_WOODS, 0.25D);
 		BiomePlacement.replaceOverworld(Biomes.FROZEN_PEAKS, ModBiomes.INSANE_PEAKS, 0.3D);
 		BiomePlacement.replaceOverworld(Biomes.FOREST, ModBiomes.MAGICAL_FOREST, 0.15D);
@@ -53,7 +53,7 @@ public class ModEventBusSubscriber
 		BiomePlacement.replaceOverworld(Biomes.SNOWY_PLAINS, ModBiomes.SNOWY_GARDEN, 0.15D);
 		BiomePlacement.addOverworld(ModBiomes.SPIKY_REEFS, new Climate.ParameterPoint(Climate.Parameter.span(-0.45F, 0.55F), Climate.Parameter.span(-1.0F, 0.7F), Climate.Parameter.span(-0.455F, -0.19F), Climate.Parameter.span(-1.0F, 0.55F), Climate.Parameter.point(0.0F), Climate.Parameter.span(0.1F, 0.9F), 0L));
 		BiomePlacement.replaceOverworld(Biomes.DARK_FOREST, ModBiomes.UMBRAL_FOREST, 0.15D);
-		BiomePlacement.replaceOverworld(Biomes.STONY_PEAKS, ModBiomes.VOLCANIC_PEAKS, 0.3D);
+		BiomePlacement.replaceOverworld(Biomes.STONY_PEAKS, ModBiomes.VOLCANIC_PEAKS, 0.35D);
 	}
 
 	public static void registerSurfaceRules()

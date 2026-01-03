@@ -17,7 +17,6 @@ import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.CollisionContext;
-import net.minecraft.world.phys.shapes.VoxelShape;
 
 public class SpellflowerBlock extends ModFlowerBlock
 {
@@ -35,8 +34,7 @@ public class SpellflowerBlock extends ModFlowerBlock
 	@Override
 	public void animateTick(BlockState state, Level level, BlockPos pos, RandomSource random)
 	{
-		VoxelShape voxelshape = this.getShape(state, level, pos, CollisionContext.empty());
-		Vec3 vec3 = voxelshape.bounds().getCenter();
+		Vec3 vec3 = this.getShape(state, level, pos, CollisionContext.empty()).bounds().getCenter();
 		double d0 = pos.getX() + vec3.x();
 		double d1 = pos.getZ() + vec3.z();
 

@@ -1,5 +1,5 @@
 {
-  "feature": "regionesanomalae:patch_bubblebud",
+  "feature": "regionesanomalae:goodlands_flowers",
   "placement": [
     {
       "type": "minecraft:count",
@@ -8,7 +8,7 @@
         "distribution": [
           {
             "data": 0,
-            "weight": 6
+            "weight": 7
           },
           {
             "data": 1,
