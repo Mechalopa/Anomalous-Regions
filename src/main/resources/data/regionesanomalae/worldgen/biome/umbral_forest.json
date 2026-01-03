@@ -83,12 +83,12 @@
     ],
     [
       "minecraft:glow_lichen",
+      "regionesanomalae:patch_scary_dead_bush_umbral_forest",
       "regionesanomalae:umbral_forest_vegetation",
       "regionesanomalae:umbrafflesia",
       "regionesanomalae:deepslate_totem_umbral_forest",
       "regionesanomalae:patch_ghostly_arum",
       "regionesanomalae:patch_grass_umbral_forest",
-      "regionesanomalae:patch_scary_dead_bush_umbral_forest",
       "regionesanomalae:patch_dead_bush_umbral_forest",
       "regionesanomalae:patch_glowcap_umbral_forest",
       "minecraft:brown_mushroom_taiga",

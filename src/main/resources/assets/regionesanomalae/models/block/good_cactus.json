@@ -2,10 +2,10 @@
   "parent": "minecraft:block/block",
   "render_type": "minecraft:cutout",
   "textures": {
-    "particle": "regionesanomalae:block/peaceful_cactus_side",
-    "bottom": "regionesanomalae:block/peaceful_cactus_bottom",
-    "top": "regionesanomalae:block/peaceful_cactus_top",
-    "side": "regionesanomalae:block/peaceful_cactus_side"
+    "particle": "regionesanomalae:block/good_cactus_side",
+    "bottom": "regionesanomalae:block/good_cactus_bottom",
+    "top": "regionesanomalae:block/good_cactus_top",
+    "side": "regionesanomalae:block/good_cactus_side"
   },
   "elements": [
     {

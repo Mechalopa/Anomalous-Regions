@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "regionesanomalae:block/good_lupine_bottom"
+    },
+    "half=upper": {
+      "model": "regionesanomalae:block/good_lupine_top"
+    }
+  }
+}

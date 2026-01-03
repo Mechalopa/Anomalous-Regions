@@ -42,11 +42,11 @@ public class ModItems
 	public static final Supplier<Item> BUBBLEBUD = REGISTRY.register("bubblebud", () -> createBlockItem(ModBlocks.BUBBLEBUD.get()));
 	public static final Supplier<Item> GHOSTLY_ARUM = REGISTRY.register("ghostly_arum", () -> createBlockItem(ModBlocks.GHOSTLY_ARUM.get()));
 	public static final Supplier<Item> SOUL_LYCORIS = REGISTRY.register("soul_lycoris", () -> createBlockItem(ModBlocks.SOUL_LYCORIS.get())); //kesu
-	public static final Supplier<Item> GOODLUPINE = REGISTRY.register("goodlupine", () -> createBlockItem(ModBlocks.GOODLUPINE.get()));
+	public static final Supplier<Item> GOOD_LUPINE = REGISTRY.register("good_lupine", () -> createBlockItem(ModBlocks.GOOD_LUPINE.get()));
 	public static final Supplier<Item> GRIM_IRIS = REGISTRY.register("grim_iris", () -> createDoubleHighBlockItem(ModBlocks.GRIM_IRIS.get())); //kesu
 	public static final Supplier<Item> RAINBOW_PETALS = REGISTRY.register("rainbow_petals", () -> createBlockItem(ModBlocks.RAINBOW_PETALS.get()));
 	public static final Supplier<Item> UMBRAFFLESIA = REGISTRY.register("umbrafflesia", () -> createBlockItem(ModBlocks.UMBRAFFLESIA.get()));
-	public static final Supplier<Item> PEACEFUL_CACTUS = REGISTRY.register("peaceful_cactus", () -> createBlockItem(ModBlocks.PEACEFUL_CACTUS.get()));
+	public static final Supplier<Item> GOOD_CACTUS = REGISTRY.register("good_cactus", () -> createBlockItem(ModBlocks.GOOD_CACTUS.get()));
 	public static final Supplier<Item> LIME_GLOWCAP_STEM = REGISTRY.register("lime_glowcap_stem", () -> createBlockItem(ModBlocks.LIME_GLOWCAP_STEM.get()));
 	public static final Supplier<Item> LIME_GLOWCAP_BLOCK = REGISTRY.register("lime_glowcap_block", () -> createBlockItem(ModBlocks.LIME_GLOWCAP_BLOCK.get()));
 	public static final Supplier<Item> LIME_GLOWCAP = REGISTRY.register("lime_glowcap", () -> createBlockItem(ModBlocks.LIME_GLOWCAP.get()));

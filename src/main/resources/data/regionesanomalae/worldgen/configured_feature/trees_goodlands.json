@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "regionesanomalae:oak_goodlands",
+    "features": [
+      {
+        "chance": 0.45,
+        "feature": "regionesanomalae:acacia_goodlands"
+      },
+      {
+        "chance": 0.33333334,
+        "feature": "regionesanomalae:fancy_oak_goodlands"
+      }
+    ]
+  }
+}

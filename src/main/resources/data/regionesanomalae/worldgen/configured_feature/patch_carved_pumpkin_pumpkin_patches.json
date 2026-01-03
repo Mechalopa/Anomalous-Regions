@@ -98,18 +98,59 @@
             "predicates": [
               {
                 "type": "minecraft:matching_blocks",
-                "blocks": "minecraft:air"
+                "blocks": [
+                  "minecraft:air",
+                  "minecraft:short_grass",
+                  "minecraft:fern",
+                  "minecraft:dead_bush",
+                  "regionesanomalae:curly_grass"
+                ]
               },
               {
-                "type": "minecraft:matching_blocks",
-                "blocks": [
-                  "minecraft:coarse_dirt",
-                  "minecraft:grass_block"
-                ],
-                "offset": [
-                  0,
-                  -1,
-                  0
+                "type": "minecraft:any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:coarse_dirt",
+                      "minecraft:grass_block"
+                    ],
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "minecraft:all_of",
+                    "predicates": [
+                      {
+                        "type": "minecraft:matching_blocks",
+                        "blocks": [
+                          "minecraft:pumpkin",
+                          "minecraft:carved_pumpkin",
+                          "minecraft:jack_o_lantern"
+                        ],
+                        "offset": [
+                          0,
+                          -1,
+                          0
+                        ]
+                      },
+                      {
+                        "type": "minecraft:matching_blocks",
+                        "blocks": [
+                          "minecraft:coarse_dirt",
+                          "minecraft:grass_block"
+                        ],
+                        "offset": [
+                          0,
+                          -2,
+                          0
+                        ]
+                      }
+                    ]
+                  }
                 ]
               }
             ]
@@ -117,7 +158,7 @@
         }
       ]
     },
-    "tries": 96,
+    "tries": 64,
     "xz_spread": 7,
     "y_spread": 3
   }

@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "regionesanomalae:peaceful_cactus"
+          "name": "regionesanomalae:good_cactus"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "regionesanomalae:blocks/peaceful_cactus"
+  "random_sequence": "regionesanomalae:blocks/good_cactus"
 }

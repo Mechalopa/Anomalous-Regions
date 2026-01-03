@@ -1,5 +1,5 @@
 {
-  "feature": "minecraft:trees_plains",
+  "feature": "regionesanomalae:trees_goodlands",
   "placement": [
     {
       "type": "minecraft:count",
@@ -27,32 +27,6 @@
     {
       "type": "minecraft:heightmap",
       "heightmap": "OCEAN_FLOOR"
-    },
-    {
-      "type": "minecraft:block_predicate_filter",
-      "predicate": {
-        "type": "minecraft:any_of",
-        "predicates": [
-          {
-            "type": "minecraft:would_survive",
-            "state": {
-              "Name": "minecraft:oak_sapling",
-              "Properties": {
-                "stage": "0"
-              }
-            }
-          },
-          {
-            "type": "minecraft:matching_block_tag",
-            "tag": "minecraft:terracotta",
-            "offset": [
-              0,
-              -1,
-              0
-            ]
-          }
-        ]
-      }
     },
     {
       "type": "minecraft:biome"

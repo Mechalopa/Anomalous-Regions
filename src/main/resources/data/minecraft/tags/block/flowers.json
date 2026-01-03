@@ -1,9 +1,6 @@
 {
   "replace": false,
   "values": [
-    "#regionesanomalae:megabloom_petals",
-    "regionesanomalae:rainbow_petals",
-    "regionesanomalae:umbrafflesia",
-    "regionesanomalae:peaceful_cactus"
+    "#regionesanomalae:flowers"
   ]
 }

@@ -20,7 +20,7 @@
               "provider": {
                 "type": "minecraft:simple_state_provider",
                 "state": {
-                  "Name": "regionesanomalae:peaceful_cactus",
+                  "Name": "regionesanomalae:good_cactus",
                   "Properties": {
                     "age": "0"
                   }
@@ -44,7 +44,7 @@
               {
                 "type": "minecraft:would_survive",
                 "state": {
-                  "Name": "regionesanomalae:peaceful_cactus",
+                  "Name": "regionesanomalae:good_cactus",
                   "Properties": {
                     "age": "0"
                   }

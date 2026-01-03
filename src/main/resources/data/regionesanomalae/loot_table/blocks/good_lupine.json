@@ -13,18 +13,18 @@
           "type": "minecraft:item",
           "conditions": [
             {
-              "block": "regionesanomalae:goodlupine",
+              "block": "regionesanomalae:good_lupine",
               "condition": "minecraft:block_state_property",
               "properties": {
                 "half": "lower"
               }
             }
           ],
-          "name": "regionesanomalae:goodlupine"
+          "name": "regionesanomalae:good_lupine"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "regionesanomalae:blocks/goodlupine"
+  "random_sequence": "regionesanomalae:blocks/good_lupine"
 }

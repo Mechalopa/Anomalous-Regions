@@ -10,7 +10,7 @@
   "effects": {
     "fog_color": 12638463,
     "foliage_color": 5877296,
-    "grass_color": 7979098,
+    "grass_color": 9489245,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2,
@@ -23,7 +23,7 @@
       "replace_current_music": false,
       "sound": "minecraft:music.overworld.meadow"
     },
-    "sky_color": 7972607,
+    "sky_color": 7975423,
     "water_color": 4159204,
     "water_fog_color": 329011
   },
@@ -83,7 +83,7 @@
     [
       "minecraft:glow_lichen",
       "minecraft:patch_sunflower",
-      "regionesanomalae:patch_goodlupine",
+      "regionesanomalae:patch_good_lupine_goodlands",
       "regionesanomalae:patch_bubblebud_goodlands",
       "regionesanomalae:trees_goodlands",
       "minecraft:patch_grass_badlands",
@@ -92,7 +92,7 @@
       "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
       "regionesanomalae:patch_melon_goodlands",
-      "regionesanomalae:patch_peaceful_cactus_goodlands"
+      "regionesanomalae:patch_good_cactus_goodlands"
     ],
     [
       "minecraft:freeze_top_layer"

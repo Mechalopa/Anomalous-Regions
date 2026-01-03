@@ -89,8 +89,8 @@
     [
       "minecraft:glow_lichen",
       "regionesanomalae:dead_coral_boneyard",
-      "regionesanomalae:patch_buried_bone_boneyard",
       "regionesanomalae:patch_scary_dead_bush_boneyard",
+      "regionesanomalae:patch_buried_bone_boneyard",
       "regionesanomalae:patch_dead_bush_boneyard",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",

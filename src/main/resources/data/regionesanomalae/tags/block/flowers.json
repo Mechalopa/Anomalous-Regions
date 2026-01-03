@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#regionesanomalae:small_flowers",
+    "#regionesanomalae:tall_flowers",
+    "#regionesanomalae:megabloom_petals",
+    "regionesanomalae:rainbow_petals",
+    "regionesanomalae:umbrafflesia",
+    "regionesanomalae:good_cactus"
+  ]
+}

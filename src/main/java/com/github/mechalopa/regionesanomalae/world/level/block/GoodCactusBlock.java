@@ -18,9 +18,9 @@ import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.level.pathfinder.PathComputationType;
 import net.neoforged.neoforge.common.util.TriState;
 
-public class PeacefulCactusBlock extends CactusBlock
+public class GoodCactusBlock extends CactusBlock
 {
-	public PeacefulCactusBlock(BlockBehaviour.Properties properties)
+	public GoodCactusBlock(BlockBehaviour.Properties properties)
 	{
 		super(properties);
 	}
@@ -47,7 +47,7 @@ public class PeacefulCactusBlock extends CactusBlock
 			return soilDecision.isTrue();
 		}
 
-		return (blockstate1.is(ModTags.BlockTags.PEACEFUL_CACTUS_PLANTABLE_ON)) && !level.getBlockState(pos.above()).liquid();
+		return (blockstate1.is(ModTags.BlockTags.GOOD_CACTUS_PLANTABLE_ON)) && !level.getBlockState(pos.above()).liquid();
 	}
 
 	@Override
@@ -69,6 +69,6 @@ public class PeacefulCactusBlock extends CactusBlock
 
 	public static Block create()
 	{
-		return new PeacefulCactusBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).randomTicks().strength(0.4F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY));
+		return new GoodCactusBlock(BlockBehaviour.Properties.of().mapColor(MapColor.PLANT).randomTicks().strength(0.4F).sound(SoundType.WOOL).pushReaction(PushReaction.DESTROY));
 	}
 }

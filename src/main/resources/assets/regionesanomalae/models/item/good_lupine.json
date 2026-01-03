@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "regionesanomalae:block/goodlupine_top"
+    "layer0": "regionesanomalae:block/good_lupine_top"
   }
 }

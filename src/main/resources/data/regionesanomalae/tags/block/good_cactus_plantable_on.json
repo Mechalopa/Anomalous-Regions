@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "regionesanomalae:peaceful_cactus",
+    "regionesanomalae:good_cactus",
     "#minecraft:sand",
     "#minecraft:terracotta"
   ]

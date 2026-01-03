@@ -3,8 +3,10 @@
   "values": [
     "regionesanomalae:curly_grass",
     "regionesanomalae:rainbow_petals",
+    "regionesanomalae:good_cactus",
     "#regionesanomalae:small_mushrooms",
     "#regionesanomalae:lichen",
+    "#regionesanomalae:saplings",
     "#regionesanomalae:tall_flowers",
     "#regionesanomalae:tall_mushrooms"
   ]

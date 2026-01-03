@@ -4,7 +4,7 @@
   "cookingtime": 200,
   "experience": 1.0,
   "ingredient": {
-    "item": "regionesanomalae:peaceful_cactus"
+    "item": "regionesanomalae:good_cactus"
   },
   "result": {
     "id": "minecraft:lime_dye"
