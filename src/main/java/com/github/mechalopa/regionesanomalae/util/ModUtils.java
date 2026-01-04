@@ -17,16 +17,41 @@ import net.minecraft.world.level.material.Fluids;
 
 public class ModUtils
 {
-	@SuppressWarnings("removal")
-	public static int getMagicalForestGrassColor(double x, double z, int color)
+	public static int getMysticalBirchPrimaryColor()
 	{
-		double d0 = Biome.BIOME_INFO_NOISE.getValue(x * 0.15D, z * 0.15D, false);
-		return d0 < 0.05D ? 5233023 : 6470055;
+		return 5420751;
+	}
+
+	public static int getMysticalBirchSecondaryColor()
+	{
+		return 4623555;
+	}
+
+	public static int getSpookySprucePrimaryColor()
+	{
+		return 8814946;
+	}
+
+	public static int getSpookySpruceSecondaryColor()
+	{
+		return 6513734;
 	}
 
 	public static int getUmbralColor()
 	{
 		return 5985635;
+	}
+
+	public static int getMagicalForestGrassColor(double x, double z, int color)
+	{
+		return getGrassColor(x, z, 5233023, 6470055, 0.15D, 0.05D, false);
+	}
+
+	@SuppressWarnings("removal")
+	public static int getGrassColor(double x, double z, int primaryColor, int secondaryColor, double scale, double threshold, boolean useNoiseOffsets)
+	{
+		final double d0 = Biome.BIOME_INFO_NOISE.getValue(x * scale, z * scale, useNoiseOffsets);
+		return d0 < threshold ? primaryColor : secondaryColor;
 	}
 
 	public static boolean isEmptyOrWater(LevelAccessor level, BlockPos pos)

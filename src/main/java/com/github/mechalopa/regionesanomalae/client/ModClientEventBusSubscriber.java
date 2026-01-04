@@ -62,12 +62,12 @@ public class ModClientEventBusSubscriber
 
 	public static int getMysticalBirchColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
-		return calculateColor(getter, pos, 5420751, 4623555, 8, 0.4F);
+		return calculateColor(getter, pos, ModUtils.getMysticalBirchPrimaryColor(), ModUtils.getMysticalBirchSecondaryColor(), 8, 0.4F);
 	}
 
 	public static int getSpookySpruceColor(@Nullable BlockAndTintGetter getter, @Nullable BlockPos pos)
 	{
-		return calculateColor(getter, pos, 8814946, 6513734, 8, 0.4F);
+		return calculateColor(getter, pos, ModUtils.getSpookySprucePrimaryColor(), ModUtils.getSpookySpruceSecondaryColor(), 8, 0.4F);
 	}
 
 	@SuppressWarnings("deprecation")
