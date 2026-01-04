@@ -26,7 +26,7 @@ public class ModTallGrassBlock extends TallGrassBlock
 	@Override
 	public void performBonemeal(ServerLevel level, RandomSource random, BlockPos pos, BlockState state)
 	{
-		DoublePlantBlock doubleplantblock = (DoublePlantBlock)ModBlocks.TALL_CURLY_GRASS.get();
+		DoublePlantBlock doubleplantblock = (DoublePlantBlock)(state.is(ModBlocks.SHORT_GLITTER_GRASS.get()) ? ModBlocks.TALL_GLITTER_GRASS.get() : ModBlocks.TALL_CURLY_GRASS.get());
 
 		if (doubleplantblock.defaultBlockState().canSurvive(level, pos) && level.isEmptyBlock(pos.above()))
 		{

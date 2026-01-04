@@ -47,7 +47,7 @@ public class ModEvents
 	@SubscribeEvent
 	public static void onRightClickBlock(RightClickBlock event)
 	{
-		if (event.getLevel() != null && event.getEntity() != null && event.getEntity().isShiftKeyDown())
+		if (event.getLevel() != null && event.getEntity() != null)
 		{
 			Player player = event.getEntity();
 

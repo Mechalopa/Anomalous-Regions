@@ -15,7 +15,16 @@
                     "half": "lower"
                   }
                 },
-                "weight": 2
+                "weight": 1
+              },
+              {
+                "data": {
+                  "Name": "regionesanomalae:tall_glitter_grass",
+                  "Properties": {
+                    "half": "lower"
+                  }
+                },
+                "weight": 1
               },
               {
                 "data": {

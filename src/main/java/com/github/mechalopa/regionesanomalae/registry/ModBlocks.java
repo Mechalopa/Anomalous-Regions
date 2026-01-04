@@ -66,6 +66,8 @@ public class ModBlocks
 	public static final Supplier<Block> PINK_MEGABLOOM_PETAL = REGISTRY.register("pink_megabloom_petal", () -> MegabloomPetalBlock.create(MapColor.COLOR_PINK));
 	public static final Supplier<Block> CURLY_GRASS = REGISTRY.register("curly_grass", () -> ModTallGrassBlock.create());
 	public static final Supplier<Block> TALL_CURLY_GRASS = REGISTRY.register("tall_curly_grass", () -> ModDoublePlantBlock.createGrass());
+	public static final Supplier<Block> SHORT_GLITTER_GRASS = REGISTRY.register("short_glitter_grass", () -> ModTallGrassBlock.create());
+	public static final Supplier<Block> TALL_GLITTER_GRASS = REGISTRY.register("tall_glitter_grass", () -> ModDoublePlantBlock.createGrass());
 	public static final Supplier<Block> SCARY_DEAD_BUSH = REGISTRY.register("scary_dead_bush", () -> TallDeadBushBlock.create());
 	public static final Supplier<Block> TWISTING_DEAD_BUSH = REGISTRY.register("twisting_dead_bush", () -> TallDeadBushBlock.create());
 	public static final Supplier<Block> SPELLFLOWER = REGISTRY.register("spellflower", () -> new SpellflowerBlock(MobEffects.REGENERATION, 8.0F));

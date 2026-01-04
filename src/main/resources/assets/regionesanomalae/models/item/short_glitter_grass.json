@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "regionesanomalae:block/short_glitter_grass_overlay",
+    "layer1": "regionesanomalae:block/short_glitter_grass"
+  }
+}

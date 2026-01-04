@@ -2,6 +2,8 @@
   "replace": false,
   "values": [
     "regionesanomalae:curly_grass",
-    "regionesanomalae:tall_curly_grass"
+    "regionesanomalae:tall_curly_grass",
+    "regionesanomalae:short_glitter_grass",
+    "regionesanomalae:tall_glitter_grass"
   ]
 }

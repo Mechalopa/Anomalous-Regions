@@ -1,0 +1,8 @@
+{
+  "parent": "regionesanomalae:block/tinted_cross_overlayed",
+  "render_type": "minecraft:cutout",
+  "textures": {
+    "cross": "regionesanomalae:block/tall_glitter_grass_bottom",
+    "overlay": "regionesanomalae:block/tall_glitter_grass_bottom_overlay"
+  }
+}

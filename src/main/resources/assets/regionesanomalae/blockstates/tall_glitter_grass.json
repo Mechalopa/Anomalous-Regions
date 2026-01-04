@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "half=lower": {
+      "model": "regionesanomalae:block/tall_glitter_grass_bottom"
+    },
+    "half=upper": {
+      "model": "regionesanomalae:block/tall_glitter_grass_top"
+    }
+  }
+}
