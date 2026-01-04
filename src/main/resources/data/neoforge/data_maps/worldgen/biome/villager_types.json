@@ -6,6 +6,9 @@
     "regionesanomalae:eldritch_valley": {
       "villager_type": "minecraft:desert"
     },
+    "regionesanomalae:goodlands": {
+      "villager_type": "minecraft:savanna"
+    },
     "regionesanomalae:haunted_woods": {
       "villager_type": "minecraft:taiga"
     },

@@ -1,5 +1,4 @@
 {
-  "biome.regionesanomalae.abandoned_fields": "荒廃した草原",
   "biome.regionesanomalae.boneyard": "ボーンヤード",
   "biome.regionesanomalae.eldritch_valley": "異邦の谷",
   "biome.regionesanomalae.glowcap_grotto": "グロウキャップの洞窟",
@@ -8,6 +7,7 @@
   "biome.regionesanomalae.insane_peaks": "狂気の山頂",
   "biome.regionesanomalae.magical_forest": "魔法の森",
   "biome.regionesanomalae.megablooming_garden": "巨大花の庭園",
+  "biome.regionesanomalae.midas_fields": "黄金色の草原",
   "biome.regionesanomalae.pumpkin_patches": "パンプキンパッチ",
   "biome.regionesanomalae.snowy_garden": "雪の庭園",
   "biome.regionesanomalae.spiky_reefs": "尖った岩礁",

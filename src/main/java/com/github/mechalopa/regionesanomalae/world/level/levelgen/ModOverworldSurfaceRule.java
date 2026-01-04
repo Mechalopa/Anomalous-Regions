@@ -25,7 +25,6 @@ public class ModOverworldSurfaceRule
 	private static final SurfaceRules.RuleSource DIRT = makeStateRule(Blocks.DIRT);
 	private static final SurfaceRules.RuleSource PODZOL = makeStateRule(Blocks.PODZOL);
 	private static final SurfaceRules.RuleSource COARSE_DIRT = makeStateRule(Blocks.COARSE_DIRT);
-	private static final SurfaceRules.RuleSource PACKED_MUD = makeStateRule(Blocks.PACKED_MUD);
 	private static final SurfaceRules.RuleSource PACKED_ICE = makeStateRule(Blocks.PACKED_ICE);
 	private static final SurfaceRules.RuleSource BLUE_ICE = makeStateRule(Blocks.BLUE_ICE);
 	private static final SurfaceRules.RuleSource POWDER_SNOW = makeStateRule(Blocks.POWDER_SNOW);
@@ -89,7 +88,6 @@ public class ModOverworldSurfaceRule
 		SurfaceRules.RuleSource sandRule = SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, SANDSTONE), SAND);
 		SurfaceRules.RuleSource gravelRule = SurfaceRules.sequence(SurfaceRules.ifTrue(SurfaceRules.ON_CEILING, STONE), GRAVEL);
 		SurfaceRules.RuleSource floorGravelRule = SurfaceRules.ifTrue(SurfaceRules.ON_FLOOR, SurfaceRules.ifTrue(SurfaceRules.not(SurfaceRules.ON_CEILING), GRAVEL));
-		SurfaceRules.RuleSource packedMudRule = SurfaceRules.ifTrue(waterBlockCheckCondition, PACKED_MUD);
 		SurfaceRules.RuleSource biomeRule = SurfaceRules.sequence(
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.VOLCANIC_PEAKS),
 				SurfaceRules.sequence(
@@ -124,13 +122,6 @@ public class ModOverworldSurfaceRule
 				)
 			),
 			biomeRule,
-			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.ABANDONED_FIELDS),
-				SurfaceRules.sequence(
-					SurfaceRules.ifTrue(surfaceNoiseCondition1, DIRT),
-					SurfaceRules.ifTrue(secondarySurfaceNoiseCondition1, packedMudRule),
-					DIRT
-				)
-			),
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.HAUNTED_WOODS), SurfaceRules.ifTrue(waterBlockCheckCondition,
 				SurfaceRules.sequence(
 					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.3125D, -0.125D), gravelRule),
@@ -148,20 +139,6 @@ public class ModOverworldSurfaceRule
 				)
 			),
 			biomeRule,
-			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.ABANDONED_FIELDS),
-				SurfaceRules.sequence(
-					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.275D, -0.25D), packedMudRule),
-					SurfaceRules.ifTrue(surfaceNoiseCondition1,
-						SurfaceRules.sequence(
-							SurfaceRules.ifTrue(waterBlockCheckCondition, SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.025D, -0.0125D), floorGravelRule)),
-							COARSE_DIRT
-						)
-					),
-					SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0125D, 0.025D), COARSE_DIRT),
-					SurfaceRules.ifTrue(secondarySurfaceNoiseCondition1, packedMudRule),
-					grassBlockRule
-				)
-			),
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.UMBRAL_FOREST),
 				SurfaceRules.sequence(
 					SurfaceRules.ifTrue(surfaceNoiseCondition, COARSE_DIRT),
@@ -185,6 +162,7 @@ public class ModOverworldSurfaceRule
 					COARSE_DIRT
 				)
 			),
+			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.MIDAS_FIELDS), SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, 0.0D, 0.025D), COARSE_DIRT)),
 			SurfaceRules.ifTrue(SurfaceRules.isBiome(ModBiomes.PUMPKIN_PATCHES), SurfaceRules.ifTrue(SurfaceRules.noiseCondition(Noises.ICE, -0.0125D, 0.0025D), COARSE_DIRT))
 		);
 		SurfaceRules.RuleSource biomeRule3 = SurfaceRules.sequence(

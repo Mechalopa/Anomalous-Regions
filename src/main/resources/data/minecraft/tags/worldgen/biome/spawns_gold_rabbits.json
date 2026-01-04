@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "regionesanomalae:boneyard"
+    "regionesanomalae:boneyard",
+    "regionesanomalae:midas_fields"
   ]
 }

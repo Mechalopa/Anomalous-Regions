@@ -6,21 +6,20 @@
       "minecraft:canyon"
     ]
   },
-  "creature_spawn_probability": 0.07,
-  "downfall": 0.3,
+  "downfall": 0.4,
   "effects": {
-    "fog_color": 11846882,
-    "foliage_color": 8819292,
-    "grass_color": 9408092,
+    "fog_color": 12638463,
+    "foliage_color": 16235311,
+    "grass_color": 16373819,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
       "sound": "minecraft:ambient.cave",
       "tick_delay": 6000
     },
-    "sky_color": 8498664,
-    "water_color": 4093894,
-    "water_fog_color": 1516094
+    "sky_color": 7910649,
+    "water_color": 4568050,
+    "water_fog_color": 268339
   },
   "features": [
     [],
@@ -29,7 +28,8 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "regionesanomalae:midas_fields_rock"
     ],
     [
       "minecraft:monster_room",
@@ -40,7 +40,6 @@
     [
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
-      "regionesanomalae:ore_gravel_abandoned_fields",
       "minecraft:ore_granite_upper",
       "minecraft:ore_granite_lower",
       "minecraft:ore_diorite_upper",
@@ -65,6 +64,7 @@
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper",
       "minecraft:underwater_magma",
+      "minecraft:ore_gold_extra",
       "minecraft:disk_sand",
       "minecraft:disk_clay",
       "minecraft:disk_gravel"
@@ -76,11 +76,10 @@
     ],
     [
       "minecraft:glow_lichen",
-      "regionesanomalae:patch_tall_grass_abandoned_fields",
-      "regionesanomalae:trees_abandoned_fields",
-      "minecraft:flower_default",
-      "minecraft:patch_grass_plain",
-      "minecraft:patch_dead_bush_badlands",
+      "regionesanomalae:patch_tall_grass_midas_fields",
+      "regionesanomalae:trees_midas_fields",
+      "regionesanomalae:midas_fields_flowers",
+      "regionesanomalae:patch_grass_midas_fields",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
@@ -138,6 +137,12 @@
         "maxCount": 3,
         "minCount": 1,
         "weight": 1
+      },
+      {
+        "type": "minecraft:rabbit",
+        "maxCount": 6,
+        "minCount": 2,
+        "weight": 6
       }
     ],
     "misc": [],

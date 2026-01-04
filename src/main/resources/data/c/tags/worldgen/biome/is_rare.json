@@ -1,7 +1,6 @@
 {
   "replace": false,
   "values": [
-    "regionesanomalae:abandoned_fields",
     "regionesanomalae:boneyard",
     "regionesanomalae:eldritch_valley",
     "regionesanomalae:goodlands",
@@ -9,6 +8,7 @@
     "regionesanomalae:insane_peaks",
     "regionesanomalae:magical_forest",
     "regionesanomalae:megablooming_garden",
+    "regionesanomalae:midas_fields",
     "regionesanomalae:pumpkin_patches",
     "regionesanomalae:snowy_garden",
     "regionesanomalae:umbral_forest",

@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "regionesanomalae:abandoned_fields",
+    "regionesanomalae:midas_fields",
     "regionesanomalae:pumpkin_patches"
   ]
 }
