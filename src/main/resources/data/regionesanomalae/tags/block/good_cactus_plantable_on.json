@@ -2,6 +2,7 @@
   "replace": false,
   "values": [
     "regionesanomalae:good_cactus",
+    "#minecraft:dirt",
     "#minecraft:sand",
     "#minecraft:terracotta"
   ]
