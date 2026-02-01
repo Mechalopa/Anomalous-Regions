@@ -64,7 +64,7 @@ public class ModUtils
 		return level.isStateAtPosition(pos, DripstoneUtils::isEmptyOrWaterOrLava);
 	}
 
-	public static BlockState tryWaterlogged(LevelAccessor level, BlockPos pos, BlockState state)
+	public static BlockState tryWaterlogged(LevelReader level, BlockPos pos, BlockState state)
 	{
 		if (state.hasProperty(BlockStateProperties.WATERLOGGED))
 		{
