@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "render_type": "minecraft:translucent",
-  "textures": {
-    "end": "regionesanomalae:block/lime_glowcap_stem_top",
-    "side": "regionesanomalae:block/lime_glowcap_stem"
-  }
-}

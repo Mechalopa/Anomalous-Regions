@@ -1,7 +1,0 @@
-{
-  "type": "regionesanomalae:skeleton_trap_horse_fossil",
-  "biomes": "#regionesanomalae:has_structure/skeleton_trap_horse_fossil",
-  "spawn_overrides": {},
-  "step": "surface_structures",
-  "terrain_adaptation": "beard_thin"
-}

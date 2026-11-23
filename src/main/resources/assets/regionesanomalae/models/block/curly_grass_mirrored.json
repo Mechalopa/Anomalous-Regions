@@ -1,7 +1,0 @@
-{
-  "parent": "regionesanomalae:block/tinted_cross_mirrored",
-  "render_type": "minecraft:cutout",
-  "textures": {
-    "cross": "regionesanomalae:block/curly_grass"
-  }
-}

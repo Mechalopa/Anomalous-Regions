@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "#minecraft:dirt",
-    "#minecraft:terracotta",
-    "minecraft:packed_ice",
-    "minecraft:blue_ice"
-  ]
-}

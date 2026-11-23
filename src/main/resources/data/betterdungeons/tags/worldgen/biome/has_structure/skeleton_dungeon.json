@@ -1,7 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "#regionesanomalae:is_overworld/cave",
-    "#regionesanomalae:is_overworld/surface"
-  ]
-}

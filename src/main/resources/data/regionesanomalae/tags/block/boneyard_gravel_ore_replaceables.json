@@ -1,9 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "#c:sands",
-    "#c:sandstone/blocks",
-    "#minecraft:terracotta",
-    "minecraft:stone"
-  ]
-}

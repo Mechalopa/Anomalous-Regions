@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "minecraft:basalt_deltas",
-  "features": "regionesanomalae:patch_basaltic_fumarole_nether",
-  "step": "vegetal_decoration"
-}

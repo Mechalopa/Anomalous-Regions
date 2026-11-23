@@ -1,8 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "#regionesanomalae:is_overworld/surface/snowy",
-    "regionesanomalae:haunted_woods",
-    "regionesanomalae:pumpkin_patches"
-  ]
-}

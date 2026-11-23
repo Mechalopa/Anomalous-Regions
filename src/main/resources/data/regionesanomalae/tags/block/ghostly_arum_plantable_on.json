@@ -1,8 +1,0 @@
-{
-  "replace": false,
-  "values": [
-    "#minecraft:dirt",
-    "#minecraft:soul_speed_blocks",
-    "#regionesanomalae:farmlands"
-  ]
-}

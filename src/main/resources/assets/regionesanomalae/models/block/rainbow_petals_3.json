@@ -1,8 +1,0 @@
-{
-  "parent": "regionesanomalae:block/multicolor_flowerbed_3",
-  "render_type": "minecraft:cutout",
-  "textures": {
-    "flowerbed": "regionesanomalae:block/rainbow_petals",
-    "stem": "minecraft:block/pink_petals_stem"
-  }
-}

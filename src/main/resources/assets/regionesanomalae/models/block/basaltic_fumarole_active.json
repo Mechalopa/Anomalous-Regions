@@ -1,9 +1,0 @@
-{
-  "parent": "regionesanomalae:block/fumarole",
-  "textures": {
-    "bottom": "minecraft:block/basalt_top",
-    "lower_side": "minecraft:block/basalt_side",
-    "top": "regionesanomalae:block/basaltic_fumarole_top_active",
-    "upper_side": "minecraft:block/basalt_side"
-  }
-}

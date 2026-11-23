@@ -1,7 +1,0 @@
-{
-  "parent": "regionesanomalae:block/cross_mirrored",
-  "render_type": "minecraft:cutout",
-  "textures": {
-    "cross": "regionesanomalae:block/buried_bone_2"
-  }
-}
