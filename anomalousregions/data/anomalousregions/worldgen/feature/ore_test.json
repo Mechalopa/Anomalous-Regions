@@ -1,0 +1,185 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:granite",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 10
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:diorite",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 10
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:andesite",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 10
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:tuff",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 10
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:calcite",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 7
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:blackstone",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 7
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:cinnabar",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 7
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:prismarine",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 7
+    },
+    {
+      "data": {
+        "feature": {
+          "type": "minecraft:ore",
+          "discard_chance_on_air_exposure": 0,
+          "size": 64,
+          "targets": [
+            {
+              "state": "minecraft:sandstone",
+              "target": {
+                "predicate_type": "minecraft:tag_match",
+                "tag": "anomalousregions:test_replaceables"
+              }
+            }
+          ]
+        },
+        "placement": []
+      },
+      "weight": 7
+    }
+  ]
+}
