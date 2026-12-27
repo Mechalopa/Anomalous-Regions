@@ -1,0 +1,285 @@
+{
+  "type": "minecraft:block_column",
+  "allowed_placement": {
+    "type": "minecraft:matching_block_tag",
+    "tag": "minecraft:air"
+  },
+  "direction": "up",
+  "layers": [
+    {
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 2,
+        "min_inclusive": 1
+      },
+      "provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "data": "minecraft:cracked_stone_bricks",
+            "weight": 3
+          },
+          {
+            "data": "minecraft:mossy_stone_bricks",
+            "weight": 4
+          },
+          {
+            "data": "minecraft:stone_bricks",
+            "weight": 3
+          }
+        ]
+      }
+    },
+    {
+      "height": {
+        "type": "minecraft:uniform",
+        "max_inclusive": 1,
+        "min_inclusive": 0
+      },
+      "provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "data": "minecraft:chiseled_stone_bricks",
+            "weight": 8
+          },
+          {
+            "data": "minecraft:chiseled_tuff",
+            "weight": 8
+          },
+          {
+            "data": "minecraft:chiseled_tuff_bricks",
+            "weight": 8
+          },
+          {
+            "data": "minecraft:tuff_bricks",
+            "weight": 4
+          },
+          {
+            "data": {
+              "id": "minecraft:mossy_stone_brick_stairs",
+              "properties": {
+                "facing": "north",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:mossy_stone_brick_stairs",
+              "properties": {
+                "facing": "south",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:mossy_stone_brick_stairs",
+              "properties": {
+                "facing": "east",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:mossy_stone_brick_stairs",
+              "properties": {
+                "facing": "west",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:stone_brick_stairs",
+              "properties": {
+                "facing": "north",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:stone_brick_stairs",
+              "properties": {
+                "facing": "south",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:stone_brick_stairs",
+              "properties": {
+                "facing": "east",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:stone_brick_stairs",
+              "properties": {
+                "facing": "west",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:tuff_brick_stairs",
+              "properties": {
+                "facing": "north",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:tuff_brick_stairs",
+              "properties": {
+                "facing": "south",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:tuff_brick_stairs",
+              "properties": {
+                "facing": "east",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          },
+          {
+            "data": {
+              "id": "minecraft:tuff_brick_stairs",
+              "properties": {
+                "facing": "west",
+                "type": "bottom",
+                "shape": "straight"
+              }
+            },
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "height": 1,
+      "provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "data": "minecraft:chiseled_stone_bricks",
+            "weight": 45
+          },
+          {
+            "data": "minecraft:infested_chiseled_stone_bricks",
+            "weight": 3
+          },
+          {
+            "data": "minecraft:chiseled_tuff",
+            "weight": 16
+          },
+          {
+            "data": "minecraft:chiseled_tuff_bricks",
+            "weight": 16
+          },
+          {
+            "data": {
+              "id": "minecraft:waxed_weathered_copper_bulb",
+              "properties": {
+                "lit": "false",
+                "powered": "false"
+              }
+            },
+            "weight": 16
+          }
+        ]
+      }
+    },
+    {
+      "height": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": 0,
+            "weight": 1
+          },
+          {
+            "data": 1,
+            "weight": 7
+          }
+        ]
+      },
+      "provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "data": {
+              "id": "minecraft:stone_brick_slab",
+              "properties": {
+                "type": "bottom"
+              }
+            },
+            "weight": 2
+          },
+          {
+            "data": {
+              "id": "minecraft:mossy_stone_brick_slab",
+              "properties": {
+                "type": "bottom"
+              }
+            },
+            "weight": 3
+          },
+          {
+            "data": {
+              "id": "minecraft:tuff_brick_slab",
+              "properties": {
+                "type": "bottom"
+              }
+            },
+            "weight": 2
+          },
+          {
+            "data": {
+              "id": "minecraft:polished_tuff_slab",
+              "properties": {
+                "type": "bottom"
+              }
+            },
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "prioritize_tip": false
+}

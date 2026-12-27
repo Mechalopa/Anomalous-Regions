@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:random_selector",
+  "default": "anomalousregions:magical_oak",
+  "features": [
+    {
+      "chance": 0.0025,
+      "feature": "minecraft:fallen_spruce_tree"
+    },
+    {
+      "chance": 0.45,
+      "feature": "anomalousregions:magical_forest_spruce"
+    },
+    {
+      "chance": 0.00125,
+      "feature": "minecraft:fallen_birch_tree"
+    },
+    {
+      "chance": 0.1,
+      "feature": "anomalousregions:magical_forest_birch"
+    },
+    {
+      "chance": 0.0125,
+      "feature": "minecraft:fallen_oak_tree"
+    },
+    {
+      "chance": 0.5,
+      "feature": "anomalousregions:fancy_magical_oak"
+    }
+  ]
+}
