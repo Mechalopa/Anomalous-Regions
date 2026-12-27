@@ -32,6 +32,3 @@ run/
 **/src/generated/**/.cache/
 repo/
 !**/src/**/repo/
-.checkstyle
-refresh.bat
-release.bat
