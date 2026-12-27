@@ -1,5 +1,5 @@
 # ∀nomalous Ԙgions
-Adds magical, spooky, strange, or weird biomes.
+Yet another magical/strange biome mod.
 ## Download
 - [GitHub](https://github.com/Mechalopa/Anomalous-Regions/releases)
 ## Japanese Forum and Descriptions
