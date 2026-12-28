@@ -24,7 +24,7 @@ import net.minecraft.world.level.levelgen.synth.NormalNoise;
 
 public record EldritchBandsRule(BlockState base, BlockState element1, BlockState element2, BlockState element3, BlockState element4, BlockState element5, BlockState element6, ResourceKey<NormalNoise> noise, double scale) implements MaterialRule
 {
-	public static final MapCodec<EldritchBandsRule> CODEC = RecordCodecBuilder.mapCodec(i -> i.group(
+	public static final MapCodec<EldritchBandsRule> CODEC = RecordCodecBuilder.mapCodec(p -> p.group(
 			BlockState.CODEC.fieldOf("base").forGetter(EldritchBandsRule::base),
 			BlockState.CODEC.fieldOf("element_1").forGetter(EldritchBandsRule::element1),
 			BlockState.CODEC.fieldOf("element_2").forGetter(EldritchBandsRule::element2),
@@ -34,7 +34,7 @@ public record EldritchBandsRule(BlockState base, BlockState element1, BlockState
 			BlockState.CODEC.fieldOf("element_6").forGetter(EldritchBandsRule::element6),
 			ResourceKey.codec(Registries.NOISE).fieldOf("noise").forGetter(EldritchBandsRule::noise),
 			Codec.doubleRange(0.0D, 1000.0D).fieldOf("scale").forGetter(EldritchBandsRule::scale)
-			).apply(i, EldritchBandsRule::new));
+			).apply(p, EldritchBandsRule::new));
 
 	@Override
 	public MapCodec<EldritchBandsRule> codec()
@@ -70,14 +70,14 @@ public record EldritchBandsRule(BlockState base, BlockState element1, BlockState
 		return noiseRandom.fromHashOf(Identifier.withDefaultNamespace("clay_bands"));
 	}
 
-	private BlockState getBand(int x, int y, int z)
+	private BlockState getBand(int worldX, int y, int worldZ)
 	{
 		return this.base();
 	}
 
-	private BlockState getBand(MaterialRuleContext context, int x, int y, int z, BlockState[] bands, Noise noise, double scale)
+	private BlockState getBand(MaterialRuleContext context, int worldX, int y, int worldZ, BlockState[] bands, Noise noise, double scale)
 	{
-		int i = (y + ((int)Math.round(noise.get(x, 0.0D, z) * scale)) + bands.length) % bands.length;
+		int i = (y + ((int)Math.round(noise.get(worldX, 0.0D, worldZ) * scale)) + bands.length) % bands.length;
 
 		if (i < 0)
 		{
@@ -92,54 +92,54 @@ public record EldritchBandsRule(BlockState base, BlockState element1, BlockState
 		BlockState[] bands = new BlockState[192];
 		Arrays.fill(bands, base);
 
-		for (int k = 0; k < bands.length; k++)
+		for (int i = 0; i < bands.length; i++)
 		{
-			k += random.nextInt(5) + 1;
+			i += random.nextInt(5) + 1;
 
-			if (k < bands.length)
+			if (i < bands.length)
 			{
-				bands[k] = element1;
+				bands[i] = element1;
 			}
 		}
 
 		makeEldritchBands(random, bands, 1, element2);
 		makeEldritchBands(random, bands, 2, element3);
 		makeEldritchBands(random, bands, 1, element4);
-		int l = random.nextIntBetweenInclusive(9, 15);
-		int i = 0;
+		final int bandCount = random.nextIntBetweenInclusive(9, 15);
+		int j = 0;
 
-		for (int j = 0; i < l && j < bands.length; j += random.nextInt(16) + 4)
+		for (int start = 0; j < bandCount && start < bands.length; start += random.nextInt(16) + 4)
 		{
-			bands[j] = element5;
+			bands[start] = element5;
 
-			if (j - 1 > 0 && random.nextBoolean())
+			if (start - 1 > 0 && random.nextBoolean())
 			{
-				bands[j - 1] = element6;
+				bands[start - 1] = element6;
 			}
 
-			if (j + 1 < bands.length && random.nextBoolean())
+			if (start + 1 < bands.length && random.nextBoolean())
 			{
-				bands[j + 1] = element6;
+				bands[start + 1] = element6;
 			}
 
-			i++;
+			j++;
 		}
 
 		return bands;
 	}
 
-	private static void makeEldritchBands(RandomSource random, BlockState[] output, int minSize, BlockState state)
+	private static void makeEldritchBands(RandomSource random, BlockState[] bands, int baseWidth, BlockState state)
 	{
-		int i = random.nextIntBetweenInclusive(6, 15);
+		final int bandCount = random.nextIntBetweenInclusive(6, 15);
 
-		for (int j = 0; j < i; j++)
+		for (int j = 0; j < bandCount; j++)
 		{
-			int k = minSize + random.nextInt(3);
-			int l = random.nextInt(output.length);
+			final int width = baseWidth + random.nextInt(3);
+			final int start = random.nextInt(bands.length);
 
-			for (int i1 = 0; l + i1 < output.length && i1 < k; i1++)
+			for (int p = 0; start + p < bands.length && p < width; p++)
 			{
-				output[l + i1] = state;
+				bands[start + p] = state;
 			}
 		}
 	}
