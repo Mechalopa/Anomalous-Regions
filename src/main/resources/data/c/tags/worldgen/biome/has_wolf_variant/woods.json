@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:forest",
+    "anomalousregions:magical_forest",
+    "anomalousregions:snowy_magical_forest"
+  ]
+}

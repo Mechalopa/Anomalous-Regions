@@ -138,6 +138,7 @@
     "dry_foliage_color": "#7a5f39",
     "foliage_color": "#4fca5e",
     "grass_color": "#4fd97f",
+    "grass_color_modifier": "anomalousregions:magical_forest",
     "water_color": "#57b4b7"
   },
   "features": [
@@ -197,7 +198,7 @@
     [
       "minecraft:glow_lichen",
       "anomalousregions:patch_ice_crystal_snowy_magical_forest",
-      "anomalousregions:stone_bricks_totem_magical_forest",
+      "anomalousregions:stone_bricks_totem_snowy_magical_forest",
       "anomalousregions:patch_large_fern_magical_forest",
       "anomalousregions:snowy_magical_forest_vegetation",
       "anomalousregions:snowy_magical_forest_flowers",

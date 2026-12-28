@@ -1,0 +1,18 @@
+package com.github.mechalopa.anomalousregions.util;
+
+import net.minecraft.world.level.biome.Biome;
+
+public class ModUtils
+{
+	public static int getMagicalForestGrassColor(double x, double z, int color)
+	{
+		return getGrassColor(x, z, 5233023, 6470055, 0.15D, 0.05D);
+	}
+
+	@SuppressWarnings("removal")
+	public static int getGrassColor(double x, double z, int primaryColor, int secondaryColor, double scale, double threshold)
+	{
+		final double d0 = Biome.BIOME_INFO_NOISE.get(x * scale, z * scale);
+		return d0 < threshold ? primaryColor : secondaryColor;
+	}
+}

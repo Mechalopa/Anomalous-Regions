@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    "#anomalousregions:is_overworld/temperate"
+  ]
+}

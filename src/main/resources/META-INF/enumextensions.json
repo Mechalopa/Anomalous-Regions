@@ -1,0 +1,13 @@
+{
+  "entries": [
+    {
+      "enum": "net/minecraft/world/level/biome/BiomeSpecialEffects$GrassColorModifier",
+      "name": "ANOMALOUSREGIONS_MAGICAL_FOREST",
+      "constructor": "(Ljava/lang/String;Lnet/minecraft/world/level/biome/BiomeSpecialEffects$GrassColorModifier$ColorModifier;)V",
+      "parameters": {
+        "class": "com/github/mechalopa/anomalousregions/util/enums/extensions/ModEnumExtensions",
+        "method": "magicalForestGrassColorModifier"
+      }
+    }
+  ]
+}

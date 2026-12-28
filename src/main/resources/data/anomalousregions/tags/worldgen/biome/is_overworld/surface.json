@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "#anomalousregions:is_overworld/surface/cold",
+    "#anomalousregions:is_overworld/surface/dry",
+    "#anomalousregions:is_overworld/surface/hot",
+    "#anomalousregions:is_overworld/surface/snowy",
+    "#anomalousregions:is_overworld/surface/temperate",
+    "#anomalousregions:is_overworld/surface/wet"
+  ]
+}

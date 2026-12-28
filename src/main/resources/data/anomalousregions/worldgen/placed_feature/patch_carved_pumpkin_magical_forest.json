@@ -1,5 +1,5 @@
 {
-  "feature": "anomalousregions:carved_pumpkin_magical_forest",
+  "feature": "anomalousregions:carved_pumpkin",
   "placement": [
     {
       "type": "minecraft:rarity_filter",
@@ -51,7 +51,11 @@
           },
           {
             "type": "minecraft:matching_blocks",
-            "blocks": "minecraft:grass_block",
+            "blocks": [
+              "minecraft:coarse_dirt",
+              "minecraft:grass_block",
+              "minecraft:moss_block"
+            ],
             "offset": [
               0,
               -1,

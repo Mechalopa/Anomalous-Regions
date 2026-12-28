@@ -1,6 +1,6 @@
 {
   "replace": false,
   "values": [
-    "anomalousregions:snowy_magical_forest"
+    "#anomalousregions:is_overworld/snowy"
   ]
 }

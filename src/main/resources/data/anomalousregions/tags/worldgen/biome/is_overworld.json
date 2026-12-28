@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "#anomalousregions:is_overworld/cave",
+    "#anomalousregions:is_overworld/ocean",
+    "#anomalousregions:is_overworld/surface"
+  ]
+}

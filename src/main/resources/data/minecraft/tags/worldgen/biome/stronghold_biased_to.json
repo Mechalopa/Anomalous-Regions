@@ -1,7 +1,7 @@
 {
   "replace": false,
   "values": [
-    "anomalousregions:magical_forest",
-    "anomalousregions:snowy_magical_forest"
+    "#anomalousregions:is_overworld/cave",
+    "#anomalousregions:is_overworld/surface"
   ]
 }

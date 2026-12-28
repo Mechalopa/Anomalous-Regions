@@ -1,7 +1,10 @@
 {
   "type": "lithostitched:replace_partially",
   "dimension": "minecraft:overworld",
-  "targets": "minecraft:forest",
+  "targets": [
+    "minecraft:dark_forest",
+    "minecraft:forest"
+  ],
   "replacement": "anomalousregions:magical_forest",
   "parameters": {},
   "region": "anomalousregions:magical_forest"
