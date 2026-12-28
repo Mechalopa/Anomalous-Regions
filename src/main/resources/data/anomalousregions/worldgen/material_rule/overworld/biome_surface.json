@@ -7,7 +7,7 @@
         "type": "minecraft:biome",
         "biome_is": "anomalousregions:snowy_magical_forest"
       },
-      "then_run": "minecraft:overworld/biome_surface/dappled_forest"
+      "then_run": "anomalousregions:overworld/biome_surface/coarse_dirt_patch"
     }
   ]
 }

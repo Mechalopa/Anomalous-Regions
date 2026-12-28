@@ -32,8 +32,8 @@ public record EldritchBandsRule(BlockState base, BlockState element1, BlockState
 			BlockState.CODEC.fieldOf("element_4").forGetter(EldritchBandsRule::element4),
 			BlockState.CODEC.fieldOf("element_5").forGetter(EldritchBandsRule::element5),
 			BlockState.CODEC.fieldOf("element_6").forGetter(EldritchBandsRule::element6),
-            ResourceKey.codec(Registries.NOISE).fieldOf("noise").forGetter(EldritchBandsRule::noise),
-			Codec.doubleRange(-1000.0D, 1000.0D).fieldOf("scale").forGetter(EldritchBandsRule::scale)
+			ResourceKey.codec(Registries.NOISE).fieldOf("noise").forGetter(EldritchBandsRule::noise),
+			Codec.doubleRange(0.0D, 1000.0D).fieldOf("scale").forGetter(EldritchBandsRule::scale)
 			).apply(i, EldritchBandsRule::new));
 
 	@Override

@@ -9,6 +9,7 @@ import net.minecraft.world.level.biome.Biome;
 
 public class ModBiomes
 {
+	//unused
 	public static final ResourceKey<Biome> ELDRITCH_VALLEY = createKey("eldritch_valley");
 
 	private static ResourceKey<Biome> createKey(String name)
