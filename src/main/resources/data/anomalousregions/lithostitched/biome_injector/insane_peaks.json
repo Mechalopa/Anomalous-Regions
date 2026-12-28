@@ -1,0 +1,11 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks"
+  ],
+  "replacement": "anomalousregions:insane_peaks",
+  "parameters": {},
+  "region": "anomalousregions:insane_peaks"
+}

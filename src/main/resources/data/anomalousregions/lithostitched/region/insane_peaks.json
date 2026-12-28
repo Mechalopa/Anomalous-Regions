@@ -1,0 +1,8 @@
+{
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:frozen_peaks",
+    "minecraft:jagged_peaks"
+  ],
+  "weight": 25
+}

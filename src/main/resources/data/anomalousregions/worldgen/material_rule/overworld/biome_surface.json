@@ -5,6 +5,14 @@
       "type": "minecraft:condition",
       "if_true": {
         "type": "minecraft:biome",
+        "biome_is": "anomalousregions:insane_peaks"
+      },
+      "then_run": "anomalousregions:overworld/biome_surface/insane_peaks"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
         "biome_is": "anomalousregions:snowy_magical_forest"
       },
       "then_run": "anomalousregions:overworld/biome_surface/coarse_dirt_patch"

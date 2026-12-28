@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "anomalousregions:insane_peaks",
     "anomalousregions:snowy_magical_forest"
   ]
 }
