@@ -10,6 +10,9 @@ import net.minecraft.world.level.levelgen.synth.Noise;
 @Mixin(SurfaceExtensions.class)
 public interface SurfaceExtensionsAccessor
 {
+	@Accessor("seaLevel")
+	public int anomalousregions$seaLevel();
+
 	@Accessor("badlandsPillarNoise")
 	public Noise anomalousregions$badlandsPillarNoise();
 	

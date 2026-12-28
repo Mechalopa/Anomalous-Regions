@@ -199,15 +199,16 @@
     ],
     [
       "minecraft:glow_lichen",
+      "anomalousregions:obsidian_totem_eldritch_valley",
       "minecraft:patch_grass_badlands",
-      "minecraft:patch_dry_grass_badlands",
-      "minecraft:patch_dead_bush_badlands",
+      "anomalousregions:patch_dry_grass_eldritch_valley",
+      "anomalousregions:patch_dead_bush_eldritch_valley",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane_badlands",
       "minecraft:patch_pumpkin",
       "minecraft:patch_cactus_decorated",
-      "minecraft:patch_firefly_bush_near_water"
+      "anomalousregions:patch_firefly_bush_near_water_eldritch_valley"
     ],
     [
       "minecraft:freeze_top_layer"

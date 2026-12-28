@@ -41,11 +41,11 @@ base {
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
-minecraft {
-    accessTransformers {
-        file 'src/main/resources/META-INF/accesstransformer.cfg'
-    }
-}
+//minecraft {
+//    accessTransformers {
+//        file 'src/main/resources/META-INF/accesstransformer.cfg'
+//    }
+//}
 
 runs {
     configureEach {

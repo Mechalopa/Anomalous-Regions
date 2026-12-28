@@ -1,5 +1,8 @@
 {
   "values": {
+    "anomalousregions:eldritch_valley": {
+      "villager_type": "minecraft:desert"
+    },
     "anomalousregions:snowy_magical_forest": {
       "villager_type": "minecraft:snow"
     }

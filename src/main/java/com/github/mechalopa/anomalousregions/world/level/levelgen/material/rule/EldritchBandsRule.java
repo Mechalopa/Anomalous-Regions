@@ -4,6 +4,8 @@ import java.util.Arrays;
 
 import javax.annotation.Nonnull;
 
+import com.github.mechalopa.anomalousregions.mixin.MaterialRuleContextAccessor;
+import com.github.mechalopa.anomalousregions.mixin.MaterialSystemAccessor;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
@@ -43,14 +45,24 @@ public record EldritchBandsRule(BlockState base, BlockState element1, BlockState
 	@Override
 	public RuleEvaluator compile(MaterialRuleContext context)
 	{
-		if (context == null || context.system == null || context.system.noiseRandom == null || context.randomState == null)
+		if (context != null)
 		{
-			return this::getBand;
+			MaterialRuleContextAccessor contextAccessor = ((MaterialRuleContextAccessor)(Object)context);
+
+			if (contextAccessor.anomalousregions$system() != null && contextAccessor.anomalousregions$randomState() != null)
+			{
+				MaterialSystemAccessor systemAccessor = ((MaterialSystemAccessor)(Object)contextAccessor.anomalousregions$system());
+				
+				if (systemAccessor.anomalousregions$noiseRandom() != null)
+				{
+					BlockState[] bands = generateEldritchBands(getClayBandsNoiseRandomSource(systemAccessor.anomalousregions$noiseRandom()), this.base(), this.element1(), this.element2(), this.element3(), this.element4(), this.element5(), this.element6());
+					Noise noise = contextAccessor.anomalousregions$randomState().getOrCreateNoise(this.noise());
+					return (x, y, z) -> this.getBand(context, x, y, z, bands, noise, this.scale());
+				}
+			}
 		}
 
-		BlockState[] bands = generateEldritchBands(getClayBandsNoiseRandomSource(context.system.noiseRandom), this.base(), this.element1(), this.element2(), this.element3(), this.element4(), this.element5(), this.element6());
-		Noise noise = context.randomState.getOrCreateNoise(this.noise());
-		return (x, y, z) -> this.getBand(context, x, y, z, bands, noise, this.scale());
+		return this::getBand;
 	}
 
 	private static RandomSource getClayBandsNoiseRandomSource(@Nonnull PositionalRandomFactory noiseRandom)

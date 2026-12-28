@@ -4,6 +4,8 @@
   "compatibilityLevel": "JAVA_25",
   "mixins": [
     "ChunkTerrainBuilderMixin",
+    "MaterialRuleContextAccessor",
+    "MaterialSystemAccessor",
     "SurfaceExtensionsAccessor"
   ],
   "injectors": {

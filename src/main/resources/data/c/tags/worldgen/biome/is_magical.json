@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "anomalousregions:eldritch_valley",
     "anomalousregions:magical_forest",
     "anomalousregions:snowy_magical_forest"
   ]

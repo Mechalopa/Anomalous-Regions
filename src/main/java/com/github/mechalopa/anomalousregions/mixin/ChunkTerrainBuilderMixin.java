@@ -1,6 +1,5 @@
 package com.github.mechalopa.anomalousregions.mixin;
 
-import org.spongepowered.asm.mixin.Debug;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -24,7 +23,6 @@ import net.minecraft.world.level.levelgen.NoiseColumn;
 import net.minecraft.world.level.levelgen.SurfaceExtensions;
 import net.minecraft.world.level.levelgen.densityfunction.DensityVolume;
 
-@Debug(export = true)
 @Mixin(ChunkTerrainBuilder.class)
 public abstract class ChunkTerrainBuilderMixin
 {
@@ -33,29 +31,37 @@ public abstract class ChunkTerrainBuilderMixin
 	{
 		if (surfaceBiome.is(ModBiomes.ELDRITCH_VALLEY))
 		{
-			this.surfaceExtensions.extendErodedBadlands(column, blockX, blockZ);
+			this.extendEldritchValley(((SurfaceExtensionsAccessor)(Object)this.surfaceExtensions), column, blockX, blockZ, initialHeight);
 		}
 	}
 
-	public void extendEldritchValley(NoiseColumn column, int blockX, int blockZ)
+	private void extendEldritchValley(SurfaceExtensionsAccessor extensions, NoiseColumn column, int blockX, int blockZ, int initialHeight)
 	{
-		double pillarNoiseScale = 0.2D;
-		double pillarBuffer = Math.min(Math.abs(((SurfaceExtensionsAccessor)(Object)this.surfaceExtensions).anomalousregions$badlandsSurfaceNoise().get(blockX, 0.0D, blockZ) * 8.25D), ((SurfaceExtensionsAccessor)(Object)this.surfaceExtensions).anomalousregions$badlandsPillarNoise().get(blockX * pillarNoiseScale, 0.0D, blockZ * pillarNoiseScale) * 15.0F);
-		
-		if (!(pillarBuffer <= 0.0D))
+		double d0 = extensions.anomalousregions$badlandsSurfaceNoise().get(blockX, 0.0D, blockZ) * 8.25D;
+		double pillarNoiseScale = 0.15D;
+		double pillarBuffer = Math.min(Math.abs(d0), extensions.anomalousregions$badlandsPillarNoise().get(blockX * pillarNoiseScale, 0.0D, blockZ * pillarNoiseScale) * 15.0F);
+
+		if (pillarBuffer > 0.0D)
 		{
 			double floorNoiseSampleResolution = 0.75D;
 			double floorAmplitude = 1.5D;
-			double pillarFloor = Math.abs(((SurfaceExtensionsAccessor)(Object)this.surfaceExtensions).anomalousregions$badlandsPillarRoofNoise().get(blockX * floorNoiseSampleResolution, 0.0D, blockZ * floorNoiseSampleResolution) * floorAmplitude);
-			double extensionTop = 64.0D + Math.min(pillarBuffer * pillarBuffer * 2.5D, Math.ceil(pillarFloor * 50.0D) + 24.0D);
+			double pillarFloor = Math.abs(extensions.anomalousregions$badlandsPillarRoofNoise().get(blockX * floorNoiseSampleResolution, 0.0D, blockZ * floorNoiseSampleResolution) * floorAmplitude);
+			double extensionTop = (64 + (d0 > 0.0D ? 8 : 0)) + Math.min(pillarBuffer * pillarBuffer * 2.5D, Math.ceil(pillarFloor * 50.0D) + 24.0D);
 			int startBlockY = Math.min(Mth.floor(extensionTop), column.maxBlockY());
-			
+			final int i = initialHeight - extensions.anomalousregions$seaLevel();
+
+			if (i >= 16)
+			{
+				int base = i >= 64 ? 64 : i >= 48 ? 48 : 16;
+				startBlockY += Math.min(i - base, 80);
+			}
+
 			if (column.topBlockY() + 1 <= startBlockY)
 			{
 				for (int y = startBlockY; y >= column.minBlockY(); y--)
 				{
 					BlockState block = column.getBlock(y);
-					
+
 					if (block == NoiseColumn.SOLID)
 					{
 						break;

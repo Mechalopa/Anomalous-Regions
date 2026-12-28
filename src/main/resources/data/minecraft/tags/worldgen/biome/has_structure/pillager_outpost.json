@@ -1,0 +1,7 @@
+{
+  "remove": [
+    "anomalousregions:eldritch_valley"
+  ],
+  "replace": false,
+  "values": []
+}
