@@ -1,9 +1,8 @@
 {
   "dimension": "minecraft:overworld",
   "biomes": [
-    "minecraft:dark_forest",
     "minecraft:forest",
     "minecraft:snowy_taiga"
   ],
-  "weight": 30
+  "weight": 40
 }

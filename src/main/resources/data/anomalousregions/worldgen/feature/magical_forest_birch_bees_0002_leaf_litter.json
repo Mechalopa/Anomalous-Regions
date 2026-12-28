@@ -129,7 +129,7 @@
       },
       "height": 2,
       "radius": 4,
-      "tries": 64
+      "tries": 32
     },
     {
       "type": "minecraft:place_on_ground",
@@ -293,7 +293,7 @@
         ]
       },
       "height": 2,
-      "tries": 75
+      "tries": 50
     },
     {
       "type": "minecraft:shelf_mushroom",

@@ -1,0 +1,8 @@
+{
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands"
+  ],
+  "weight": 30
+}

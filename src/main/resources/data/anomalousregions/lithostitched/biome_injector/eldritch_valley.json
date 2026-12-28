@@ -1,0 +1,11 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:badlands",
+    "minecraft:eroded_badlands"
+  ],
+  "replacement": "anomalousregions:eldritch_valley",
+  "parameters": {},
+  "region": "anomalousregions:eldritch_valley"
+}

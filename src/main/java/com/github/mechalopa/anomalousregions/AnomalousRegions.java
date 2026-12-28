@@ -2,6 +2,7 @@ package com.github.mechalopa.anomalousregions;
 
 import org.slf4j.Logger;
 
+import com.github.mechalopa.anomalousregions.registry.ModMaterialRuleTypes;
 import com.mojang.logging.LogUtils;
 
 import net.neoforged.bus.api.IEventBus;
@@ -26,6 +27,8 @@ public class AnomalousRegions
 		NeoForge.EVENT_BUS.register(this);
 
 		modContainer.registerConfig(ModConfig.Type.LOCAL, ModConfigs.SERVER_CONFIG);
+
+		ModMaterialRuleTypes.register(modEventBus);
 	}
 
 	private void commonSetup(FMLCommonSetupEvent event)

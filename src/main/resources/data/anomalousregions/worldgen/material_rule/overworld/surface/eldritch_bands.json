@@ -1,0 +1,12 @@
+{
+  "type": "anomalousregions:eldritch_bands",
+  "base": "minecraft:blue_terracotta",
+  "element_1": "minecraft:cyan_terracotta",
+  "element_2": "minecraft:pink_terracotta",
+  "element_3": "minecraft:purple_terracotta",
+  "element_4": "minecraft:magenta_terracotta",
+  "element_5": "minecraft:white_terracotta",
+  "element_6": "minecraft:light_blue_terracotta",
+  "noise": "minecraft:clay_bands_offset",
+  "scale": 8.0
+}

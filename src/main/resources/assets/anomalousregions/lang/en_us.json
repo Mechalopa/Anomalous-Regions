@@ -1,4 +1,8 @@
 {
+  "biome.anomalousregions.eldritch_valley": "Eldritch Valley",
+  "biome.anomalousregions.insane_peaks": "Insane Peaks",
   "biome.anomalousregions.magical_forest": "Magical Forest",
-  "biome.anomalousregions.snowy_magical_forest": "Snowy Magical Forest"
+  "biome.anomalousregions.pumpkin_patches": "Pumpkin Patches",
+  "biome.anomalousregions.snowy_magical_forest": "Snowy Magical Forest",
+  "biome.anomalousregions.spiky_reefs": "Spiky Reefs"
 }

@@ -1,0 +1,6 @@
+{
+  "type": "lithostitched:set_material_rule",
+  "injection_type": "prepend",
+  "material_rule": "anomalousregions:overworld/surface",
+  "target_rules": "minecraft:overworld/surface"
+}
