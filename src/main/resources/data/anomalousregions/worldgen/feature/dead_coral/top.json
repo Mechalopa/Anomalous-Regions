@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "anomalousregions:waterloggable",
+    "state": {
+      "type": "minecraft:random_block",
+      "blocks": "#anomalousregions:generatable_dead_corals"
+    }
+  }
+}

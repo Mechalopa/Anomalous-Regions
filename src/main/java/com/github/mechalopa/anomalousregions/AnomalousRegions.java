@@ -2,6 +2,7 @@ package com.github.mechalopa.anomalousregions;
 
 import org.slf4j.Logger;
 
+import com.github.mechalopa.anomalousregions.registry.ModBlockStateProvider;
 import com.github.mechalopa.anomalousregions.registry.ModFeatureTypes;
 import com.github.mechalopa.anomalousregions.registry.ModMaterialRuleTypes;
 import com.mojang.logging.LogUtils;
@@ -24,6 +25,7 @@ public class AnomalousRegions
 //		NeoForge.EVENT_BUS.register(this);
 		modContainer.registerConfig(ModConfig.Type.LOCAL, ModConfigs.SERVER_CONFIG);
 
+		ModBlockStateProvider.register(modEventBus);
 		ModFeatureTypes.register(modEventBus);
 		ModMaterialRuleTypes.register(modEventBus);
 	}
