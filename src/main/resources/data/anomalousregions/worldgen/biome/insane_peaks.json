@@ -157,6 +157,8 @@
     ],
     [],
     [
+      "anomalousregions:ore_blue_ice_insane_peaks",
+      "anomalousregions:ore_packed_ice_insane_peaks",
       "minecraft:ore_dirt",
       "minecraft:ore_gravel",
       "minecraft:ore_granite_upper",
@@ -189,7 +191,8 @@
       "minecraft:ore_emerald"
     ],
     [
-      "minecraft:ore_infested"
+      "minecraft:ore_infested",
+      "anomalousregions:icicle_cluster_insane_peaks"
     ],
     [
       "minecraft:spring_water",
@@ -198,7 +201,8 @@
     [
       "minecraft:glow_lichen",
       "anomalousregions:dead_coral_insane_peaks",
-      "anomalousregions:obsidian_totem_insane_peaks"
+      "anomalousregions:obsidian_totem_insane_peaks",
+      "anomalousregions:patch_ice_crystal_insane_peaks"
     ],
     [
       "minecraft:freeze_top_layer"
