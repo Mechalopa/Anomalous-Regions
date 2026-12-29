@@ -29,7 +29,7 @@ public abstract class ChunkTerrainBuilderMixin
 	@Inject(method = "fillChunk", at = @At(value = "INVOKE", target="Lnet/minecraft/core/Holder;is(Lnet/minecraft/resources/ResourceKey;)Z", ordinal = 0, shift = At.Shift.AFTER), locals = LocalCapture.CAPTURE_FAILEXCEPTION)
 	public void anomalousregions$fillChunk(final ChunkAccess chunk, final NoiseChunk noiseChunk, final CarvingMask carvingMask, CallbackInfo ci, DensityVolume volume, int x, int blockX, int z, int blockZ, NoiseColumn column, int initialHeight, Holder<Biome> surfaceBiome)
 	{
-		if (surfaceBiome.is(ModTags.BiomeTags.HAS_ELDRITCH_HOODOOS))
+		if (surfaceBiome.is(ModTags.BiomeTags.HAS_ELDRITCH_VALLEY_HOODOOS))
 		{
 			extendEldritchValley(((SurfaceExtensionsAccessor)(Object)this.surfaceExtensions), column, blockX, blockZ, initialHeight);
 		}

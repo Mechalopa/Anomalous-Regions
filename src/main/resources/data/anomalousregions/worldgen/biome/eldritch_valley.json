@@ -117,6 +117,7 @@
       },
       "modifier": "overlay"
     },
+    "minecraft:gameplay/snow_golem_melts": true,
     "minecraft:visual/ambient_particles": {
       "argument": [
         {
@@ -128,9 +129,24 @@
       ],
       "modifier": "append"
     },
-    "minecraft:gameplay/snow_golem_melts": true,
+    "minecraft:visual/cloud_fog_end_distance": {
+      "argument": 0.5,
+      "modifier": "multiply"
+    },
     "minecraft:visual/fog_color": "#a080a0",
+    "minecraft:visual/fog_end_distance": {
+      "argument": 0.5,
+      "modifier": "multiply"
+    },
     "minecraft:visual/sky_color": "#a671a6",
+    "minecraft:visual/sky_fog_end_distance": {
+      "argument": 0.5,
+      "modifier": "multiply"
+    },
+    "minecraft:visual/sky_light_color": {
+      "argument": "#d0c0d0",
+      "modifier": "multiply"
+    },
     "minecraft:visual/water_fog_color": "#150024"
   },
   "carvers": [

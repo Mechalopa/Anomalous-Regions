@@ -12,7 +12,7 @@ public class ModUtils
 	@SuppressWarnings("removal")
 	public static int getGrassColor(double x, double z, int primaryColor, int secondaryColor, double scale, double threshold)
 	{
-		final double d0 = Biome.BIOME_INFO_NOISE.get(x * scale, z * scale);
-		return d0 < threshold ? primaryColor : secondaryColor;
+		final double groundValue = Biome.BIOME_INFO_NOISE.get(x * scale, z * scale);
+		return groundValue < threshold ? primaryColor : secondaryColor;
 	}
 }

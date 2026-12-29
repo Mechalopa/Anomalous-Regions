@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "#anomalousregions:dead_coral_replaceable_world_gen",
+    "#anomalousregions:generatable_dead_corals",
+    "#minecraft:air",
+    "minecraft:ice",
+    "minecraft:water"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:coral_tree",
+  "feature": {
+    "feature": "anomalousregions:dead_coral/block/fire",
+    "placement": [
+      {
+        "type": "minecraft:block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "anomalousregions:dead_coral_tree_replaceable_world_gen"
+        }
+      }
+    ]
+  }
+}

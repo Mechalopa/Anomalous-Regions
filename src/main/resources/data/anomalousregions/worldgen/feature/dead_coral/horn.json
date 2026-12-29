@@ -1,0 +1,46 @@
+{
+  "type": "lithostitched:composite",
+  "features": [
+    {
+      "feature": "anomalousregions:dead_coral/disk/horn",
+      "placement": []
+    },
+    {
+      "feature": {
+        "type": "minecraft:overlay",
+        "features": [
+          {
+            "feature": "anomalousregions:dead_coral/tree/horn",
+            "placement": [
+              {
+                "type": "minecraft:count",
+                "count": {
+                  "type": "minecraft:weighted_list",
+                  "distribution": [
+                    {
+                      "data": 0,
+                      "weight": 33
+                    },
+                    {
+                      "data": 1,
+                      "weight": 7
+                    }
+                  ]
+                }
+              },
+              {
+                "type": "minecraft:offset",
+                "x": 0,
+                "y": 1,
+                "z": 0
+              }
+            ]
+          },
+          "anomalousregions:dead_coral_decoration"
+        ]
+      },
+      "placement": []
+    }
+  ],
+  "placement_type": "cancel_on_failure"
+}

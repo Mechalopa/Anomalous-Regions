@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:overlay",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "to_place": {
+          "id": "minecraft:dead_horn_coral_block"
+        }
+      },
+      "placement": []
+    },
+    {
+      "feature": "anomalousregions:dead_coral/block_decoration",
+      "placement": []
+    }
+  ]
+}

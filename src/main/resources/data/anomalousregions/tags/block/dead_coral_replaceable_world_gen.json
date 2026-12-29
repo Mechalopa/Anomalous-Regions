@@ -1,0 +1,12 @@
+{
+  "replace": false,
+  "values": [
+    "#c:sands",
+    "#c:sandstone/blocks",
+    "#minecraft:base_stone_overworld",
+    "#minecraft:substrate_overworld",
+    "minecraft:gravel",
+    "minecraft:blue_ice",
+    "minecraft:packed_ice"
+  ]
+}

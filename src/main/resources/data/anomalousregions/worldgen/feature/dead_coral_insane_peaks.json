@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:simple_random_selector",
+  "features": [
+    {
+      "feature": "anomalousregions:dead_coral/brain",
+      "placement": []
+    },
+    {
+      "feature": "anomalousregions:dead_coral/bubble",
+      "placement": []
+    },
+    {
+      "feature": "anomalousregions:dead_coral/fire",
+      "placement": []
+    },
+    {
+      "feature": "anomalousregions:dead_coral/horn",
+      "placement": []
+    },
+    {
+      "feature": "anomalousregions:dead_coral/tube",
+      "placement": []
+    }
+  ]
+}

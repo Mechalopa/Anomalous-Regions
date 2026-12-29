@@ -107,8 +107,24 @@
       ],
       "modifier": "append"
     },
+    "minecraft:visual/cloud_fog_end_distance": {
+      "argument": 0.5,
+      "modifier": "multiply"
+    },
     "minecraft:visual/fog_color": "#a080a0",
+    "minecraft:visual/fog_end_distance": {
+      "argument": 0.5,
+      "modifier": "multiply"
+    },
     "minecraft:visual/sky_color": "#a671a6",
+    "minecraft:visual/sky_fog_end_distance": {
+      "argument": 0.5,
+      "modifier": "multiply"
+    },
+    "minecraft:visual/sky_light_color": {
+      "argument": "#d0c0d0",
+      "modifier": "multiply"
+    },
     "minecraft:visual/water_fog_color": "#150024"
   },
   "carvers": [
@@ -136,7 +152,9 @@
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
-    [],
+    [
+      "anomalousregions:ice_spike_insane_peaks"
+    ],
     [],
     [
       "minecraft:ore_dirt",
@@ -179,6 +197,7 @@
     ],
     [
       "minecraft:glow_lichen",
+      "anomalousregions:dead_coral_insane_peaks",
       "anomalousregions:obsidian_totem_insane_peaks"
     ],
     [

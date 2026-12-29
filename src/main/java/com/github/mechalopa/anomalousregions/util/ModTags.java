@@ -11,7 +11,7 @@ public class ModTags
 {
 	public static final class BiomeTags
 	{
-		public static final TagKey<Biome> HAS_ELDRITCH_HOODOOS = createBiomeTag("has_eldritch_hoodoos");
+		public static final TagKey<Biome> HAS_ELDRITCH_VALLEY_HOODOOS = createBiomeTag("has_eldritch_valley_hoodoos");
 	}
 
 	private static TagKey<Biome> createBiomeTag(String name)

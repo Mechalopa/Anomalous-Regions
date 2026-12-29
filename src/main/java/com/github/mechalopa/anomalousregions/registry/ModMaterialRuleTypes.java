@@ -1,7 +1,7 @@
 package com.github.mechalopa.anomalousregions.registry;
 
 import com.github.mechalopa.anomalousregions.AnomalousRegions;
-import com.github.mechalopa.anomalousregions.world.level.levelgen.material.rule.EldritchBandsRule;
+import com.github.mechalopa.anomalousregions.world.level.levelgen.material.rule.ModBandlandsRule;
 import com.mojang.serialization.MapCodec;
 
 import net.minecraft.core.registries.Registries;
@@ -15,7 +15,7 @@ public class ModMaterialRuleTypes
 {
 	private static final DeferredRegister<MapCodec<? extends MaterialRule>> REGISTRY = DeferredRegister.create(Registries.MATERIAL_RULE_TYPE, AnomalousRegions.MODID);
 
-	public static final DeferredHolder<MapCodec<? extends MaterialRule>, MapCodec<EldritchBandsRule>> ELDRITCH_BANDLANDS = REGISTRY.register("eldritch_bands", () -> EldritchBandsRule.CODEC);
+	public static final DeferredHolder<MapCodec<? extends MaterialRule>, MapCodec<ModBandlandsRule>> BANDLANDS = REGISTRY.register("bandlands", () -> ModBandlandsRule.CODEC);
 
 	@SubscribeEvent
 	public static void register(IEventBus eventBus)

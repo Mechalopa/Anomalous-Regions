@@ -1,0 +1,36 @@
+{
+  "type": "anomalousregions:spike",
+  "can_place_on": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:blue_ice",
+      "minecraft:packed_ice",
+      "minecraft:snow_block"
+    ]
+  },
+  "can_replace": {
+    "type": "minecraft:all_of",
+    "predicates": [
+      {
+        "type": "minecraft:matching_block_tag",
+        "tag": "minecraft:ice_spike_replaceable"
+      },
+      {
+        "type": "minecraft:matching_block_tag",
+        "tag": "minecraft:substrate_overworld"
+      }
+    ]
+  },
+  "chance_of_taller_generation": 0.18,
+  "height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 10,
+    "min_inclusive": 7
+  },
+  "state": "minecraft:packed_ice",
+  "taller_spike_additional_height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 39,
+    "min_inclusive": 10
+  }
+}

@@ -83,7 +83,7 @@
                           "result_state": "minecraft:cyan_terracotta"
                         }
                       },
-                      "anomalousregions:overworld/eldritch_bands"
+                      "anomalousregions:overworld/eldritch_valley_bandlands"
                     ]
                   }
                 },
@@ -201,7 +201,7 @@
                     }
                   }
                 },
-                "anomalousregions:overworld/eldritch_bands"
+                "anomalousregions:overworld/eldritch_valley_bandlands"
               ]
             }
           },
