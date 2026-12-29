@@ -3,5 +3,7 @@
     "anomalousregions:insane_peaks"
   ],
   "replace": false,
-  "values": []
+  "values": [
+    "anomalousregions:pumpkin_patches"
+  ]
 }

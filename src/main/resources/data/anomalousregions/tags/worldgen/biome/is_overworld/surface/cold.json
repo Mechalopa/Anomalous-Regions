@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "#anomalousregions:is_overworld/surface/snowy"
+    "#anomalousregions:is_overworld/surface/snowy",
+    "anomalousregions:pumpkin_patches"
   ]
 }

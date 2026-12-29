@@ -6,11 +6,15 @@
       "features": [
         {
           "data": "minecraft:oak_leaf_litter",
-          "weight": 11
+          "weight": 9
+        },
+        {
+          "data": "anomalousregions:oak_cobwebs_leaf_litter",
+          "weight": 9
         },
         {
           "data": "minecraft:fallen_oak_tree",
-          "weight": 1
+          "weight": 2
         }
       ]
     },
@@ -25,11 +29,15 @@
           "features": [
             {
               "data": "minecraft:spruce_checked",
-              "weight": 11
+              "weight": 9
+            },
+            {
+              "data": "anomalousregions:spruce_cobwebs",
+              "weight": 9
             },
             {
               "data": "minecraft:fallen_spruce_tree",
-              "weight": 1
+              "weight": 2
             }
           ]
         },
@@ -37,26 +45,38 @@
       }
     },
     {
-      "chance": 0.05,
+      "chance": 0.075,
       "feature": {
         "feature": {
           "type": "minecraft:weighted_random_selector",
           "features": [
             {
               "data": "minecraft:red_poplar_leaf_litter",
-              "weight": 99
+              "weight": 18
             },
             {
               "data": "minecraft:orange_poplar_leaf_litter",
-              "weight": 264
+              "weight": 54
             },
             {
               "data": "minecraft:yellow_poplar_leaf_litter",
-              "weight": 220
+              "weight": 45
+            },
+            {
+              "data": "anomalousregions:red_poplar_cobwebs_leaf_litter",
+              "weight": 18
+            },
+            {
+              "data": "anomalousregions:orange_poplar_cobwebs_leaf_litter",
+              "weight": 54
+            },
+            {
+              "data": "anomalousregions:yellow_poplar_cobwebs_leaf_litter",
+              "weight": 45
             },
             {
               "data": "minecraft:fallen_poplar_tree",
-              "weight": 53
+              "weight": 26
             }
           ]
         },
@@ -65,7 +85,7 @@
     },
     {
       "chance": 0.05,
-      "feature": "minecraft:fancy_oak_leaf_litter"
+      "feature": "anomalousregions:fancy_oak_cobwebs_leaf_litter"
     }
   ]
 }

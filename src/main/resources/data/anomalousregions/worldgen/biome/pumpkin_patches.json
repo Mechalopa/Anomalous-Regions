@@ -196,9 +196,10 @@
       "anomalousregions:patch_dead_bush_pumpkin_patches",
       "minecraft:brown_mushroom_taiga",
       "minecraft:red_mushroom_taiga",
-      "anomalousregions:patch_carved_pumpkin_pumpkin_patches",
       "minecraft:patch_sugar_cane",
-      "minecraft:patch_firefly_bush_near_water"
+      "anomalousregions:patch_carved_pumpkin_pumpkin_patches",
+      "minecraft:patch_firefly_bush_near_water",
+      "minecraft:patch_berry_rare"
     ],
     [
       "minecraft:freeze_top_layer"

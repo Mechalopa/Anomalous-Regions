@@ -1,0 +1,9 @@
+{
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:dappled_forest",
+    "minecraft:plains",
+    "minecraft:taiga"
+  ],
+  "weight": 30
+}

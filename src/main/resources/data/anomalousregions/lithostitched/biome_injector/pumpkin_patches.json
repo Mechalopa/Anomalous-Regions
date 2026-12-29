@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:dappled_forest",
+    "minecraft:plains",
+    "minecraft:taiga"
+  ],
+  "replacement": "anomalousregions:pumpkin_patches",
+  "parameters": {
+    "temperature": {
+      "max_inclusive": -0.15
+    },
+    "erosion": {
+      "min_inclusive": -0.375
+    }
+  },
+  "region": "anomalousregions:pumpkin_patches"
+}

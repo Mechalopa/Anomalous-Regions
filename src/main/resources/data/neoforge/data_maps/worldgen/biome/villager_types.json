@@ -6,6 +6,9 @@
     "anomalousregions:insane_peaks": {
       "villager_type": "minecraft:snow"
     },
+    "anomalousregions:pumpkin_patches": {
+      "villager_type": "minecraft:taiga"
+    },
     "anomalousregions:snowy_magical_forest": {
       "villager_type": "minecraft:snow"
     }
