@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": "minecraft:pumpkin",
+        "weight": 32
+      },
+      {
+        "data": {
+          "id": "minecraft:carved_pumpkin",
+          "properties": {
+            "facing": "east"
+          }
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "id": "minecraft:carved_pumpkin",
+          "properties": {
+            "facing": "south"
+          }
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "id": "minecraft:carved_pumpkin",
+          "properties": {
+            "facing": "west"
+          }
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "id": "minecraft:carved_pumpkin",
+          "properties": {
+            "facing": "north"
+          }
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "id": "minecraft:jack_o_lantern",
+          "properties": {
+            "facing": "east"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "minecraft:jack_o_lantern",
+          "properties": {
+            "facing": "south"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "minecraft:jack_o_lantern",
+          "properties": {
+            "facing": "west"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "minecraft:jack_o_lantern",
+          "properties": {
+            "facing": "north"
+          }
+        },
+        "weight": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "type": "minecraft:random_selector",
+  "default": {
+    "feature": {
+      "type": "minecraft:weighted_random_selector",
+      "features": [
+        {
+          "data": "minecraft:oak_leaf_litter",
+          "weight": 11
+        },
+        {
+          "data": "minecraft:fallen_oak_tree",
+          "weight": 1
+        }
+      ]
+    },
+    "placement": []
+  },
+  "features": [
+    {
+      "chance": 0.666,
+      "feature": {
+        "feature": {
+          "type": "minecraft:weighted_random_selector",
+          "features": [
+            {
+              "data": "minecraft:spruce_checked",
+              "weight": 11
+            },
+            {
+              "data": "minecraft:fallen_spruce_tree",
+              "weight": 1
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.05,
+      "feature": {
+        "feature": {
+          "type": "minecraft:weighted_random_selector",
+          "features": [
+            {
+              "data": "minecraft:red_poplar_leaf_litter",
+              "weight": 99
+            },
+            {
+              "data": "minecraft:orange_poplar_leaf_litter",
+              "weight": 264
+            },
+            {
+              "data": "minecraft:yellow_poplar_leaf_litter",
+              "weight": 220
+            },
+            {
+              "data": "minecraft:fallen_poplar_tree",
+              "weight": 53
+            }
+          ]
+        },
+        "placement": []
+      }
+    },
+    {
+      "chance": 0.05,
+      "feature": "minecraft:fancy_oak_leaf_litter"
+    }
+  ]
+}
