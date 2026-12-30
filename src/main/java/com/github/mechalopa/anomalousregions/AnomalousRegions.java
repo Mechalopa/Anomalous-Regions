@@ -20,22 +20,10 @@ public class AnomalousRegions
 
 	public AnomalousRegions(IEventBus modEventBus, ModContainer modContainer)
 	{
-//		modEventBus.addListener(this::commonSetup);
-		modEventBus.addListener(ModConfigs::loadConfig);
-//		NeoForge.EVENT_BUS.register(this);
 		modContainer.registerConfig(ModConfig.Type.LOCAL, ModConfigs.SERVER_CONFIG);
 
 		ModBlockStateProvider.register(modEventBus);
 		ModFeatureTypes.register(modEventBus);
 		ModMaterialRuleTypes.register(modEventBus);
 	}
-
-//	private void commonSetup(FMLCommonSetupEvent event)
-//	{
-//	}
-
-//	@SubscribeEvent
-//	public void onServerStarting(ServerStartingEvent event)
-//	{
-//	}
 }

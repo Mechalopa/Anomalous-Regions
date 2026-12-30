@@ -1,9 +1,11 @@
 package com.github.mechalopa.anomalousregions;
 
 import net.neoforged.bus.api.SubscribeEvent;
+import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.config.ModConfigEvent;
 import net.neoforged.neoforge.common.ModConfigSpec;
 
+@EventBusSubscriber(modid = AnomalousRegions.MODID)
 public class ModConfigs
 {
 	private static final ModConfigSpec.Builder SERVER_BUILDER = new ModConfigSpec.Builder();
