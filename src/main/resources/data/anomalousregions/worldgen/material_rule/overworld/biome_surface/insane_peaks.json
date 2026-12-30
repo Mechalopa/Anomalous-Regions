@@ -42,12 +42,8 @@
       }
     },
     {
-      "type": "minecraft:condition",
-      "if_true": "minecraft:not_underwater",
-      "then_run": {
-        "type": "minecraft:block",
-        "result_state": "minecraft:packed_ice"
-      }
+      "type": "minecraft:block",
+      "result_state": "minecraft:packed_ice"
     }
   ]
 }

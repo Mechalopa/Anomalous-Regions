@@ -1,0 +1,19 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:cold_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:ocean"
+  ],
+  "replacement": "anomalousregions:jagged_reefs",
+  "parameters": {
+    "continentalness": {
+      "min_inclusive": -0.258
+    },
+    "weirdness": {
+      "max_inclusive": -0.26666668
+    }
+  },
+  "region": "anomalousregions:jagged_reefs"
+}

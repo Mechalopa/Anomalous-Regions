@@ -1,0 +1,9 @@
+{
+  "dimension": "minecraft:overworld",
+  "biomes": [
+    "minecraft:cold_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:ocean"
+  ],
+  "weight": 25
+}
