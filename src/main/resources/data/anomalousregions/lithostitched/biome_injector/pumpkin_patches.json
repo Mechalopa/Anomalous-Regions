@@ -2,7 +2,6 @@
   "type": "lithostitched:replace_partially",
   "dimension": "minecraft:overworld",
   "targets": [
-    "minecraft:dappled_forest",
     "minecraft:plains",
     "minecraft:taiga"
   ],

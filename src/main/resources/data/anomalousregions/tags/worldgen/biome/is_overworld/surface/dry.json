@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "anomalousregions:eldritch_valley"
+    "anomalousregions:boneyards",
+    "anomalousregions:eldritch_valley",
+    "anomalousregions:snowy_boneyards"
   ]
 }

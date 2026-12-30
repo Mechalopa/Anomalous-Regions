@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "anomalousregions:pumpkin_patches"
+    "anomalousregions:pumpkin_patches",
+    "anomalousregions:snowy_boneyards"
   ]
 }

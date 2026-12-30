@@ -1,0 +1,15 @@
+{
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": "minecraft:snowy_plains",
+  "replacement": "anomalousregions:snowy_boneyards",
+  "parameters": {
+    "temperature": {
+      "max_inclusive": 0.7
+    },
+    "erosion": {
+      "min_inclusive": -0.375
+    }
+  },
+  "region": "anomalousregions:boneyards"
+}

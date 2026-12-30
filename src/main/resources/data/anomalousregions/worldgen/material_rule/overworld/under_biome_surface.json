@@ -16,6 +16,22 @@
         "biome_is": "anomalousregions:jagged_reefs"
       },
       "then_run": "minecraft:overworld/sand_or_sandstone_if_ceiling"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "anomalousregions:boneyards"
+      },
+      "then_run": "anomalousregions:overworld/boneyards"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "anomalousregions:snowy_boneyards"
+      },
+      "then_run": "anomalousregions:overworld/boneyards"
     }
   ]
 }

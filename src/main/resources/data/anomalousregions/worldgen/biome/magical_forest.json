@@ -140,7 +140,6 @@
   "effects": {
     "dry_foliage_color": "#7a5f39",
     "foliage_color": "#4fca5e",
-    "grass_color": "#4fd97f",
     "grass_color_modifier": "anomalousregions:magical_forest",
     "water_color": "#57b4b7"
   },

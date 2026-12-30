@@ -1,5 +1,8 @@
 {
   "values": {
+    "anomalousregions:boneyards": {
+      "villager_type": "minecraft:desert"
+    },
     "anomalousregions:eldritch_valley": {
       "villager_type": "minecraft:desert"
     },
@@ -8,6 +11,9 @@
     },
     "anomalousregions:pumpkin_patches": {
       "villager_type": "minecraft:taiga"
+    },
+    "anomalousregions:snowy_boneyards": {
+      "villager_type": "minecraft:snow"
     },
     "anomalousregions:snowy_magical_forest": {
       "villager_type": "minecraft:snow"

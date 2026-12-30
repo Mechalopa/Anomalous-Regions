@@ -21,6 +21,22 @@
       "type": "minecraft:condition",
       "if_true": {
         "type": "minecraft:biome",
+        "biome_is": "anomalousregions:boneyards"
+      },
+      "then_run": "anomalousregions:overworld/biome_surface/boneyards"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
+        "biome_is": "anomalousregions:snowy_boneyards"
+      },
+      "then_run": "anomalousregions:overworld/biome_surface/boneyards"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:biome",
         "biome_is": "anomalousregions:pumpkin_patches"
       },
       "then_run": "anomalousregions:overworld/biome_surface/pumpkin_patches"
