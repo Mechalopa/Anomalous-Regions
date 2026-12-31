@@ -167,10 +167,6 @@ public record RibFossilFeature(
 
 		while (i > 0)
 		{
-			if (overhangType >= 3 && i == 3 && ((height >= 8 && overhang > 1) || (height == 7 && (overhang == 1 || overhang > 2))))
-			{
-				mutablePos.move(direction);
-			}
 
 			if (i == 1 && height >= 2 && overhang > 0)
 			{
@@ -180,7 +176,7 @@ public record RibFossilFeature(
 				{
 					mutablePos.move(direction);
 
-					if (!this.setBlock(level, origin, mutablePos, this.state(), direction.getAxis()))
+					if (!this.setBlock(level, origin, mutablePos, this.state(), direction.getAxis(), true))
 					{
 						return;
 					}
@@ -188,9 +184,16 @@ public record RibFossilFeature(
 					j--;
 				}
 			}
-			else if (!this.setBlock(level, origin, mutablePos, this.state(), Axis.Y))
+			else
 			{
-				return;
+				if (overhangType >= 3 && i == 3 && ((height >= 8 && overhang > 1) || (height == 7 && (overhang == 1 || overhang > 2))) && this.setBlock(level, origin, mutablePos.immutable().relative(direction), this.state(), Axis.Y, true))
+				{
+					mutablePos.move(direction);
+				}
+				else if (!this.setBlock(level, origin, mutablePos, this.state(), Axis.Y, i == height - 1))
+				{
+					return;
+				}
 			}
 
 			mutablePos.move(Direction.UP);
@@ -198,15 +201,18 @@ public record RibFossilFeature(
 		}
 	}
 
-	private boolean setBlock(WorldGenLevel level, BlockPos origin, BlockPos pos, BlockState state, Direction.Axis axis)
+	private boolean setBlock(WorldGenLevel level, BlockPos origin, BlockPos pos, BlockState state, Direction.Axis axis, boolean flag)
 	{
 		if (ModUtils.canPlace(origin, pos) && this.canReplace().test(level, pos))
 		{
-			for (Direction direction : Direction.values())
+			if (flag)
 			{
-				if (direction.getAxis() != axis && state.is(level.getBlockState(pos.relative(direction)).getBlock()))
+				for (Direction direction : Direction.values())
 				{
-					return false;
+					if (direction.getAxis() != axis && state.is(level.getBlockState(pos.relative(direction)).getBlock()))
+					{
+						return false;
+					}
 				}
 			}
 
