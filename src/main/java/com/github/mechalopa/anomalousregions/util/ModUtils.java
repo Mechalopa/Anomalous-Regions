@@ -1,5 +1,6 @@
 package com.github.mechalopa.anomalousregions.util;
 
+import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.biome.Biome;
 
 public class ModUtils
@@ -14,5 +15,10 @@ public class ModUtils
 	{
 		final double groundValue = Biome.BIOME_INFO_NOISE.get(x * scale, z * scale);
 		return groundValue < threshold ? primaryColor : secondaryColor;
+	}
+
+	public static boolean canPlace(BlockPos origin, BlockPos pos)
+	{
+	    return Math.abs((pos.getX() >> 4) - (origin.getX() >> 4)) <= 1 && Math.abs((pos.getZ() >> 4) - (origin.getZ() >> 4)) <= 1;
 	}
 }

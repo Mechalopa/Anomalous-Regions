@@ -1,0 +1,19 @@
+{
+  "type": "anomalousregions:rib_fossil",
+  "can_place_on": {
+    "type": "minecraft:solid"
+  },
+  "can_replace": {
+    "type": "minecraft:replaceable"
+  },
+  "length": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 24,
+    "min_inclusive": 5
+  },
+  "max_width": 4,
+  "state": "minecraft:bone_block",
+  "tapering": 0.6,
+  "turn_factor": 0.04,
+  "twistiness": 3
+}

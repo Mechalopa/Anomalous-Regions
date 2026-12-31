@@ -146,7 +146,9 @@
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
-    [],
+    [
+      "anomalousregions:test"
+    ],
     [],
     [
       "minecraft:ore_dirt",
