@@ -1,0 +1,22 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:never"
+    }
+  ],
+  "type": "lithostitched:replace_partially",
+  "dimension": "minecraft:overworld",
+  "targets": [
+    "minecraft:grove",
+    "minecraft:windswept_forest"
+  ],
+  "replacement": "minecraft:mushroom_fields",
+  "parameters": {
+    "temperature": {
+      "max_inclusive": 0.2
+    },
+    "weirdness": {
+      "min_inclusive": 0
+    }
+  }
+}

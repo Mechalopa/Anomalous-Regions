@@ -31,7 +31,7 @@
         "type": "minecraft:biome",
         "biome_is": "anomalousregions:snowy_boneyards"
       },
-      "then_run": "anomalousregions:overworld/biome_surface/boneyards"
+      "then_run": "anomalousregions:overworld/biome_surface/snowy_boneyards"
     },
     {
       "type": "minecraft:condition",

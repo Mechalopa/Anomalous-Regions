@@ -4,7 +4,7 @@
   "targets": "minecraft:desert",
   "replacement": "anomalousregions:boneyards",
   "parameters": {
-    "temperature": {
+    "humidity": {
       "max_inclusive": 0.7
     },
     "erosion": {

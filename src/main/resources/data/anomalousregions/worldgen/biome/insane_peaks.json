@@ -122,7 +122,7 @@
       "modifier": "multiply"
     },
     "minecraft:visual/sky_light_color": {
-      "argument": "#d0c0d0",
+      "argument": "#d6c8d6",
       "modifier": "multiply"
     },
     "minecraft:visual/water_fog_color": "#150024"

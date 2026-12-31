@@ -4,7 +4,7 @@
   "targets": "minecraft:snowy_plains",
   "replacement": "anomalousregions:snowy_boneyards",
   "parameters": {
-    "temperature": {
+    "humidity": {
       "max_inclusive": 0.7
     },
     "erosion": {

@@ -1,16 +1,41 @@
 {
   "type": "minecraft:sequence",
   "sequence": [
+    "anomalousregions:overworld/gravel_small_patch",
+    "anomalousregions:overworld/white_terracotta_strips",
     {
       "type": "minecraft:condition",
       "if_true": {
         "type": "minecraft:noise_threshold",
-        "max_threshold": 1.7976931348623157e+308,
-        "min_threshold": 1.2,
-        "noise": "minecraft:small_patch"
+        "max_threshold": -0.5454,
+        "min_threshold": -0.909,
+        "noise": "minecraft:surface"
       },
-      "then_run": "minecraft:overworld/gravel_or_stone_if_ceiling"
+      "then_run": "minecraft:overworld/sand_or_sandstone_if_ceiling"
     },
-    "anomalousregions:overworld/boneyards"
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:noise_threshold",
+        "max_threshold": 0.1818,
+        "min_threshold": -0.1818,
+        "noise": "minecraft:surface"
+      },
+      "then_run": "minecraft:overworld/sand_or_sandstone_if_ceiling"
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:noise_threshold",
+        "max_threshold": 0.909,
+        "min_threshold": 0.5454,
+        "noise": "minecraft:surface"
+      },
+      "then_run": "minecraft:overworld/sand_or_sandstone_if_ceiling"
+    },
+    {
+      "type": "minecraft:block",
+      "result_state": "minecraft:sandstone"
+    }
   ]
 }
