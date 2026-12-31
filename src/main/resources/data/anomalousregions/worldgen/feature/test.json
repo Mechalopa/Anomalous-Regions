@@ -7,13 +7,21 @@
     "type": "minecraft:replaceable"
   },
   "length": {
-    "type": "minecraft:uniform",
-    "max_inclusive": 24,
+    "type": "minecraft:biased_to_bottom",
+    "max_inclusive": 14,
     "min_inclusive": 5
   },
-  "max_width": 4,
+  "max_height": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 10,
+    "min_inclusive": 4
+  },
+  "min_height": {
+    "type": "minecraft:biased_to_bottom",
+    "max_inclusive": 4,
+    "min_inclusive": 1
+  },
   "state": "minecraft:bone_block",
-  "tapering": 0.6,
   "turn_factor": 0.04,
-  "twistiness": 3
+  "twistiness": 4
 }
