@@ -49,7 +49,7 @@
                     -1,
                     0
                   ],
-                  "tag": "anomalousregions:rib_fossil_can_place_on"
+                  "tag": "anomalousregions:fossil_can_place_on"
                 },
                 {
                   "type": "minecraft:matching_block_tag",

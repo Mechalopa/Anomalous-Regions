@@ -23,12 +23,12 @@ import net.minecraft.world.level.chunk.ChunkGenerator;
 import net.minecraft.world.level.levelgen.blockpredicates.BlockPredicate;
 import net.minecraft.world.level.levelgen.feature.Feature;
 
-public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canReplace, float chanceOfPair, float chanceOfUpperBend, IntProvider length, IntProvider maxHeight, IntProvider minHeight, IntProvider overhangLength, IntProvider overhangTrim, BlockState state, float turnFactor, float yawSpread) implements Feature
+public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canReplace, float chanceOfPairGeneration, float chanceOfUpperBend, IntProvider length, IntProvider maxHeight, IntProvider minHeight, IntProvider overhangLength, IntProvider overhangTrim, BlockState state, float turnFactor, float yawSpread) implements Feature
 {
 	public static final MapCodec<RibFossilFeature> CODEC = RecordCodecBuilder.mapCodec(i -> i.group(
 			BlockPredicate.CODEC.fieldOf("can_place_on").forGetter(RibFossilFeature::canPlaceOn),
 			BlockPredicate.CODEC.fieldOf("can_replace").forGetter(RibFossilFeature::canReplace),
-			ExtraCodecs.floatRange(0.0F, 1.0F).fieldOf("chance_of_pair").forGetter(RibFossilFeature::chanceOfPair),
+			ExtraCodecs.floatRange(0.0F, 1.0F).fieldOf("chance_of_pair_generation").forGetter(RibFossilFeature::chanceOfPairGeneration),
 			ExtraCodecs.floatRange(0.0F, 1.0F).optionalFieldOf("chance_of_upper_bend", 0.5F).forGetter(RibFossilFeature::chanceOfUpperBend),
 			IntProviders.codec(2, 16).fieldOf("length").forGetter(RibFossilFeature::length),
 			IntProviders.codec(1, 64).fieldOf("max_height").forGetter(RibFossilFeature::maxHeight),
@@ -58,7 +58,7 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 		final boolean hasUpperBend = random.nextFloat() < this.chanceOfUpperBend();
 		Long2ObjectOpenHashMap<RibFossilFeature.Rib> ribMap = new Long2ObjectOpenHashMap<>(32);
 
-		if (random.nextFloat() < this.chanceOfPair())
+		if (random.nextFloat() < this.chanceOfPairGeneration())
 		{
 			for (int i = 0; i < 4; i++)
 			{

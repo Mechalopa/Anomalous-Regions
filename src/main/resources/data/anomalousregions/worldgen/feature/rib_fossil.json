@@ -2,7 +2,7 @@
   "type": "anomalousregions:rib_fossil",
   "can_place_on": {
     "type": "minecraft:matching_block_tag",
-    "tag": "anomalousregions:rib_fossil_can_place_on"
+    "tag": "anomalousregions:fossil_can_place_on"
   },
   "can_replace": {
     "type": "minecraft:all_of",
@@ -25,7 +25,7 @@
       }
     ]
   },
-  "chance_of_pair": 0.2,
+  "chance_of_pair_generation": 0.2,
   "length": {
     "type": "minecraft:biased_to_bottom",
     "max_inclusive": 14,
