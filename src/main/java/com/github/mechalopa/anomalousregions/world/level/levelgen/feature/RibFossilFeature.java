@@ -27,8 +27,8 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 			BlockPredicate.CODEC.fieldOf("can_place_on").forGetter(RibFossilFeature::canPlaceOn),
 			BlockPredicate.CODEC.fieldOf("can_replace").forGetter(RibFossilFeature::canReplace),
 			IntProviders.codec(2, 16).fieldOf("length").forGetter(RibFossilFeature::length),
-			IntProviders.codec(1, 32).fieldOf("max_height").forGetter(RibFossilFeature::maxHeight),
-			IntProviders.codec(1, 32).fieldOf("min_height").forGetter(RibFossilFeature::minHeight),
+			IntProviders.codec(1, 64).fieldOf("max_height").forGetter(RibFossilFeature::maxHeight),
+			IntProviders.codec(1, 64).fieldOf("min_height").forGetter(RibFossilFeature::minHeight),
 			IntProviders.codec(0, 4).fieldOf("overhang_length").forGetter(RibFossilFeature::overhangLength),
 			BlockState.CODEC.fieldOf("state").forGetter(RibFossilFeature::state),
 			ExtraCodecs.floatRange(0.0F, 1.0F).fieldOf("turn_factor").forGetter(RibFossilFeature::turnFactor)
@@ -43,44 +43,66 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 	@Override
 	public boolean place(WorldGenLevel level, ChunkGenerator chunkGenerator, RandomSource random, BlockPos origin)
 	{
+		final boolean isPair = true;//random.nextInt(2) == 0;
 		final int branchLength = this.length().sample(random) / 2;
-//		boolean isPair = random.nextInt(2) == 0;
 		Direction direction = Direction.Plane.HORIZONTAL.getRandomDirection(random);
-		final float yaw = ((float)(Math.PI / 2) * direction.get2DDataValue()) + ((random.nextFloat() - 0.5F) * (float)(Math.PI * 2 / 5));
+		final float yaw = ((float)(Math.PI / 2) * direction.get2DDataValue()) + ((random.nextFloat() - 0.5F) * (float)(Math.PI * 5 / 9));
 		final int maxHeight = this.maxHeight().sample(random);
-		final int overhang = this.overhangLength().sample(random);
+		final int maxOverhangLength = this.overhangLength().sample(random);
 		final boolean hasUpperBend = random.nextBoolean();
 		final int overhangTrim = random.nextInt(3);
-		Long2ObjectOpenHashMap<RibFossilFeature.PosRecord> posRecordMap = new Long2ObjectOpenHashMap<>(16);
+		Long2ObjectOpenHashMap<RibFossilFeature.Rib> ribMap = new Long2ObjectOpenHashMap<>(32);
 
-		for (int i = 0; i < 2; i++)
+		if (isPair)
 		{
-			this.appendBranch(posRecordMap, level, origin, branchLength, yaw + i * (float)Math.PI, random, maxHeight, this.minHeight().sample(random), i % 2 == 0);
+			final double d1 = (random.nextGaussian() + 0.5D) * 0.5D;
+			final double d2 = (random.nextGaussian() + 0.5D) * 0.5D;
+
+			for (int i = 0; i < 4; i++)
+			{
+				final Direction direction1 = (i & 2) == 0 ? direction : direction.getOpposite();
+				final double d0 = maxOverhangLength + 1.5D;
+				final double originX = origin.getX() + (direction1.getStepX() * d0) + d1;
+				final double originZ = origin.getZ() + (direction1.getStepZ() * d0) + d2;
+				this.appendBranch(ribMap, level, random, originX, originZ, origin.getY(), branchLength, yaw + (i % 2) * (float)Math.PI, maxHeight, this.minHeight().sample(random), direction1.getOpposite(), i % 2 == 0);
+			}
+		}
+		else
+		{
+			if (random.nextBoolean())
+			{
+				direction = direction.getOpposite();
+			}
+
+			for (int i = 0; i < 2; i++)
+			{
+				this.appendBranch(ribMap, level, random, origin, branchLength, yaw + i * (float)Math.PI, maxHeight, this.minHeight().sample(random), direction, i % 2 == 0);
+			}
 		}
 
-		if (random.nextBoolean())
+		for (RibFossilFeature.Rib rib : ribMap.values().stream().sorted(RibFossilFeature.Rib::compareTo).toList())
 		{
-			direction = direction.getOpposite();
-		}
-
-		for (RibFossilFeature.PosRecord posRecord : posRecordMap.values().stream().sorted(RibFossilFeature.PosRecord::compareTo).toList())
-		{
-			this.placeRib(level, origin, posRecord.pos(), posRecord.height(), direction, overhang, random, hasUpperBend, overhangTrim);
+			this.placeRib(level, random, origin, rib.pos(), rib.height(), maxOverhangLength, rib.direction(), overhangTrim, hasUpperBend);
 		}
 
 		return true;
 	}
 
-	private void appendBranch(Long2ObjectOpenHashMap<RibFossilFeature.PosRecord> posRecordMap, WorldGenLevel level, BlockPos origin, int branchLength, float yaw, RandomSource random, int maxHeight, int minHeight, boolean isOpposite)
+	private void appendBranch(Long2ObjectOpenHashMap<RibFossilFeature.Rib> posRecordMap, WorldGenLevel level, RandomSource random, BlockPos origin, int branchLength, float yaw, int maxHeight, int minHeight, Direction ribDirection, boolean isOpposite)
+	{
+		this.appendBranch(posRecordMap, level, random, origin.getX(), origin.getZ(), origin.getY(), branchLength, yaw, maxHeight, minHeight, ribDirection, isOpposite);
+	}
+
+	private void appendBranch(Long2ObjectOpenHashMap<RibFossilFeature.Rib> posRecordMap, WorldGenLevel level, RandomSource random, double originX, double originZ, int originY, int branchLength, float yaw, int maxHeight, int minHeight, Direction ribDirection, boolean isOpposite)
 	{
 		final int heightRange = Math.max(0, maxHeight - minHeight);
 		int heightBonus = 0;
-		double cursorX = origin.getX();
-		double cursorZ = origin.getZ();
-		int previousSurfaceY = origin.getY();
+		double cursorX = originX;
+		double cursorZ = originZ;
+		int previousSurfaceY = originY;
 		float yawVelocity = 0.0F;
-		int lastX = isOpposite ? Mth.floor(cursorX - Math.cos(yaw)) : origin.getX();
-		int lastZ = isOpposite ? Mth.floor(cursorZ - Math.sin(yaw)) : origin.getZ();
+		int lastX = isOpposite ? Mth.floor(cursorX - Math.cos(yaw)) : Mth.floor(cursorX);
+		int lastZ = isOpposite ? Mth.floor(cursorZ - Math.sin(yaw)) : Mth.floor(cursorZ);
 
 		for (int step = 0; step < branchLength; step++)
 		{
@@ -98,9 +120,9 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 
 				for (int yOffset = 0; yOffset <= 2; yOffset = (yOffset > 0) ? -yOffset : -yOffset + 1)
 				{
-					pos = pos.above(yOffset);
+					BlockPos pos1 = pos.above(yOffset);
 
-					if (this.canReplace().test(level, pos) && this.canPlaceOn().test(level, pos.below()))
+					if (this.canReplace().test(level, pos1) && this.canPlaceOn().test(level, pos1.below()))
 					{
 						if (yOffset < 0)
 						{
@@ -111,6 +133,7 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 							heightBonus -= random.nextInt(yOffset + 1);
 						}
 
+						pos = pos1;
 						isPlaceable = true;
 						break;
 					}
@@ -123,14 +146,14 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 					if (!posRecordMap.containsKey(columnIndex))
 					{
 						final float progress = (float)step / branchLength;
-						final int height = minHeight + Mth.floor(heightRange * (1.0F - progress * progress)) + heightBonus;
+						final int height = Math.min(minHeight + Mth.floor(heightRange * (1.0F - progress * progress)) + heightBonus, maxHeight);
 
 						if (height < 1)
 						{
 							return;
 						}
 
-						posRecordMap.put(columnIndex, new PosRecord(pos, height));
+						posRecordMap.put(columnIndex, new Rib(pos, height, ribDirection));
 					}
 
 					lastX = blockX;
@@ -145,7 +168,7 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 		}
 	}
 
-	private void placeRib(WorldGenLevel level, BlockPos origin, BlockPos pos, int height, Direction direction, int overhang, RandomSource random, boolean hasUpperBend, int overhangTrim)
+	private void placeRib(WorldGenLevel level, RandomSource random, BlockPos origin, BlockPos pos, int height, int overhang, Direction overhangDirection, int overhangTrim, boolean hasUpperBend)
 	{
 		BlockPos.MutableBlockPos mutablePos = pos.mutable();
 		int remainingHeight = height;
@@ -167,9 +190,9 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 
 				while (remainingOverhang > 0)
 				{
-					mutablePos.move(direction);
+					mutablePos.move(overhangDirection);
 
-					if (!this.trySetBlock(level, origin, mutablePos, direction.getAxis()))
+					if (!this.trySetBlock(level, origin, mutablePos, overhangDirection.getAxis(), overhangDirection.getOpposite()))
 					{
 						return;
 					}
@@ -179,11 +202,11 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 			}
 			else
 			{
-				if (hasUpperBend && remainingHeight == 3 && ((height >= 8 && overhang > 1) || (height == 7 && (overhang == 1 || overhang > 2))) && this.trySetBlock(level, origin, mutablePos.relative(direction), Axis.Y))
+				if (hasUpperBend && remainingHeight == 3 && ((height >= 8 && overhang > 1) || (height == 7 && (overhang == 1 || overhang > 2))) && this.trySetBlock(level, origin, mutablePos.relative(overhangDirection)))
 				{
-					mutablePos.move(direction);
+					mutablePos.move(overhangDirection);
 				}
-				else if (!this.trySetBlock(level, origin, mutablePos, Axis.Y))
+				else if (!this.trySetBlock(level, origin, mutablePos))
 				{
 					return;
 				}
@@ -194,13 +217,18 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 		}
 	}
 
-	private boolean trySetBlock(WorldGenLevel level, BlockPos origin, BlockPos pos, Direction.Axis axis)
+	private boolean trySetBlock(WorldGenLevel level, BlockPos origin, BlockPos pos)
+	{
+		return this.trySetBlock(level, origin, pos, Axis.Y, Direction.DOWN);
+	}
+
+	private boolean trySetBlock(WorldGenLevel level, BlockPos origin, BlockPos pos, Direction.Axis axis, Direction growthDirection)
 	{
 		if (ModUtils.canPlace(origin, pos) && this.canReplace().test(level, pos))
 		{
 			for (Direction direction : Direction.values())
 			{
-				if (direction.getAxis() != axis && this.state().is(level.getBlockState(pos.relative(direction)).getBlock()))
+				if (direction != growthDirection && this.state().is(level.getBlockState(pos.relative(direction)).getBlock()))
 				{
 					return false;
 				}
@@ -213,10 +241,10 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 		return false;
 	}
 
-	private record PosRecord(BlockPos pos, int height) implements Comparable<RibFossilFeature.PosRecord>
+	private record Rib(BlockPos pos, int height, Direction direction) implements Comparable<RibFossilFeature.Rib>
 	{
 		@Override
-		public int compareTo(RibFossilFeature.PosRecord other)
+		public int compareTo(RibFossilFeature.Rib other)
 		{
 			int xDiff = this.pos().getX() - other.pos().getX();
 			return xDiff == 0 ? this.pos().getZ() - other.pos().getZ() : xDiff;
