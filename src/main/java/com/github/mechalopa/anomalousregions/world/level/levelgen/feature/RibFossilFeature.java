@@ -82,6 +82,11 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 			}
 		}
 
+		if (ribMap.isEmpty())
+		{
+			return false;
+		}
+
 		final boolean sortByZ = random.nextBoolean();
 		final boolean reversed = random.nextBoolean();
 
@@ -101,8 +106,8 @@ public record RibFossilFeature(BlockPredicate canPlaceOn, BlockPredicate canRepl
 		double cursorZ = originZ;
 		int previousSurfaceY = originY;
 		float yawVelocity = 0.0F;
-		int lastX = isOpposite ? Mth.floor(cursorX - Math.cos(yaw)) : Mth.floor(cursorX);
-		int lastZ = isOpposite ? Mth.floor(cursorZ - Math.sin(yaw)) : Mth.floor(cursorZ);
+		int lastX = Mth.floor(cursorX - Math.cos(yaw));
+		int lastZ = Mth.floor(cursorZ - Math.sin(yaw));
 
 		for (int step = 0; step < branchLength; step++)
 		{
