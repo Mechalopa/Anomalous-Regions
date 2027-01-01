@@ -1,5 +1,5 @@
 {
-  "feature": "anomalousregions:rib_fossil",
+  "feature": "anomalousregions:fossil_boneyards",
   "placement": [
     {
       "type": "minecraft:count",
@@ -8,11 +8,11 @@
         "distribution": [
           {
             "data": 0,
-            "weight": 2
+            "weight": 3
           },
           {
             "data": 1,
-            "weight": 1
+            "weight": 4
           }
         ]
       }

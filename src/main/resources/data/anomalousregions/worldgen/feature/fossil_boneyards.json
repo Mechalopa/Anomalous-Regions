@@ -1,0 +1,86 @@
+{
+  "type": "minecraft:weighted_random_selector",
+  "features": [
+    {
+      "data": {
+        "feature": "anomalousregions:rib_fossil",
+        "placement": []
+      },
+      "weight": 2
+    },
+    {
+      "data": {
+        "feature": "anomalousregions:pillar_fossil",
+        "placement": [
+          {
+            "type": "minecraft:count",
+            "count": 24
+          },
+          {
+            "type": "minecraft:offset",
+            "x": {
+              "type": "minecraft:trapezoid",
+              "max": 5,
+              "min": -5,
+              "plateau": 0
+            },
+            "y": {
+              "type": "minecraft:trapezoid",
+              "max": 3,
+              "min": -3,
+              "plateau": 0
+            },
+            "z": {
+              "type": "minecraft:trapezoid",
+              "max": 5,
+              "min": -5,
+              "plateau": 0
+            }
+          },
+          {
+            "type": "minecraft:block_predicate_filter",
+            "predicate": {
+              "type": "minecraft:all_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_block_tag",
+                  "offset": [
+                    0,
+                    -1,
+                    0
+                  ],
+                  "tag": "anomalousregions:rib_fossil_can_place_on"
+                },
+                {
+                  "type": "minecraft:matching_block_tag",
+                  "tag": "minecraft:air"
+                },
+                {
+                  "type": "minecraft:volume_match",
+                  "match": {
+                    "type": "minecraft:not",
+                    "predicate": {
+                      "type": "minecraft:matching_blocks",
+                      "blocks": "minecraft:bone_block"
+                    }
+                  },
+                  "max": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "min": [
+                    -1,
+                    0,
+                    -1
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "weight": 3
+    }
+  ]
+}
