@@ -192,7 +192,8 @@
       "anomalousregions:patch_dry_grass_boneyards",
       "anomalousregions:patch_dead_bush_boneyards",
       "minecraft:brown_mushroom_normal",
-      "minecraft:red_mushroom_normal"
+      "minecraft:red_mushroom_normal",
+      "anomalousregions:skull_pole_boneyards"
     ],
     [
       "minecraft:freeze_top_layer"

@@ -1,0 +1,24 @@
+{
+  "replace": false,
+  "values": [
+    "#c:cobblestones",
+    "#c:gravels",
+    "#c:ores_in_ground/deepslate",
+    "#c:ores_in_ground/stone",
+    "#c:sands",
+    "#c:sandstone/blocks",
+    "#c:stones",
+    "#minecraft:base_stone_overworld",
+    "#minecraft:sand",
+    "#minecraft:soul_fire_base_blocks",
+    "#minecraft:substrate_overworld",
+    "#minecraft:terracotta",
+    "minecraft:cinnabar",
+    "minecraft:dripstone_block",
+    "minecraft:infested_deepslate",
+    "minecraft:infested_stone",
+    "minecraft:smooth_basalt",
+    "minecraft:snow_block",
+    "minecraft:sulfur"
+  ]
+}
