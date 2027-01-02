@@ -19,6 +19,7 @@ public class ModTags
 
 	public static final class EntityTypeTags
 	{
+		public static final TagKey<EntityType<?>> CAN_SPAWN_AS_SKELETON_HORSEMAN = createEntityTypeTag("can_spawn_as_skeleton_horseman");
 		public static final TagKey<EntityType<?>> CAN_SPAWN_WEARING_CARVED_PUMPKIN = createEntityTypeTag("can_spawn_wearing_carved_pumpkin");
 	}
 

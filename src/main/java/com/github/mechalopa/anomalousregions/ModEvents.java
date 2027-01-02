@@ -25,7 +25,7 @@ import net.neoforged.neoforge.event.entity.player.PlayerInteractEvent;
 @EventBusSubscriber(modid = AnomalousRegions.MODID)
 public class ModEvents
 {
-	private static final Identifier NATURALLY_SPAWNED_SKELETON_HORSE_ID = Identifier.withDefaultNamespace("naturally_spawned_skeleton_horse");
+	private static final Identifier NATURALLY_SPAWNED_SKELETON_HORSE_PENALTY_ID = Identifier.fromNamespaceAndPath(AnomalousRegions.MODID, "naturally_spawned_skeleton_horse_penalty");
 
 	@SubscribeEvent
 	public static void onFinalizeSpawn(final FinalizeSpawnEvent event)
@@ -46,13 +46,13 @@ public class ModEvents
 					}
 				}
 
-				if (event.getSpawnType() == EntitySpawnReason.NATURAL && !mob.isVehicle() && !mob.isPassenger() && serverLevel.getBiome(mob.blockPosition()).is(ModTags.BiomeTags.SPAWNS_SKELETON_HORSEMEN_NATURALLY) && mob.is(EntityTypes.SKELETON))
+				if (event.getSpawnType() == EntitySpawnReason.NATURAL && !mob.isVehicle() && !mob.isPassenger() && serverLevel.getBiome(mob.blockPosition()).is(ModTags.BiomeTags.SPAWNS_SKELETON_HORSEMEN_NATURALLY) && mob.is(ModTags.EntityTypeTags.CAN_SPAWN_AS_SKELETON_HORSEMAN))
 				{
 					BlockPos pos = mob.blockPosition();
 
 					if (serverLevel.canSeeSky(pos))
 					{
-						if (serverLevel.noCollision(EntityTypes.SKELETON_HORSE.getSpawnAABB(event.getX() + 0.5, event.getY(), event.getZ() + 0.5)))
+						if (serverLevel.noCollision(EntityTypes.SKELETON_HORSE.getSpawnAABB(pos.getX() + 0.5, pos.getY(), pos.getZ() + 0.5)))
 						{
 							if (random.nextFloat() < 0.1F)
 							{
@@ -60,12 +60,12 @@ public class ModEvents
 
 								if (skeletonHorse != null)
 								{
-									skeletonHorse.setPos(event.getX(), event.getY(), event.getZ());
+									skeletonHorse.setPos(pos.getX(), pos.getY(), pos.getZ());
 									skeletonHorse.finalizeSpawn(serverLevel, event.getDifficulty(), EntitySpawnReason.JOCKEY, null);
 									skeletonHorse.setTamed(true);
 									skeletonHorse.setAge(0);
 									skeletonHorse.setData(ModAttachmentTypes.IS_NATURALLY_SPAWNED_SKELETON_HORSE.get(), true);
-									skeletonHorse.getAttribute(Attributes.MAX_HEALTH).addOrReplacePermanentModifier(new AttributeModifier(NATURALLY_SPAWNED_SKELETON_HORSE_ID, -5.0D, AttributeModifier.Operation.ADD_VALUE));
+									skeletonHorse.getAttribute(Attributes.MAX_HEALTH).addOrReplacePermanentModifier(new AttributeModifier(NATURALLY_SPAWNED_SKELETON_HORSE_PENALTY_ID, -7.0D, AttributeModifier.Operation.ADD_VALUE));
 									mob.startRiding(skeletonHorse, true, true);
 									serverLevel.addFreshEntity(skeletonHorse);
 
@@ -89,7 +89,7 @@ public class ModEvents
 		{
 			if (event.getTarget() instanceof SkeletonHorse skeletonHorse)
 			{
-				if (skeletonHorse.hasData(ModAttachmentTypes.IS_NATURALLY_SPAWNED_SKELETON_HORSE.get()))
+				if (skeletonHorse.hasData(ModAttachmentTypes.IS_NATURALLY_SPAWNED_SKELETON_HORSE.get()) && !(skeletonHorse.getFirstPassenger() instanceof Mob))
 				{
 					skeletonHorse.setPersistenceRequired();
 					skeletonHorse.removeData(ModAttachmentTypes.IS_NATURALLY_SPAWNED_SKELETON_HORSE.get());

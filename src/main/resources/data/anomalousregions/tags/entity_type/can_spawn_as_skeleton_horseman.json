@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:parched",
+    "minecraft:skeleton",
+    "minecraft:stray"
+  ]
+}
