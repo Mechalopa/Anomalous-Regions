@@ -3,6 +3,7 @@
   "package": "com.github.mechalopa.anomalousregions.mixin",
   "compatibilityLevel": "JAVA_25",
   "mixins": [
+    "AnimalMixin",
     "ChunkTerrainBuilderMixin",
     "MaterialRuleContextAccessor",
     "MaterialSystemAccessor",

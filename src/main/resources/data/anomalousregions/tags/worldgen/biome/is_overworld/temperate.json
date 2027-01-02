@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "#anomalousregions:is_overworld/cave/temperate",
     "#anomalousregions:is_overworld/ocean/temperate",
     "#anomalousregions:is_overworld/surface/temperate"
   ]
